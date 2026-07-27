@@ -91,13 +91,21 @@
    AQUI. --prose ficou de fora nesta migracao e as 12 paginas de cidade +
    terrenos renderizaram o corpo do texto em #C6D2E2 (cor do tema escuro)
    sobre fundo claro: 1,53:1 de contraste, ilegivel, e ninguem viu por semanas.
-   Escala: ink #1A1C21 > prose #3F444D > dim #5C616B > dimmer #9297A0. */
+   Escala: ink #1A1C21 > prose #3F444D > dim #5C616B > dimmer #6E727A.
+   --dimmer era #9297A0: ~2,8:1 sobre o painel claro, ilegivel nos micro-rotulos
+   (county, rent control, price-to-rent). Escurecido para #6E727A (~4,6:1),
+   ainda mais leve que --dim mas legivel — WCAG AA. */
 :root{
   --bg:#E4E6E9; --panel:#F6F7F9; --p2:#EDEEF1; --panel2:#EDEEF1; --surface:#F6F7F9; --surface2:#EDEEF1;
-  --line:#D4D7DC; --ink:#1A1C21; --prose:#3F444D; --dim:#5C616B; --dimmer:#9297A0; --faint:#9297A0;
+  --line:#D4D7DC; --ink:#1A1C21; --prose:#3F444D; --dim:#5C616B; --dimmer:#63676F; --faint:#63676F;
   --accent:#1A1C21; --accent-ink:#F2F3F5;
   --buy:#5F9366; --watch:#C2A24A; --pass:#C0655A;
   --g:#5F9366; --y:#C2A24A; --r:#C0655A;
+  /* -ink: versoes ESCURAS do semaforo, so pra TEXTO sobre fundo claro/tinta.
+     O amarelo #C2A24A como texto sobre a tinta ambar dava 2,06:1 (chip
+     ilegivel). Chips usam var(--y-ink,var(--y)): claro pega o escuro, tema
+     escuro cai no brilhante (que ja funciona sobre fundo escuro). */
+  --g-ink:#3F6B46; --y-ink:#7A5E14; --r-ink:#93362B;
   --buy-bg:rgba(95,147,102,.12); --watch-bg:rgba(194,162,74,.14); --pass-bg:rgba(192,101,90,.12);
 }
 html,body{background:#E4E6E9 !important;color:#1A1C21 !important;
@@ -153,6 +161,22 @@ a{color:inherit}
 .hmodal .hchart{background:#17171E;border:1px dashed rgba(255,255,255,.15);border-radius:13px;padding:15px;text-align:center;color:#8B8B94;font-size:.78rem;margin-bottom:14px}
 .hmodal .hlnota{font-size:.72rem;color:#8B8B94;margin-top:9px;line-height:1.4}
 .hmodal .hlnota a{color:#F0A93B;text-decoration:underline}
+.hmodal .dd{margin:16px 0 4px;border-top:1px solid rgba(255,255,255,.09);padding-top:16px}
+.hmodal .dd h4{font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;color:#9A9AA2;margin:0 0 10px;font-weight:700}
+.hmodal .dd h4+h4{margin-top:16px}
+.hmodal .dda{border-radius:11px;padding:10px 12px;margin-bottom:8px;font-size:.82rem;line-height:1.46}
+.hmodal .dda.alto{background:rgba(219,91,78,.14);border-left:3px solid #DB5B4E;color:#F1B6AF}
+.hmodal .dda.medio{background:rgba(233,165,66,.13);border-left:3px solid #E9A542;color:#F3CB83}
+.hmodal .dda.info{background:rgba(255,255,255,.05);border-left:3px solid #6C7076;color:#BBC0C7}
+.hmodal .ddc{list-style:none;padding:0;margin:0}
+.hmodal .ddc li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:.83rem;align-items:baseline}
+.hmodal .ddc li:last-child{border-bottom:0}
+.hmodal .ddc .bx{flex-shrink:0;width:15px;color:#3FB56B;font-weight:800}
+.hmodal .ddc .bx.no{color:#7E828A}
+.hmodal .ddc .it{color:#EAEAEE;font-weight:650}
+.hmodal .ddc .nt{color:#9A9AA2}
+.hmodal .ddp{margin-top:13px;background:rgba(240,169,59,.1);border:1px solid rgba(240,169,59,.26);border-radius:11px;padding:11px 13px;font-size:.85rem;color:#F0CE93;line-height:1.5}
+.hmodal .ddp b{color:#F5DFB0}
 .hmodal .hcta{display:flex;gap:10px}
 .hmodal .hcta a{flex:1;text-align:center;padding:13px;border-radius:12px;font-weight:700;font-size:.88rem;text-decoration:none}
 .hmodal .hcta .primary{background:#F0A93B;color:#141419}
@@ -166,7 +190,10 @@ a{color:inherit}
      testes.py trava isso: compara os dois :root e falha se divergirem. */
   :root{
     --bg:#0C0C10;--panel:#141419;--p2:#1B1B22;--panel2:#1B1B22;--surface:#141419;--surface2:#1B1B22;--s:#141419;
-    --line:rgba(255,255,255,.09);--ink:#F1F1EE;--prose:#D6D6DA;--dim:#9A9AA2;--dimmer:#74747C;--faint:#74747C;--mut:#9A9AA2;
+    --line:rgba(255,255,255,.09);--ink:#F1F1EE;--prose:#D6D6DA;--dim:#9A9AA2;--dimmer:#8C8C94;--faint:#8C8C94;--mut:#9A9AA2;
+    /* -ink: no escuro, versoes CLARAS pra texto de chip sobre a tinta escura do
+       semaforo (bright #D3A53A sobre tinta ambar dava 2,28:1). Espelha o build_shell. */
+    --g-ink:#8FD69B;--y-ink:#EFCB7E;--r-ink:#F0A79C;
     --accent:#F0A93B;--accent-ink:#141419;--acc:#F0A93B;--brand:#F0A93B;
     --buy:#3FB56B;--watch:#D3A53A;--pass:#DB5B4E;--g:#3FB56B;--y:#D3A53A;--r:#DB5B4E;--green:#3FB56B;--amber:#D3A53A;--red:#DB5B4E;
     --buy-bg:rgba(63,181,107,.14);--watch-bg:rgba(211,165,58,.16);--pass-bg:rgba(219,91,78,.14);
@@ -322,16 +349,16 @@ a{color:inherit}
     <span class="fact">Union County</span>
     <span class="fact">imposto efetivo <b>2,65%</b></span>
     <span class="fact tese" data-t="Appreciation">Appreciation</span>
-    <span class="fact">Hub em construção · só números</span>
+    <span class="fact">Pesquisa de campo · bairro-a-bairro pendente</span>
   </div>
   <nav class="subnav">
     <a href="#s0">Por que entrou</a>
     <a href="#s1">Números</a>
-    <a href="#s2">O que falta</a>
+    <a href="#s2">Rent control &amp; flood</a>
   </nav>
-  <section id="s0"><div class="sec-head"><span class="idx">01</span><h2>Por que esta cidade entrou</h2></div><div class="prose"><blockquote><p><b>Hub em construção.</b> Os números abaixo são reais e atualizados (Zillow + Freddie Mac). O que ainda não fizemos é a pesquisa de campo — rent control, bairros, flood e leilões. Use isto para <b>triagem</b>, não para decidir uma compra.</p></blockquote><p>Novo hub. Melhor valorização de 10 anos do grupo (+11,3%/ano); trem NJ Transit.</p></div></section>
-<section id="s1"><div class="sec-head"><span class="idx">02</span><h2>Roselle em números</h2></div><div class="prose"><div class="tblwrap"><div class="tblwrap"><table><thead><tr><th>Indicador</th><th>Valor</th><th>Base</th></tr></thead><tbody><tr><td>Valor mediano (Zillow ZHVI)</td><td><b>US$ 524.921</b></td><td>2026-06</td></tr><tr><td>Valorização 1 ano</td><td><b>+0,4%</b></td><td>ao ano</td></tr><tr><td>Valorização 3 anos</td><td><b>+5,3%</b></td><td>média a.a.</td></tr><tr><td>Valorização 5 anos</td><td><b>+7,2%</b></td><td>média a.a.</td></tr><tr><td>Valorização 10 anos</td><td><b>+11,3%</b></td><td>média a.a.</td></tr><tr><td>Aluguel mediano (ZORI)</td><td><b>US$ 2.565</b></td><td>2026-06</td></tr><tr><td>Yield bruto</td><td><b>5,9%</b></td><td>aluguel anual ÷ valor</td></tr><tr><td>Dias até fechar</td><td><b>—</b></td><td>mediana</td></tr><tr><td>Anúncios com corte de preço</td><td><b>12,6%</b></td><td>do estoque</td></tr></tbody></table></div></div><p>Imposto efetivo estimado: <b>2,65%</b> · tese provável: <b>Appreciation</b>.</p></div></section>
-<section id="s2"><div class="sec-head"><span class="idx">03</span><h2>O que falta pesquisar</h2></div><div class="prose"><ul><li><b>Rent control</b> — existe? qual teto? o que é isento (2-family? owner-occupied?)</li><li><b>Bairro a bairro</b> — onde comprar, onde não, transporte e âncoras</li><li><b>Flood / reavaliação</b> — zona FEMA por endereço e se há reval no horizonte</li><li><b>Tax sale &amp; sheriff</b> — calendário, county, se é presencial ou online</li></ul><p>Os 12 hubs completos (Newark, Irvington, Jersey City…) têm tudo isso verificado. <a href="cidades.html">Ver as cidades</a>.</p></div></section>
+  <section id="s0"><div class="sec-head"><span class="idx">01</span><h2>Por que esta cidade entrou</h2></div><div class="prose"><blockquote><p><b>Pesquisa de campo feita.</b> Rent control, flood e imposto abaixo vêm de fontes públicas (ordenança municipal, FEMA, NJ Treasury). Falta só o detalhe <b>bairro a bairro</b> que os 12 hubs completos têm. Confirme a lei vigente na fonte oficial antes de fechar.</p></blockquote><p>Melhor valorização de 10 anos do grupo (+11,3%/ano), trem NJ Transit. Tem rent control — cheque o teto.</p></div></section>
+<section id="s1"><div class="sec-head"><span class="idx">02</span><h2>Roselle em números</h2></div><div class="prose"><div class="tblwrap"><div class="tblwrap"><table><thead><tr><th>Indicador</th><th>Valor</th><th>Base</th></tr></thead><tbody><tr><td>Valor mediano (Zillow ZHVI)</td><td><b>US$ 524.921</b></td><td>2026-06</td></tr><tr><td>Valorização 1 ano</td><td><b>+0,4%</b></td><td>ao ano</td></tr><tr><td>Valorização 3 anos</td><td><b>+5,3%</b></td><td>média a.a.</td></tr><tr><td>Valorização 5 anos</td><td><b>+7,2%</b></td><td>média a.a.</td></tr><tr><td>Valorização 10 anos</td><td><b>+11,3%</b></td><td>média a.a.</td></tr><tr><td>Aluguel mediano (ZORI)</td><td><b>US$ 2.565</b></td><td>2026-06</td></tr><tr><td>Yield bruto</td><td><b>5,9%</b></td><td>aluguel anual ÷ valor</td></tr><tr><td>Dias até fechar</td><td><b>—</b></td><td>mediana</td></tr><tr><td>Anúncios com corte de preço</td><td><b>12,6%</b></td><td>do estoque</td></tr></tbody></table></div></div><p>Imposto efetivo estimado: <b>2,65%</b> · tese: <b>Appreciation</b>.</p></div></section>
+<section id="s2"><div class="sec-head"><span class="idx">03</span><h2>Rent control, flood &amp; impostos</h2></div><div class="prose"><div class="tblwrap"><div class="tblwrap"><table><thead><tr><th>Fator</th><th>O que achamos</th></tr></thead><tbody><tr><td><b>Rent control</b></td><td>Rent control (Cap. 334); surcharge de capital ≤10% — confirme o teto anual com o Rent Leveling Board</td></tr><tr><td><b>Flood / reavaliação</b></td><td>Avaliação a ~31% do mercado; confirme a zona FEMA por endereço</td></tr><tr><td><b>Imposto efetivo</b></td><td>2,65% (estimado do registro)</td></tr><tr><td><b>Tese</b></td><td>Appreciation</td></tr></tbody></table></div></div><p><b>Ainda em aberto:</b> bairro a bairro (onde comprar, transporte, âncoras) e o calendário de tax sale/sheriff. <a href="leiloes.html">Ver leilões</a> · <a href="cidades.html">todas as cidades</a>.</p></div></section>
 </div>
 <footer class="efoot"><div class="ewrap">
   <div><span class="eflogo">IHOUSE</span></div>
@@ -339,7 +366,7 @@ a{color:inherit}
   <div class="efcol"><div class="h">Analisar</div><a href="buy-hold.html">Buy &amp; Hold</a> · <a href="estrategias.html">Estratégias</a> · <a href="analisador.html">Analisador</a> · <a href="painel.html">Painel</a></div>
   <div class="efcol"><div class="h">Entender</div><a href="cidades.html">Cidades</a> · <a href="glossario.html">Glossário</a></div>
 </div>
-<div class="ewrap efbot">© 2026 IHouse · uso pessoal · dados verificados por workflows · 18 cidades · 112 casas · 137 leilões</div>
+<div class="ewrap efbot">© 2026 IHouse · uso pessoal · 18 cidades · 112 casas · 174 leilões&nbsp;·&nbsp; dados: mercado 21/07 · leilões 27/07 · portais 21/07</div>
 </footer>
 <script id="nav2js">
 // fecha um dropdown quando outro abre + fecha ao clicar fora
@@ -598,6 +625,20 @@ window.mercadoArea=function(cidade){
 /*/MERCADO*/</script>
 <script>
 window.closeHouse=function(){var m=document.getElementById('hmodal');if(m)m.classList.remove('open');};
+// ficha de due diligence (motor em dd.py; aqui só desenha o que ele calculou)
+window.montarDD=function(h){
+  var e=function(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');};
+  var d=h.dd; if(!d) return '';
+  var al=(d.alertas||[]).map(function(a){return '<div class="dda '+a.s+'">'+e(a.t)+'</div>';}).join('');
+  var ck=(d.checklist||[]).map(function(c){
+    return '<li><span class="bx'+(c.ok?'':' no')+'">'+(c.ok?'✓':'☐')+'</span>'
+      +'<span><span class="it">'+e(c.i)+'</span> — <span class="nt">'+e(c.n)+'</span></span></li>';}).join('');
+  return '<div class="dd">'
+    +(al?'<h4>⚠️ Antes de dar lance — riscos deste imóvel</h4>'+al:'')
+    +'<h4>Checklist de due diligence</h4><ul class="ddc">'+ck+'</ul>'
+    +(d.passo?'<div class="ddp"><b>Próximo passo:</b> '+e(d.passo)+'</div>':'')
+    +'</div>';
+};
 window.openHouse=function(h){
   var VL={g:'Comprar',y:'Observar',r:'Passar'},VC={g:'#3FB56B',y:'#D3A53A',r:'#DB5B4E'};
   var v=h.v||'g';
@@ -631,6 +672,8 @@ window.openHouse=function(h){
     +(h.note?'<div class="hnote">'+esc(h.note)+'</div>':'')
     // financiamento pela entrada mínima + mercado da cidade (bloco /*MERCADO*/)
     +(window.blocoMercado?window.blocoMercado(h):'')
+    // ficha de due diligence: alertas + checklist + próximo passo
+    +montarDD(h)
     +(function(){
        // resolvedor único (bloco /*LINKS*/, alimentado pelo teste real de cada link)
        var l=(window.linkAnuncio||function(a,u){return {url:u,direto:!!u,verificado:false,zillow:u,zillowExato:false,portal:u,portalOk:false,busca:u};})
