@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IHouse — oportunidades imobiliárias em New Jersey</title>
-<meta name="description" content="IHouse · Projetos & Casas — sistema de oportunidades imobiliárias em New Jersey: mapa, leilões, buy & hold e estratégias. Cada imóvel vira um veredito no semáforo.">
+<title>IHouse — oportunidades imobiliárias a 30 mi da ponte GW</title>
+<meta name="description" content="IHouse · Projetos & Casas — sistema de oportunidades imobiliárias num raio de 30 milhas da George Washington Bridge (New Jersey e New York): mapa, leilões, buy & hold e estratégias. Cada imóvel vira um veredito no semáforo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -34,18 +34,18 @@
 
   /* photo placeholders */
   .ph{background:#c3c6cc center/cover no-repeat;position:relative;filter:saturate(1.06) contrast(1.02)}
-  .ph{background-image:url("img/mf1.png")}
-  .ph.hero{background-image:url("img/mf1.png")}
-  .ph.deal1{background-image:url("img/mf2.png")}
-  .ph.deal2{background-image:url("img/mf3.png")}
-  .ph.deal3{background-image:url("img/mf4.png")}
-  .ph.deal4{background-image:url("img/mf1.png")}
-  .ph.dmap,.ph.amap,.ph.tmap{background-image:url("img/map.png")}
-  .ph.dchart{background-image:url("img/chart1.png")}
-  .ph.tchart{background-image:url("img/chart2.png")}
-  .ph.aint{background-image:url("img/int1.png")}
-  .ph.akeys,.ph.tkeys{background-image:url("img/keys.png")}
-  .ph.tauction{background-image:url("img/auction.png")}
+  .ph{background-image:url("img/mf1.webp")}
+  .ph.hero{background-image:url("img/mf1.webp")}
+  .ph.deal1{background-image:url("img/mf2.webp")}
+  .ph.deal2{background-image:url("img/mf3.webp")}
+  .ph.deal3{background-image:url("img/mf4.webp")}
+  .ph.deal4{background-image:url("img/mf1.webp")}
+  .ph.dmap,.ph.amap,.ph.tmap{background-image:url("img/map.webp")}
+  .ph.dchart{background-image:url("img/chart1.webp")}
+  .ph.tchart{background-image:url("img/chart2.webp")}
+  .ph.aint{background-image:url("img/int1.webp")}
+  .ph.akeys,.ph.tkeys{background-image:url("img/keys.webp")}
+  .ph.tauction{background-image:url("img/auction.webp")}
 
   /* buttons */
   .pill{display:inline-flex;align-items:center;gap:14px;background:var(--btn);color:var(--btnink);padding:7px 7px 7px 22px;border-radius:999px;font-weight:600;font-size:.92rem;transition:transform .15s}
@@ -109,6 +109,7 @@
   .cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
   .dcard{background:var(--dcard);border:1px solid var(--dline);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
   .dcard .im{height:150px}
+  .dcard .im .ilus{position:absolute;left:10px;bottom:10px;font-size:.66rem;font-weight:700;padding:3px 8px;border-radius:7px;background:rgba(10,10,14,.85);color:#fff}
   .dcard .b{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1}
   .dcard .b h3{margin:0 0 4px;font-size:1.02rem;font-weight:700;display:flex;align-items:center;gap:8px}
   .dcard .b .dot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
@@ -167,10 +168,26 @@
 // gerado por 07-automacao/inject_links.py — estado REAL de cada link (checa_links.py)
 // z=zillow · x=1 quando o zillow tem zpid (ficha exata) · o=portal original · k=1 portal testado e abre
 var LINK_ST={"149 Pomona Ave, Newark, NJ":{"z":"https://www.zillow.com/homes/149-Pomona-Ave-Newark-NJ_rb/","o":"https://www.houzeo.com/homes-for-sale/new-jersey/newark/single-family-homes-for-sale"},"407 Jefferson Ave, Elizabeth, NJ 07201":{"z":"https://www.zillow.com/homes/407-Jefferson-Ave-Elizabeth-NJ-07201_rb/","o":"https://www.movoto.com/elizabeth-nj/multi-family/"},"65 38th St, Irvington, NJ 07111":{"z":"https://www.zillow.com/homedetails/65-38th-St-Irvington-NJ-07111/38663638_zpid/","x":1,"o":"https://www.zillow.com/homedetails/65-38th-St-Irvington-NJ-07111/38663638_zpid/"},"25 Greenville Ave, Jersey City, NJ 07305":{"z":"https://www.zillow.com/homes/25-Greenville-Ave-Jersey-City-NJ-07305_rb/","o":"https://www.redfin.com/NJ/Jersey-City/25-Greenville-Ave-07305/home/36534671","k":1},"12 Rutgers Dr #12, Newark, NJ":{"z":"https://www.zillow.com/homes/12-Rutgers-Dr-12-Newark-NJ_rb/","o":"https://www.bhsusa.com/for-sale/new-jersey/essex-county/newark-city/society-hill/12-rutgers-dr-12-newark-city-nj-07103/4010259-4558409"},"126 Scofield St, Newark, NJ":{"z":"https://www.zillow.com/homes/126-Scofield-St-Newark-NJ_rb/","o":"https://www.redfin.com/NJ/Newark/126-Schofield-St-07106/home/202192524","k":1},"136 Park Ave, Englewood, NJ 07631":{"z":"https://www.zillow.com/homes/136-Park-Ave-Englewood-NJ-07631_rb/","o":"https://www.homes.com/property/136-park-ave-englewood-nj/"},"13 Bayside Pl, Jersey City, NJ 07305":{"z":"https://www.zillow.com/homes/13-Bayside-Pl-Jersey-City-NJ-07305_rb/","o":"https://rocket.com/homes/listings/13-bayside-pl-jersey-city-nj-07305"},"166 Cator Ave, Jersey City, NJ 07305":{"z":"https://www.zillow.com/homes/166-Cator-Ave-Jersey-City-NJ-07305_rb/","o":"https://elevaterealtynj.com/property/166-cator-ave-jersey-city-250019534","k":1},"135 21st St, Irvington, NJ 07111":{"z":"https://www.zillow.com/homes/135-21st-St-Irvington-NJ-07111_rb/","o":"https://www.homes.com/irvington-nj/07111/multi-family-homes-for-sale/"},"419 Jelliff Ave, Newark, NJ":{"z":"https://www.zillow.com/homedetails/419-Jelliff-Ave-FLOOR-3-Newark-NJ-07112/461111107_zpid/","x":1,"o":"https://www.zillow.com/homedetails/419-Jelliff-Ave-FLOOR-3-Newark-NJ-07112/461111107_zpid/"},"129 Stone St, Newark, NJ":{"z":"https://www.zillow.com/homes/129-Stone-St-Newark-NJ_rb/","o":"https://www.redfin.com/NJ/Newark/129-Stone-St-07104/home/202652182","k":1},"86 N 11th St, Newark, NJ":{"z":"https://www.zillow.com/homes/86-N-11th-St-Newark-NJ_rb/","o":"https://www.compass.com/listing/86-north-11th-street-newark-nj-07107/1729155425325062449/","k":1},"575-577 Sand Ford Ave (Sandford Ave), Newark, NJ":{"z":"https://www.zillow.com/homes/575-577-Sand-Ford-Ave-Sandford-Ave-Newark-NJ_rb/","o":"https://www.agencyontheave.com/real-estate/575-sand-ford-ave-newark-nj-07106/4008635/191133795","k":1},"67 Weequahic Ave, Newark, NJ":{"z":"https://www.zillow.com/homes/67-Weequahic-Ave-Newark-NJ_rb/","o":"https://www.coldwellbankerhomes.com/nj/newark/67-weequahic-ave/pid_70350241/"},"72-74 Willoughby St, Newark, NJ":{"z":"https://www.zillow.com/homes/72-74-Willoughby-St-Newark-NJ_rb/","o":"https://www.bhsusa.com/for-sale/new-jersey/essex-county/newark-city/weequahic/72-74-willoughby-st-2-newark-city-nj-07112/4001608-3081469"},"418 7th St, Union City, NJ 07087":{"z":"https://www.zillow.com/homes/418-7th-St-Union-City-NJ-07087_rb/","o":"https://www.bhsusa.com/for-sale/new-jersey/hudson-county/union-city/418-7th-st-union-city-nj-07087/3968912-2073080"},"184 W Runyon St, Newark, NJ":{"z":"https://www.zillow.com/homes/184-W-Runyon-St-Newark-NJ_rb/","o":"https://www.trulia.com/p/nj/newark/184-w-runyon-st-2-newark-nj-07108--2173617537"},"1709 Palisade Ave, Union City, NJ 07087":{"z":"https://www.zillow.com/homes/1709-Palisade-Ave-Union-City-NJ-07087_rb/","o":"https://www.movoto.com/union-city-nj/multi-family/"},"623-625 Sanford Ave, Newark, NJ":{"z":"https://www.zillow.com/homes/623-625-Sanford-Ave-Newark-NJ_rb/","o":"https://www.redfin.com/NJ/Newark/623-625-Sanford-Ave-07106/home/190551498","k":1},"1124 Hampton Place, Elizabeth, NJ 07201":{"z":"https://www.zillow.com/homes/1124-Hampton-Place-Elizabeth-NJ-07201_rb/","o":"https://www.homes.com/elizabeth-nj/multi-family-homes-for-sale/"},"36 Melrose Ave, Newark, NJ":{"z":"https://www.zillow.com/homedetails/36-Melrose-Ave-Newark-NJ-07106/2132543487_zpid/","x":1,"o":"https://www.zillow.com/homedetails/36-Melrose-Ave-Newark-NJ-07106/2132543487_zpid/"},"639 N 8th St, Newark, NJ":{"z":"https://www.zillow.com/homes/639-N-8th-St-Newark-NJ_rb/","o":"https://www.movoto.com/newark-nj/639-n-8th-st-newark-nj-07107/pid_wyct4tv0ih/","k":1},"626 Fulton St, Elizabeth, NJ 07206":{"z":"https://www.zillow.com/homes/626-Fulton-St-Elizabeth-NJ-07206_rb/","o":"https://www.movoto.com/elizabeth-nj/multi-family/"},"2107 Palisade Ave, Union City, NJ 07087":{"z":"https://www.zillow.com/homes/2107-Palisade-Ave-Union-City-NJ-07087_rb/","o":"https://www.homes.com/property/2107-palisade-ave-union-city-nj/546b52z38ctjj/"},"42-46 Mount Prospect Pl, Newark, NJ":{"z":"https://www.zillow.com/homes/42-46-Mount-Prospect-Pl-Newark-NJ_rb/","o":"https://www.remax.com/nj/newark-city/home-details/42-mount-prospect-ave-46-newark-nj-07104/9507568679387543818/M00000449/4012645"},"415 Magie Ave, Elizabeth, NJ 07208":{"z":"https://www.zillow.com/homes/415-Magie-Ave-Elizabeth-NJ-07208_rb/","o":"https://www.movoto.com/elizabeth-nj/multi-family/"},"609 38th St, Union City, NJ 07087":{"z":"https://www.zillow.com/homes/609-38th-St-Union-City-NJ-07087_rb/","o":"https://www.movoto.com/union-city-nj/multi-family/"},"51 Myrtle Ave, Newark, NJ":{"z":"https://www.zillow.com/homes/51-Myrtle-Ave-Newark-NJ_rb/","o":"https://www.redfin.com/NJ/Newark/51-Myrtle-Ave-07107/home/36260007","k":1},"48 Seymour Ave, Newark, NJ":{"z":"https://www.zillow.com/homes/48-Seymour-Ave-Newark-NJ_rb/","o":"https://www.redfin.com/NJ/Newark/48-Seymour-Ave-07108/home/202619032","k":1},"346 S 20th St, Newark, NJ":{"z":"https://www.zillow.com/homedetails/346-S-20th-St-Newark-NJ-07103/38699310_zpid/","x":1,"o":"https://www.zillow.com/homedetails/346-S-20th-St-Newark-NJ-07103/38699310_zpid/"},"16 Crittenden St, Newark, NJ":{"z":"https://www.zillow.com/homes/16-Crittenden-St-Newark-NJ_rb/","o":"https://www.redfin.com/NJ/Newark/16-Crittenden-St-07104/home/36239209","k":1},"197 Fairmount Ave, Newark, NJ":{"z":"https://www.zillow.com/homes/197-Fairmount-Ave-Newark-NJ_rb/","o":"https://www.zillow.com/homedetails/197-Fairmount-Ave-Newark-NJ-38690277_zpid/"},"332 21st St, Irvington, NJ 07111":{"z":"https://www.zillow.com/homes/332-21st-St-Irvington-NJ-07111_rb/","o":"https://www.movoto.com/irvington-nj/multi-family/"},"34 Holland St, Newark, NJ":{"z":"https://www.zillow.com/homes/34-Holland-St-Newark-NJ_rb/","o":"https://www.movoto.com/newark-nj/34-holland-st-newark-nj-07103/pid_erbt4tv0ih/","k":1},"184 Sunset Ave, Newark, NJ":{"z":"https://www.zillow.com/homes/184-Sunset-Ave-Newark-NJ_rb/","o":"https://www.homes.com/property/184-sunset-ave-newark-nj/7ewr1dc07dnkp/"},"130 Park Ave, Englewood, NJ 07631":{"z":"https://www.zillow.com/homes/130-Park-Ave-Englewood-NJ-07631_rb/","o":"https://www.njmls.com/listings/index.cfm?action=dsp.info&mlsnum=25032451"},"235-237 Lehigh Ave, Newark, NJ":{"z":"https://www.zillow.com/homedetails/235-237-Lehigh-Ave-Newark-NJ-07112/38708198_zpid/","x":1,"o":"https://www.zillow.com/homedetails/235-237-Lehigh-Ave-Newark-NJ-07112/38708198_zpid/"},"63 Chadwick Ave, Newark, NJ":{"z":"https://www.zillow.com/homes/63-Chadwick-Ave-Newark-NJ_rb/","o":"https://www.redfin.com/NJ/Newark/63-Chadwick-Ave-07108/home/36273227","k":1},"135 Highland Ave, Newark, NJ":{"z":"https://www.zillow.com/homes/135-Highland-Ave-Newark-NJ_rb/","o":"https://www.coldwellbankerhomes.com/nj/newark/135-highland-ave/pid_70880693/"},"233 N 18th St, East Orange, NJ 07017":{"z":"https://www.zillow.com/homes/233-N-18th-St-East-Orange-NJ-07017_rb/","o":"https://www.bhsusa.com/for-sale/new-jersey/essex-county/east-orange-city/233-n-18th-st-east-orange-city-nj-07017/3996406-2801363"},"182 W Palisade Ave, Englewood, NJ 07631":{"z":"https://www.zillow.com/homes/182-W-Palisade-Ave-Englewood-NJ-07631_rb/","o":"https://www.homes.com/englewood-nj/multi-family-homes-for-sale/"},"93 Davenport Ave, Newark, NJ":{"z":"https://www.zillow.com/homes/93-Davenport-Ave-Newark-NJ_rb/","o":"https://www.coldwellbankerhomes.com/nj/newark/93-davenport-ave-4/pid_70701775/"},"114 Peck Ave, Newark, NJ":{"z":"https://www.zillow.com/homedetails/114-Peck-Ave-Newark-NJ-07107/2090431758_zpid/","x":1,"o":"https://www.zillow.com/homedetails/114-Peck-Ave-Newark-NJ-07107/2090431758_zpid/"},"9 Emerson Pl, Newark, NJ":{"z":"https://www.zillow.com/homedetails/9-Emerson-Pl-Newark-NJ-07114/38710321_zpid/","x":1,"o":"https://www.zillow.com/homedetails/9-Emerson-Pl-Newark-NJ-07114/38710321_zpid/"},"104 Grace St, Irvington, NJ 07111":{"z":"https://www.zillow.com/homes/104-Grace-St-Irvington-NJ-07111_rb/","o":"https://www.homes.com/irvington-nj/multi-family-homes-for-sale/"},"47 W Englewood Ave, Teaneck, NJ 07666":{"z":"https://www.zillow.com/homes/47-W-Englewood-Ave-Teaneck-NJ-07666_rb/","o":"https://www.redfin.com/NJ/Teaneck/47-Englewood-Ave-07666/home/35870672","k":1},"626 S 20th St, Newark, NJ":{"z":"https://www.zillow.com/homes/626-S-20th-St-Newark-NJ_rb/","o":"https://www.redfin.com/NJ/Newark/626-S-20th-St-07103/home/181610593","k":1},"28 Underwood St, Newark, NJ":{"z":"https://www.zillow.com/homes/28-Underwood-St-Newark-NJ_rb/","o":"https://www.trulia.com/home/28-underwood-st-newark-nj-07106-38711946"},"254 Parker St, Newark, NJ":{"z":"https://www.zillow.com/homedetails/254-Parker-St-Newark-NJ-07104/38692407_zpid/","x":1,"o":"https://www.zillow.com/homedetails/254-Parker-St-Newark-NJ-07104/38692407_zpid/"},"90 Ackerson St, Hackensack, NJ 07601":{"z":"https://www.zillow.com/homedetails/90-Ackerson-St-Hackensack-NJ-07601/37924068_zpid/","x":1,"o":"https://www.zillow.com/homedetails/90-Ackerson-St-Hackensack-NJ-07601/37924068_zpid/"},"345 Summer Ave, Newark, NJ":{"z":"https://www.zillow.com/homes/345-Summer-Ave-Newark-NJ_rb/","o":"https://realmo.com/multifamily-properties/for-sale/nj/newark/"},"26 Clinton Pl, Newark, NJ":{"z":"https://www.zillow.com/homedetails/26-Clinton-Pl-Newark-NJ-07108/2065219086_zpid/","x":1,"o":"https://www.zillow.com/homedetails/26-Clinton-Pl-Newark-NJ-07108/2065219086_zpid/"},"80 McAdoo Ave, Jersey City, NJ 07305":{"z":"https://www.zillow.com/homes/80-McAdoo-Ave-Jersey-City-NJ-07305_rb/","o":"https://www.trulia.com/home/80-mcadoo-ave-jersey-city-nj-07305-38902387"},"595-597 N 5th St, Newark, NJ":{"z":"https://www.zillow.com/homedetails/595-597-N-5th-St-Newark-NJ-07107/38693150_zpid/","x":1,"o":"https://www.zillow.com/homedetails/595-597-N-5th-St-Newark-NJ-07107/38693150_zpid/"},"204 Astor St, Newark, NJ":{"z":"https://www.zillow.com/homes/204-Astor-St-Newark-NJ_rb/","o":"https://www.movoto.com/nj/07114/"},"27 Almira St, Bloomfield, NJ 07003":{"z":"https://www.zillow.com/homes/27-Almira-St-Bloomfield-NJ-07003_rb/","o":"https://www.homes.com/bloomfield-nj/07003/multi-family-homes-for-sale/"},"191 James St, Hackensack, NJ 07601":{"z":"https://www.zillow.com/homes/191-James-St-Hackensack-NJ-07601_rb/","o":"https://www.coldwellbankerhomes.com/nj/hackensack/191-james-st/pid_71441617/","k":1},"1807 Manhattan Ave, Union City, NJ 07087":{"z":"https://www.zillow.com/homes/1807-Manhattan-Ave-Union-City-NJ-07087_rb/","o":"https://www.redfin.com/NJ/Union-City/1807-Manhattan-Ave-07087/home/36619383","k":1},"268 Walnut St, Newark, NJ":{"z":"https://www.zillow.com/homes/268-Walnut-St-Newark-NJ_rb/","o":"https://www.homes.com/newark-nj/07105/multi-family-homes-for-sale/"},"23 Foundry St, Newark, NJ":{"z":"https://www.zillow.com/homes/23-Foundry-St-Newark-NJ_rb/","o":"https://www.redfin.com/NJ/Newark/23-Foundry-St-07105/home/36269216","k":1},"27 Wolf Pl, Irvington, NJ 07111":{"z":"https://www.zillow.com/homes/27-Wolf-Pl-Irvington-NJ-07111_rb/","o":"https://www.homes.com/irvington-nj/multi-family-homes-for-sale/"},"1720 Teaneck Rd, Teaneck, NJ 07666":{"z":"https://www.zillow.com/homes/1720-Teaneck-Rd-Teaneck-NJ-07666_rb/","o":"https://www.redfin.com/NJ/Teaneck/1720-Teaneck-Rd-07666/home/35869701","k":1},"480 Washington Ave, Hackensack, NJ 07601":{"z":"https://www.zillow.com/homes/480-Washington-Ave-Hackensack-NJ-07601_rb/","o":"https://www.weichert.com/97568743/"},"637-639 Parker St, Newark, NJ":{"z":"https://www.zillow.com/homes/637-639-Parker-St-Newark-NJ_rb/","o":"https://www.njbrightstar.com/property-search/detail/32/4039421/637-639-parker-st-newark-city-nj-07104/","k":1},"957-959 Olive St, Elizabeth, NJ 07201":{"z":"https://www.zillow.com/homes/957-959-Olive-St-Elizabeth-NJ-07201_rb/","o":"https://www.movoto.com/elizabeth-nj/multi-family/"},"82 E 26th St, Bayonne, NJ 07002":{"z":"https://www.zillow.com/homes/82-E-26th-St-Bayonne-NJ-07002_rb/","o":"https://www.redfin.com/NJ/Bayonne/82-E-26th-St-07002/home/36479129","k":1},"306 Grand Ave, Englewood, NJ 07631":{"z":"https://www.zillow.com/homes/306-Grand-Ave-Englewood-NJ-07631_rb/","o":"https://www.zillow.com/homedetails/306-Grand-Ave-Englewood-NJ-07631/"},"523 Richmond St, Elizabeth, NJ 07202":{"z":"https://www.zillow.com/homes/523-Richmond-St-Elizabeth-NJ-07202_rb/","o":"https://www.movoto.com/elizabeth-nj/multi-family/"},"31 Robinson St, Teaneck, NJ 07666":{"z":"https://www.zillow.com/homes/31-Robinson-St-Teaneck-NJ-07666_rb/","o":"https://www.remax.com/nj/teaneck/home-details/31-robinson-st-teaneck-nj-07666/8829105519879222379/M00000448/25000603"},"99 Kansas St, Hackensack, NJ 07601":{"z":"https://www.zillow.com/homes/99-Kansas-St-Hackensack-NJ-07601_rb/","o":"https://www.remax.com/nj/hackensack-city/home-details/99-kansas-st-hackensack-nj-07601/4026568558615042097/M00000449/4008636"},"314 Atlantic St, Hackensack, NJ 07601":{"z":"https://www.zillow.com/homes/314-Atlantic-St-Hackensack-NJ-07601_rb/","o":"https://www.redfin.com/NJ/Hackensack/314-Atlantic-St-07601/home/35754015","k":1},"723 Kennedy Blvd, Bayonne, NJ 07002":{"z":"https://www.zillow.com/homes/723-Kennedy-Blvd-Bayonne-NJ-07002_rb/","o":"https://www.redfin.com/NJ/Bayonne/723-Kennedy-Blvd-07002/home/36467595","k":1},"197 Garfield Ave, Jersey City, NJ 07305":{"z":"https://www.zillow.com/homes/197-Garfield-Ave-Jersey-City-NJ-07305_rb/","o":"https://www.newjerseyrealestatenetwork.com/property-search/detail/97/260000064/197-garfield-ave-jersey-city-nj-07305/","k":1},"17 Westview Terrace, Teaneck, NJ 07666":{"z":"https://www.zillow.com/homes/17-Westview-Terrace-Teaneck-NJ-07666_rb/","o":"https://www.compass.com/homes-for-sale/teaneck-nj-07666/multi-family/"},"383 Haynes St, Hackensack, NJ 07601":{"z":"https://www.zillow.com/homes/383-Haynes-St-Hackensack-NJ-07601_rb/","o":"https://www.homes.com/property/383-haynes-st-hackensack-nj/k13hrkwwtgwzf/"},"98 W 15th St, Bayonne, NJ 07002":{"z":"https://www.zillow.com/homes/98-W-15th-St-Bayonne-NJ-07002_rb/","o":"https://www.homes.com/bayonne-nj/multi-family-homes-for-sale/"},"37 E 31st St, Bayonne, NJ 07002":{"z":"https://www.zillow.com/homes/37-E-31st-St-Bayonne-NJ-07002_rb/","o":"https://www.homes.com/bayonne-nj/multi-family-homes-for-sale/"},"205 Broughton Ave, Bloomfield, NJ 07003":{"z":"https://www.zillow.com/homes/205-Broughton-Ave-Bloomfield-NJ-07003_rb/","o":"https://www.redfin.com/NJ/Bloomfield/205-Broughton-Ave-07003/home/36119091","k":1},"858 Avenue C, Bayonne, NJ 07002":{"z":"https://www.zillow.com/homes/858-Avenue-C-Bayonne-NJ-07002_rb/","o":"https://www.homes.com/property/858-avenue-c-bayonne-nj/8m6ghhms91cqd/"},"95 Crawford St, East Orange, NJ 07018":{"z":"https://www.zillow.com/homes/95-Crawford-St-East-Orange-NJ-07018_rb/","o":"https://www.homes.com/east-orange-nj/multi-family-homes-for-sale/"},"76 Amherst St, East Orange, NJ 07018":{"z":"https://www.zillow.com/homes/76-Amherst-St-East-Orange-NJ-07018_rb/","o":"https://www.homes.com/east-orange-nj/multi-family-homes-for-sale/"},"613 S 20th St, Irvington, NJ 07111":{"z":"https://www.zillow.com/homes/613-S-20th-St-Irvington-NJ-07111_rb/","o":"https://www.compass.com/listing/613-south-20th-street-irvington-nj-07111/1750970402090437329/","k":1},"17 Cottage Place, East Orange, NJ 07017":{"z":"https://www.zillow.com/homes/17-Cottage-Place-East-Orange-NJ-07017_rb/","o":"https://www.homes.com/east-orange-nj/multi-family-homes-for-sale/"},"54 Broughton Ave, Bloomfield, NJ 07003":{"z":"https://www.zillow.com/homes/54-Broughton-Ave-Bloomfield-NJ-07003_rb/","o":"https://map.realtyonegroup.com/multi-family/njm/26003689/54-broughton-avenue-bloomfield-nj-07003","k":1},"80 Belleville Ave, Bloomfield, NJ 07003":{"z":"https://www.zillow.com/homedetails/80-Belleville-Ave-Bloomfield-NJ-07003/38630758_zpid/","x":1,"o":"https://www.zillow.com/homedetails/80-Belleville-Ave-Bloomfield-NJ-07003/38630758_zpid/"},"509-511 Ridge St, Newark, NJ":{"z":"https://www.zillow.com/homes/509-511-Ridge-St-Newark-NJ_rb/","o":"https://www.homes.com/property/509-511-ridge-st-newark-nj/mjdbq43bzvlkc/"},"495 S Clinton St, East Orange, NJ 07018":{"z":"https://www.zillow.com/homedetails/495-S-Clinton-St-East-Orange-NJ-07018/38647578_zpid/","x":1,"o":"https://www.zillow.com/homedetails/495-S-Clinton-St-East-Orange-NJ-07018/38647578_zpid/"},"10 Almira St, Bloomfield, NJ 07003":{"z":"https://www.zillow.com/homes/10-Almira-St-Bloomfield-NJ-07003_rb/","o":"https://www.coldwellbankerhomes.com/nj/bloomfield/10-almira-st/pid_68627988/"},"415 Central Blvd, Fort Lee, NJ 07024":{"z":"https://www.zillow.com/homedetails/415-Central-Blvd-Fort-Lee-NJ-07024/37906149_zpid/","x":1,"o":"https://www.zillow.com/homedetails/415-Central-Blvd-Fort-Lee-NJ-07024/37906149_zpid/"},"424 Myrtle Ave, Fort Lee, NJ 07024":{"z":"https://www.zillow.com/homes/424-Myrtle-Ave-Fort-Lee-NJ-07024_rb/","o":"https://www.madisonadams.com/listings/25025481-424--myrtle-avenue-fort%20lee-nj-07024"},"422 Myrtle Ave, Fort Lee, NJ 07024":{"z":"https://www.zillow.com/homes/422-Myrtle-Ave-Fort-Lee-NJ-07024_rb/","o":"https://www.njmls.com/listings/index.cfm?action=dsp.info&mlsnum=25025500&dayssince=15&countysearch=true"},"805 Fairview Ln, Fort Lee, NJ 07024":{"z":"https://www.zillow.com/homes/805-Fairview-Ln-Fort-Lee-NJ-07024_rb/","o":"https://www.njmls.com/listings/index.cfm?action=dsp.info&mlsnum=25019332"},"1543 11th St, Fort Lee, NJ 07024":{"z":"https://www.zillow.com/homedetails/1543-11th-St-Fort-Lee-NJ-07024/248791103_zpid/","x":1,"o":"https://www.zillow.com/homedetails/1543-11th-St-Fort-Lee-NJ-07024/248791103_zpid/"}};
+// so URL absoluta http(s), normalizada, sem aspas nem <>; senao ''
+window.urlSegura=function(u){
+  u=String(u==null?'':u).trim();
+  if(!/^https?:[/]{2}/i.test(u)) return '';
+  try{ u=new URL(u).href; }catch(e){ return ''; }
+  return /^https?:[/]{2}/.test(u)&&!/["'<>`]/.test(u)?u:'';
+};
+// <a> montado pela API do DOM: o navegador escapa o href. URL recusada = ''
+window.linkSeguro=function(u,texto,estilo){
+  var h=window.urlSegura(u); if(!h) return '';
+  var a=document.createElement('a');
+  a.className='plink'; a.setAttribute('href',h); a.target='_blank'; a.rel='noopener';
+  if(estilo) a.setAttribute('style',estilo);
+  a.textContent=texto;
+  return a.outerHTML;
+};
 window.linkAnuncio=function(addr,url){
   var d=LINK_ST[addr]||{};
-  var zil=d.z||('https://www.zillow.com/homes/'+encodeURIComponent(String(addr||'').replace(/[^A-Za-z0-9 ]/g,'').trim().replace(/\s+/g,'-'))+'_rb/');
-  var portal=d.o||url||'';
+  var zil=window.urlSegura(d.z)||('https://www.zillow.com/homes/'+encodeURIComponent(String(addr||'').replace(/[^A-Za-z0-9 ]/g,'').trim().replace(/\s+/g,'-'))+'_rb/');
+  var portal=window.urlSegura(d.o||url);
   var busca='https://www.google.com/search?q='+encodeURIComponent('"'+String(addr||'').replace(/"/g,'')+'" for sale');
   // ordem de evidência: zpid exato > portal testado > busca no zillow
   var url1, exato;
@@ -187,6 +204,8 @@ window.linkAnuncio=function(addr,url){
   html,body{background:#0A0A0C !important;color:#fff !important}
   body{padding:0 !important;font-family:"Inter",system-ui,sans-serif !important}
   header.nav,.wrap,footer{display:none !important}
+  /* no celular a home nao tem nav no topo e o <main> e o desktop (escondido): o 'pular' so atrapalharia */
+  #pular{display:none !important}
   .mhome{display:block !important;max-width:520px;margin:0 auto;padding-bottom:12px;
     --gold:#F0A93B;--card:#131317;--line:#24242B;--dim:#93939B;--dim2:#6E6E77;
     --g:#35C77A;--y:#F0B23C;--r:#E2564A}
@@ -194,7 +213,7 @@ window.linkAnuncio=function(addr,url){
   .mhome .ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;display:block}
   /* hero */
   .mhome .ihero{position:relative;height:500px;overflow:hidden}
-  .mhome .ihero .bg{position:absolute;inset:0;background:url("img/lux2.png") center/cover}
+  .mhome .ihero .bg{position:absolute;inset:0;background:url("img/lux2.webp") center/cover}
   .mhome .ihero .sh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,6,9,.86),rgba(6,6,9,.32) 38%,rgba(6,6,9,.5) 68%,#0A0A0C)}
   .mhome .ihero .in{position:relative;z-index:2;padding:24px 20px 0}
   .mhome .brand{display:flex;align-items:center;gap:12px}
@@ -224,6 +243,9 @@ window.linkAnuncio=function(addr,url){
   .mhome .pc{background:var(--card);border:1px solid var(--line);border-radius:17px;overflow:hidden;cursor:pointer}
   .mhome .pc .ph{position:relative;height:152px;background:#1A1A20}
   .mhome .pc .ph img{width:100%;height:100%;object-fit:cover;display:block}
+  .mhome .pc .ph .ilus{display:none}
+  .mhome .pc .ph.gerada .ilus{display:block;position:absolute;left:10px;bottom:10px;font-size:.66rem;font-weight:700;
+    padding:3px 8px;border-radius:7px;background:rgba(10,10,14,.85);color:#fff}
   .mhome .pill{position:absolute;top:10px;left:10px;display:inline-flex;align-items:center;gap:6px;background:#fff;color:#15151A;
     border-radius:99px;padding:5px 11px;font-size:.73rem;font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.28)}
   .mhome .pill i{width:7px;height:7px;border-radius:99px;background:var(--gold)}
@@ -267,7 +289,7 @@ window.linkAnuncio=function(addr,url){
   .mhome .tile .lb{font-size:.73rem;font-weight:600;color:#E8E8ED;text-align:center}
   /* mapa */
   .mhome .mapc{position:relative;display:block;border-radius:18px;overflow:hidden;border:1px solid var(--line);height:205px}
-  .mhome .mapc .im{position:absolute;inset:0;background:url("img/iso-map.jpg") center/cover}
+  .mhome .mapc .im{position:absolute;inset:0;background:url("img/iso-map.webp") center/cover}
   .mhome .mapc .ov{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(6,6,9,.85))}
   .mhome .mapc .tx{position:absolute;left:17px;right:78px;bottom:17px;z-index:2}
   .mhome .mapc .tx b{font-size:1.24rem;font-weight:700}
@@ -279,6 +301,10 @@ window.linkAnuncio=function(addr,url){
   .mhome .auc{background:var(--card);border:1px solid rgba(240,169,59,.28);border-radius:17px;overflow:hidden}
   .mhome .ar{display:flex;align-items:center;gap:14px;padding:14px 15px}
   .mhome .ar+.ar{border-top:1px solid var(--line)}
+  .mhome .ar[hidden]{display:none}
+  .mhome .precos{margin:10px 0 0;text-align:center;font-size:.72rem;color:var(--dim)}
+  .mhome .aucvazio{margin:0;padding:14px 15px;font-size:.84rem;color:var(--dim)}
+  .mhome .aucnota{margin:8px 2px 0;font-size:.72rem;color:var(--dim)}
   .mhome .ar .dt{width:58px;flex-shrink:0;text-align:center;border:1px solid var(--line);border-radius:11px;padding:7px 0;background:#17171C}
   .mhome .ar .dt b{display:block;font-size:1.38rem;font-weight:800;color:var(--gold);line-height:1}
   .mhome .ar .dt s{display:block;text-decoration:none;font-size:.61rem;color:var(--dim);letter-spacing:.1em;margin-top:2px}
@@ -290,210 +316,22 @@ window.linkAnuncio=function(addr,url){
   .mhome .ar .cv{color:var(--dim2)}.mhome .ar .cv .ico{width:17px;height:17px;stroke-width:2}
 }
 </style>
-<style id="appcss">
-.appbar,.appsheet{display:none}
-/* ===== modal de detalhe da casa (usado na home e na lista) ===== */
-.hmodal{display:none;position:fixed;inset:0;z-index:9700;background:rgba(6,8,14,.62);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
-.hmodal.open{display:block}
-@keyframes houseUp{from{transform:translateY(7%);opacity:.5}to{transform:translateY(0);opacity:1}}
-.hmodal .hcard{position:absolute;left:0;right:0;bottom:0;max-width:600px;margin:0 auto;max-height:92vh;overflow-y:auto;background:#15151B;color:#F1F1EE;border-radius:24px 24px 0 0;border-top:1px solid rgba(255,255,255,.1);font-family:"Inter",system-ui,sans-serif;box-shadow:0 -20px 60px -20px rgba(0,0,0,.7);animation:houseUp .24s ease}
-.hmodal .hhead{position:sticky;top:0;background:#15151B;display:flex;align-items:center;gap:10px;padding:15px 18px 12px;border-bottom:1px solid rgba(255,255,255,.07);z-index:2}
-.hmodal .hv{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:.8rem;padding:6px 13px;border-radius:999px}
-.hmodal .hv .d{width:8px;height:8px;border-radius:50%}
-.hmodal .hx{margin-left:auto;width:34px;height:34px;border-radius:50%;background:#242430;border:0;color:#9A9AA2;font-size:.85rem;cursor:pointer}
-.hmodal .hbody{padding:16px 18px 26px}
-.hmodal .haddr{font-weight:800;font-size:1.25rem;letter-spacing:-.01em;line-height:1.2}
-.hmodal .hsub{color:#9A9AA2;font-size:.85rem;margin-top:4px}
-.hmodal .hprice{font-size:1.7rem;font-weight:800;margin:15px 0 1px}
-.hmodal .hrent{color:#9A9AA2;font-size:.83rem}
-.hmodal .hgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:16px 0}
-.hmodal .hstat{background:#1B1B22;border:1px solid rgba(255,255,255,.07);border-radius:13px;padding:11px 13px}
-.hmodal .hstat .k{font-size:.63rem;text-transform:uppercase;letter-spacing:.04em;color:#8B8B94;font-weight:600}
-.hmodal .hstat .v{font-size:1.1rem;font-weight:800;margin-top:3px}
-.hmodal .hstat .v.g{color:#3FB56B}.hmodal .hstat .v.y{color:#D3A53A}.hmodal .hstat .v.r{color:#DB5B4E}
-.hmodal .htrig{background:rgba(240,169,59,.1);border:1px solid rgba(240,169,59,.3);border-radius:12px;padding:11px 13px;font-size:.84rem;color:#F5C06B;margin-bottom:12px}
-.hmodal .hnote{font-size:.85rem;color:#C7C7CC;line-height:1.5;margin-bottom:12px}
-.hmodal .hsit{border-radius:12px;padding:11px 13px;margin-bottom:13px;font-weight:700;font-size:.9rem}
-.hmodal .hsit.vendido{background:#DB5B4E;color:#fff}
-.hmodal .hsit.removido{background:rgba(240,169,59,.14);border:1px solid rgba(240,169,59,.4);color:#F5C06B}
-.hmodal .hsit span{display:block;font-weight:400;font-size:.72rem;opacity:.85;margin-top:2px}
-.hmodal .hchart{background:#17171E;border:1px dashed rgba(255,255,255,.15);border-radius:13px;padding:15px;text-align:center;color:#8B8B94;font-size:.78rem;margin-bottom:14px}
-.hmodal .hlnota{font-size:.72rem;color:#8B8B94;margin-top:9px;line-height:1.4}
-.hmodal .hlnota a{color:#F0A93B;text-decoration:underline}
-.hmodal .dd{margin:16px 0 4px;border-top:1px solid rgba(255,255,255,.09);padding-top:16px}
-.hmodal .dd h4{font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;color:#9A9AA2;margin:0 0 10px;font-weight:700}
-.hmodal .dd h4+h4{margin-top:16px}
-.hmodal .dda{border-radius:11px;padding:10px 12px;margin-bottom:8px;font-size:.82rem;line-height:1.46}
-.hmodal .dda.alto{background:rgba(219,91,78,.14);border-left:3px solid #DB5B4E;color:#F1B6AF}
-.hmodal .dda.medio{background:rgba(233,165,66,.13);border-left:3px solid #E9A542;color:#F3CB83}
-.hmodal .dda.info{background:rgba(255,255,255,.05);border-left:3px solid #6C7076;color:#BBC0C7}
-.hmodal .ddc{list-style:none;padding:0;margin:0}
-.hmodal .ddc li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:.83rem;align-items:baseline}
-.hmodal .ddc li:last-child{border-bottom:0}
-.hmodal .ddc .bx{flex-shrink:0;width:15px;color:#3FB56B;font-weight:800}
-.hmodal .ddc .bx.no{color:#7E828A}
-.hmodal .ddc .it{color:#EAEAEE;font-weight:650}
-.hmodal .ddc .nt{color:#9A9AA2}
-.hmodal .ddp{margin-top:13px;background:rgba(240,169,59,.1);border:1px solid rgba(240,169,59,.26);border-radius:11px;padding:11px 13px;font-size:.85rem;color:#F0CE93;line-height:1.5}
-.hmodal .ddp b{color:#F5DFB0}
-.hmodal .hcta{display:flex;gap:10px}
-.hmodal .hcta a{flex:1;text-align:center;padding:13px;border-radius:12px;font-weight:700;font-size:.88rem;text-decoration:none}
-.hmodal .hcta .primary{background:#F0A93B;color:#141419}
-.hmodal .hcta .ghost{background:#1B1B22;border:1px solid rgba(255,255,255,.1);color:#E7E7EA}
-@media(max-width:640px){
-  /* ===== re-tema DARK app no mobile (reverte a casca clara do shell2) =====
-     O site tem DOIS temas: claro (build_shell.py, desktop) e este escuro
-     (mobile <=640px). Toda variavel de cor precisa existir nos DOIS — se uma
-     faltar aqui, ela vaza do tema claro e some no fundo escuro (e vice-versa).
-     Ja aconteceu com --prose duas vezes, em direcoes opostas.
-     testes.py trava isso: compara os dois :root e falha se divergirem. */
-  :root{
-    --bg:#0C0C10;--panel:#141419;--p2:#1B1B22;--panel2:#1B1B22;--surface:#141419;--surface2:#1B1B22;--s:#141419;
-    --line:rgba(255,255,255,.09);--ink:#F1F1EE;--prose:#D6D6DA;--dim:#9A9AA2;--dimmer:#8C8C94;--faint:#8C8C94;--mut:#9A9AA2;
-    /* -ink: no escuro, versoes CLARAS pra texto de chip sobre a tinta escura do
-       semaforo (bright #D3A53A sobre tinta ambar dava 2,28:1). Espelha o build_shell. */
-    --g-ink:#8FD69B;--y-ink:#EFCB7E;--r-ink:#F0A79C;
-    --accent:#F0A93B;--accent-ink:#141419;--acc:#F0A93B;--brand:#F0A93B;
-    --buy:#3FB56B;--watch:#D3A53A;--pass:#DB5B4E;--g:#3FB56B;--y:#D3A53A;--r:#DB5B4E;--green:#3FB56B;--amber:#D3A53A;--red:#DB5B4E;
-    --buy-bg:rgba(63,181,107,.14);--watch-bg:rgba(211,165,58,.16);--pass-bg:rgba(219,91,78,.14);
-  }
-  html{overflow-x:hidden}
-  html,body{background:#0C0C10 !important;color:#F1F1EE !important;overflow-x:hidden !important;
-    background-image:radial-gradient(680px 460px at 82% 0,rgba(240,169,59,.09),transparent 60%) !important}
-  img,table,pre,canvas,iframe{max-width:100%}
-  /* nav editorial vira barra de app escura e slim */
-  .enav{background:rgba(12,12,16,.82) !important;border-bottom:1px solid rgba(255,255,255,.08) !important}
-  .enav .ewrap{height:54px;padding:0 18px}
-  .elogo{color:#F1F1EE !important;font-size:.8rem}
-  /* footer editorial escuro combina; só reduz o respiro sobre a tab bar */
-  .efoot{margin-top:30px}
-  body{padding-bottom:78px}
-  .enav .epill{display:none}
-  /* ===== reflow do conteúdo editorial (evita corte horizontal no mobile) ===== */
-  .wrap,.ewrap{max-width:100% !important;padding-left:16px !important;padding-right:16px !important}
-  .hero{padding:20px 0 4px !important}
-  h1{font-size:1.5rem !important;line-height:1.16;letter-spacing:-.02em;overflow-wrap:anywhere}
-  .lead,.sub-lead,.intro{font-size:.92rem !important}
-  section,.readout,.warn,.srcnote,.cnt,.card,.panel,.block,.grid,.cols{max-width:100%}
-  /* linhas de filtro/controle empilham em coluna cheia */
-  .controls,.filters,.toolbar,.bar-row{flex-direction:column !important;align-items:stretch !important}
-  .controls>*,.filters>*{width:100% !important;min-width:0 !important}
-  .search,.csel,.sel,input,select{max-width:100% !important}
-  /* chips rolam na horizontal em vez de cortar */
-  .chips{flex-wrap:nowrap !important;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
-  .chips::-webkit-scrollbar{display:none}
-  /* tabelas largas rolam dentro do próprio contêiner */
-  .tablewrap,.table-wrap,.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
-  /* ===== tab bar ===== */
-  .appbar{display:flex;position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:640px;z-index:9500;
-    background:rgba(21,21,27,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-    border-top:1px solid rgba(255,255,255,.09);padding:9px 8px calc(9px + env(safe-area-inset-bottom))}
-  .appbar .atab{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;padding:5px 0;
-    color:#8B8B94;font-size:.64rem;font-weight:600;font-family:"Inter",system-ui,sans-serif;
-    background:none;border:0;cursor:pointer;text-decoration:none}
-  .appbar .atab .ai{display:block;line-height:0}
-  .appbar .atab .ai svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-  .appbar .atab.on{color:#F0A93B}
-  .appbar .atab.on .ai svg{stroke-width:1.95}
-  .appbar .atab.on::before{content:"";position:absolute;top:-9px;width:32px;height:3px;border-radius:0 0 3px 3px;background:#F0A93B}
-  /* ===== folha "Mais" ===== */
-  .appsheet{position:fixed;inset:0;z-index:9600;background:rgba(6,8,14,.55);backdrop-filter:blur(3px)}
-  .appsheet.open{display:block}
-  .appsheet .sheet-card{position:absolute;left:0;right:0;bottom:0;max-width:640px;margin:0 auto;background:#15151B;
-    border-radius:24px 24px 0 0;border-top:1px solid rgba(255,255,255,.09);
-    padding:16px 18px calc(20px + env(safe-area-inset-bottom));animation:sheetUp .22s ease}
-  @keyframes sheetUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
-  .appsheet .sheet-h{display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:1rem;color:#F2F2EF;
-    font-family:"Inter",system-ui,sans-serif;margin-bottom:14px}
-  .appsheet .sheet-h .x{width:32px;height:32px;border-radius:50%;background:#242430;display:grid;place-items:center;color:#8B8B94;cursor:pointer;font-size:.8rem}
-  .appsheet .sheet-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .appsheet .sheet-grid a{display:flex;align-items:center;gap:10px;background:#1B1B22;border:1px solid rgba(255,255,255,.07);
-    border-radius:14px;padding:13px 14px;color:#E7E7EA;font-size:.86rem;font-weight:600;
-    font-family:"Inter",system-ui,sans-serif;text-decoration:none}
-  .appsheet .sheet-grid a .e{display:grid;place-items:center;width:31px;height:31px;border-radius:9px;flex-shrink:0;
-    border:1px solid rgba(240,169,59,.42);color:#F0A93B;background:rgba(240,169,59,.12)}
-  .appsheet .sheet-grid a .e svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-}
-</style>
-<style id="mercadocss">
-:is(.hmodal,#pcontent) .mbloco{background:#17171E;border:1px solid rgba(255,255,255,.08);border-radius:14px;
-  padding:13px 14px;margin-bottom:12px}
-:is(.hmodal,#pcontent) .mh{font-size:.66rem;text-transform:uppercase;letter-spacing:.06em;color:#8B8B94;
-  font-weight:700;margin-bottom:10px}
-:is(.hmodal,#pcontent) .mh span{background:rgba(255,255,255,.07);color:#A9A9B2;border-radius:999px;
-  padding:2px 7px;margin-left:6px;letter-spacing:.02em;font-weight:600;text-transform:none}
-:is(.hmodal,#pcontent) .mrolo{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -2px}
-:is(.hmodal,#pcontent) .mtab{width:100%;border-collapse:collapse;font-size:.78rem;min-width:430px}
-:is(.hmodal,#pcontent) .mtab th,:is(.hmodal,#pcontent) .mtab td{padding:7px 8px;text-align:right;white-space:nowrap;
-  font-variant-numeric:tabular-nums}
-:is(.hmodal,#pcontent) .mtab thead th{font-size:.6rem;text-transform:uppercase;letter-spacing:.05em;
-  color:#75757E;font-weight:700;border-bottom:1px solid rgba(255,255,255,.09)}
-:is(.hmodal,#pcontent) .mtab tbody th{text-align:left;font-weight:600;color:#E4E4E8}
-:is(.hmodal,#pcontent) .mtab tbody th span{display:block;font-size:.66rem;color:#75757E;font-weight:500;
-  letter-spacing:.01em}
-:is(.hmodal,#pcontent) .mtab tbody tr{border-bottom:1px solid rgba(255,255,255,.05)}
-:is(.hmodal,#pcontent) .mtab tbody tr:last-child{border-bottom:0}
-:is(.hmodal,#pcontent) .mtab tr.on{background:rgba(255,255,255,.045)}
-:is(.hmodal,#pcontent) .mtab tr.on th{color:#fff}
-:is(.hmodal,#pcontent) .mtab .g{color:#3FB56B;font-weight:700}
-:is(.hmodal,#pcontent) .mtab .y{color:#D3A53A;font-weight:700}
-:is(.hmodal,#pcontent) .mtab .r{color:#DB5B4E;font-weight:700}
-:is(.hmodal,#pcontent) .mnota{font-size:.7rem;color:#83838C;line-height:1.55;margin-top:10px}
-/* No celular a tabela não cabe em 5 colunas e cortava justamente Sobra/mês.
-   O DSCR sai: ele já aparece no quadro de métricas logo acima do bloco. */
-@media(max-width:560px){
-  :is(.hmodal,#pcontent) .mtab{min-width:0;font-size:.74rem}
-  :is(.hmodal,#pcontent) .mtab th,:is(.hmodal,#pcontent) .mtab td{padding:7px 4px}
-  :is(.hmodal,#pcontent) .mtab .dsc{display:none}
-}
-:is(.hmodal,#pcontent) .mlist{display:grid;gap:7px}
-:is(.hmodal,#pcontent) .mli{display:flex;justify-content:space-between;gap:12px;align-items:baseline;
-  font-size:.79rem}
-:is(.hmodal,#pcontent) .mli span{color:#8B8B94}
-:is(.hmodal,#pcontent) .mli b{color:#EDEDF1;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
-:is(.hmodal,#pcontent) .mli b.g{color:#3FB56B}:is(.hmodal,#pcontent) .mli b.r{color:#DB5B4E}
-:is(.hmodal,#pcontent) .mli b i{color:#75757E;font-style:normal;font-weight:600;font-size:.86em;margin-left:3px}
-:is(.hmodal,#pcontent) .mli span em{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:7px}
-:is(.hmodal,#pcontent) .mli.tot{border-top:1px solid rgba(255,255,255,.09);margin-top:8px;padding-top:8px}
-:is(.hmodal,#pcontent) .mroi{font-size:2rem;font-weight:800;letter-spacing:-.02em;line-height:1;color:#fff;
-  margin-bottom:12px;font-variant-numeric:tabular-nums}
-:is(.hmodal,#pcontent) .mroi small{display:block;font-size:.68rem;font-weight:500;color:#8B8B94;
-  letter-spacing:0;margin-top:5px}
-:is(.hmodal,#pcontent) .mbar{display:flex;height:9px;border-radius:5px;overflow:hidden;margin-bottom:11px;
-  background:rgba(255,255,255,.06)}
-:is(.hmodal,#pcontent) .mbar i{display:block}
-:is(.hmodal,#pcontent) .mli b i{font-style:normal;color:#75757E;font-weight:500;font-size:.86em}
-:is(.hmodal,#pcontent) .malerta{background:rgba(219,91,78,.1);border:1px solid rgba(219,91,78,.32);
-  border-radius:11px;padding:11px 13px;margin-top:11px;font-size:.75rem;line-height:1.6;
-  color:#E8A79F}
-:is(.hmodal,#pcontent) .malerta b{color:#FFC8C0}
-:is(.hmodal,#pcontent) .mcons{background:rgba(0,0,0,.28);border-radius:10px;padding:10px 11px;
-  margin-top:10px}
-:is(.hmodal,#pcontent) .mch{font-size:.62rem;text-transform:uppercase;letter-spacing:.06em;
-  color:#C99A93;font-weight:700;margin-bottom:8px}
-:is(.hmodal,#pcontent) .mcg{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
-:is(.hmodal,#pcontent) .mcg>div{display:flex;flex-direction:column;gap:2px}
-:is(.hmodal,#pcontent) .mcg span{font-size:.62rem;text-transform:uppercase;letter-spacing:.04em;
-  color:#9A8580;font-weight:600}
-:is(.hmodal,#pcontent) .mcg b{font-size:.95rem;font-weight:800;color:#EDE0DE;
-  font-variant-numeric:tabular-nums}
-:is(.hmodal,#pcontent) .mcg b.g{color:#3FB56B}
-:is(.hmodal,#pcontent) .mcg b.y{color:#D3A53A}
-:is(.hmodal,#pcontent) .mcg b.r{color:#FF6E5E}
-:is(.hmodal,#pcontent) .mcnota{font-size:.68rem;color:#A98F8A;line-height:1.55;margin-top:9px}
-/* painel de cidade do mapa (só existe em mapa.html, tema escuro) */
-#cmerc{margin-top:9px;padding-top:9px;border-top:1px solid rgba(255,255,255,.09)}
-#cmerc:empty{display:none;margin:0;padding:0;border:0}
-#cmerc .cmt{font-size:.6rem;text-transform:uppercase;letter-spacing:.07em;color:#74747C;
-  font-weight:700;margin-bottom:6px}
-#cmerc .cmi{display:flex;justify-content:space-between;gap:10px;align-items:baseline;
-  font-size:.72rem;line-height:1.75}
-#cmerc .cmi span{color:#8B8B94}
-#cmerc .cmi b{color:#EDEDF1;font-weight:700;font-variant-numeric:tabular-nums}
-#cmerc .cmi i{color:#74747C;font-style:normal;font-weight:500;font-size:.92em}
-</style>
+<link id="appcss" rel="stylesheet" href="assets/app.css?v=2a64c35693">
+<!--META-->
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="assets/icone.svg?v=e367608b09" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="IHouse">
+<meta property="og:title" content="IHouse — oportunidades imobiliárias a 30 mi da ponte GW">
+<meta property="og:description" content="IHouse · Projetos & Casas — sistema de oportunidades imobiliárias num raio de 30 milhas da George Washington Bridge (New Jersey e New York): mapa, leilões, buy & hold e estratégias. Cada imóvel vira um veredito no semáforo.">
+<meta name="twitter:card" content="summary">
+<!--/META-->
+<link id="mercadocss" rel="stylesheet" href="assets/mercado.css?v=70845b1c3e">
 </head>
 <body>
+<a id="pular" class="pular" href="#conteudo">Pular para o conteúdo</a>
+<!--CONGELADO--><aside class="congelado" aria-label="Aviso do site"><p>Dados congelados — preços de jul/2026. Este site não é mais atualizado.</p></aside><!--/CONGELADO-->
 <div class="mhome">
 
   <header class="ihero">
@@ -503,9 +341,9 @@ window.linkAnuncio=function(addr,url){
         <svg class="mark" viewBox="0 0 24 24"><path d="M3.5 10.6 12 3.4l8.5 7.2"/><path d="M5.6 9.6V20.6h12.8V9.6"/><path d="M10 20.6v-5.2h4v5.2"/></svg>
         <div><div class="nm">IHouse</div><span class="tg">PROJETOS &amp; CASAS</span></div>
       </div>
-      <div class="nj">NEW JERSEY</div>
+      <div class="nj">30 MI DA PONTE GW</div>
       <h1 class="hl">Seu próximo<br><em>investimento</em><br>começa aqui.</h1>
-      <div class="loc"><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg> NEW JERSEY, EUA</div>
+      <div class="loc"><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg> NEW JERSEY &amp; NEW YORK, EUA</div>
     </div>
     <div class="dots"><i class="on"></i><i></i><i></i></div>
   </header>
@@ -513,17 +351,17 @@ window.linkAnuncio=function(addr,url){
   <section class="sec">
     <div class="sh-row"><svg class="fi" viewBox="0 0 24 24"><path d="M12 22c4.2 0 6.6-2.8 6.6-6.3 0-4.2-3.3-5.4-3.3-9.7 0 0-3.2 2-3.2 5.3 0-2.2-2.2-3.3-2.2-3.3S5.4 11 5.4 15.7C5.4 19.2 7.8 22 12 22z"/></svg>
       <h2>Melhores oportunidades</h2><a class="more" href="lista.html">ver todas <svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></div>
-    <div class="carousel"><article class="pc" onclick="openHouse(HG[0])"><div class="ph"><img src="img/fac-quad.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-quad.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">201-203 Watchung Ave</div><div class="mt">West Orange • 4-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 10,9%</span><span class="cf">+US$ 2.693/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[1])"><div class="ph"><img src="img/fac-quad.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-quad.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">9 Joyce St</div><div class="mt">West Orange • 4-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 10,0%</span><span class="cf">+US$ 2.448/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[2])"><div class="ph"><img src="img/fac-quad.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-quad.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">25 Greenville Ave</div><div class="mt">Jersey City • 4-family (quadplex)</div><div class="hr"></div><div class="fin"><span class="cap">cap 9,2%</span><span class="cf">+US$ 2.089/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[3])"><div class="ph"><img src="img/fac-single.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-single.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">13 Bayside Pl</div><div class="mt">Jersey City • 2-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,4%</span><span class="cf">+US$ 1.031/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[4])"><div class="ph"><img src="https://pi.movoto.com/p/451/4041282_0_ZFeurn_t.jpeg" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-quad.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">407 Jefferson Ave</div><div class="mt">Elizabeth • 4-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 9,8%</span><span class="cf">+US$ 1.990/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[5])"><div class="ph"><img src="https://zimg.paragon.ice.com/ParagonImages/Property/PB/HUDSON/260005411/0/0/0/9212b8962fdd8fa851453d83da230e06/0/ea57d56be0413b4ea6797988f10febd5/260005411-ba56e462-ad93-4bd1-affe-67538f1ed587.JPG" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-single.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">166 Cator Ave</div><div class="mt">Jersey City • 2-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,3%</span><span class="cf">+US$ 905/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[6])"><div class="ph"><img src="img/fac-single.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-single.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">24 Dean St</div><div class="mt">West Orange • 2-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,8%</span><span class="cf">+US$ 870/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[7])"><div class="ph"><img src="img/fac-3fam.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-3fam.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">136 Park Ave</div><div class="mt">Englewood • 3-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,2%</span><span class="cf">+US$ 1.017/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[8])"><div class="ph"><img src="img/fac-condo.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-condo.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">12 Rutgers Dr #12</div><div class="mt">Newark • condo/townhouse</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,2%</span><span class="cf">+US$ 329/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[9])"><div class="ph"><img src="img/fac-3fam.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-3fam.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">65 38th St</div><div class="mt">Irvington • 3-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,7%</span><span class="cf">+US$ 918/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[10])"><div class="ph"><img src="https://ssl.cdn-redfin.com/photo/120/mbpaddedwide/500/genMid.26021500_5.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-3fam.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">126 Scofield St</div><div class="mt">Newark • 3-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 7,7%</span><span class="cf">+US$ 843/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[11])"><div class="ph"><img src="img/fac-single.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='img/fac-single.jpg'"><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">149 Pomona Ave</div><div class="mt">Newark • single-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 7,8%</span><span class="cf">+US$ 215/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article></div>
+    <div class="carousel"><article class="pc" onclick="openHouse(HG[0])"><div class="ph gerada"><img src="img/fac-quad.webp" alt="Ilustração gerada (não é foto do imóvel): 201-203 Watchung Ave, West Orange, NJ" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">201-203 Watchung Ave</div><div class="mt">West Orange • 4-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 10,9%</span><span class="cf">+US$ 2.693/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[1])"><div class="ph gerada"><img src="img/fac-quad.webp" alt="Ilustração gerada (não é foto do imóvel): 9 Joyce St, West Orange, NJ" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">9 Joyce St</div><div class="mt">West Orange • 4-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 10,0%</span><span class="cf">+US$ 2.448/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[2])"><div class="ph gerada"><img src="img/fac-quad.webp" alt="Ilustração gerada (não é foto do imóvel): 25 Greenville Ave, Jersey City, NJ 07305" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">25 Greenville Ave</div><div class="mt">Jersey City • 4-family (quadplex)</div><div class="hr"></div><div class="fin"><span class="cap">cap 9,2%</span><span class="cf">+US$ 2.089/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[3])"><div class="ph gerada"><img src="img/fac-single.webp" alt="Ilustração gerada (não é foto do imóvel): 13 Bayside Pl, Jersey City, NJ 07305" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">13 Bayside Pl</div><div class="mt">Jersey City • 2-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,4%</span><span class="cf">+US$ 1.031/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[4])"><div class="ph gerada"><img src="img/fac-quad.webp" alt="Ilustração gerada (não é foto do imóvel): 407 Jefferson Ave, Elizabeth, NJ 07201" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">407 Jefferson Ave</div><div class="mt">Elizabeth • 4-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 9,8%</span><span class="cf">+US$ 1.990/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[5])"><div class="ph gerada"><img src="img/fac-single.webp" alt="Ilustração gerada (não é foto do imóvel): 166 Cator Ave, Jersey City, NJ 07305" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">166 Cator Ave</div><div class="mt">Jersey City • 2-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,3%</span><span class="cf">+US$ 905/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[6])"><div class="ph gerada"><img src="img/fac-single.webp" alt="Ilustração gerada (não é foto do imóvel): 24 Dean St, West Orange, NJ" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">24 Dean St</div><div class="mt">West Orange • 2-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,8%</span><span class="cf">+US$ 870/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[7])"><div class="ph gerada"><img src="img/fac-3fam.webp" alt="Ilustração gerada (não é foto do imóvel): 136 Park Ave, Englewood, NJ 07631" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">136 Park Ave</div><div class="mt">Englewood • 3-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,2%</span><span class="cf">+US$ 1.017/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[8])"><div class="ph gerada"><img src="img/fac-condo.webp" alt="Ilustração gerada (não é foto do imóvel): 12 Rutgers Dr #12, Newark, NJ" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">12 Rutgers Dr #12</div><div class="mt">Newark • condo/townhouse</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,2%</span><span class="cf">+US$ 329/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[9])"><div class="ph gerada"><img src="img/fac-3fam.webp" alt="Ilustração gerada (não é foto do imóvel): 65 38th St, Irvington, NJ 07111" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">65 38th St</div><div class="mt">Irvington • 3-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 8,7%</span><span class="cf">+US$ 918/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[10])"><div class="ph gerada"><img src="img/fac-3fam.webp" alt="Ilustração gerada (não é foto do imóvel): 126 Scofield St, Newark, NJ" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">126 Scofield St</div><div class="mt">Newark • 3-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 7,7%</span><span class="cf">+US$ 843/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article><article class="pc" onclick="openHouse(HG[11])"><div class="ph gerada"><img src="img/fac-single.webp" alt="Ilustração gerada (não é foto do imóvel): 149 Pomona Ave, Newark, NJ" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill"><i></i>Comprar</span><span class="fav" onclick="event.stopPropagation()"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-9.5A4 4 0 0 1 12 7a4 4 0 0 1 7 3.5C19 15.4 12 20 12 20z"/></svg></span></div><div class="pb"><div class="ad">149 Pomona Ave</div><div class="mt">Newark • single-family</div><div class="hr"></div><div class="fin"><span class="cap">cap 7,8%</span><span class="cf">+US$ 215/mês</span></div><div class="cc">Valor estimado de aluguel</div></div></article></div>
   </section>
 
   <section class="sec">
     <div class="panelbox">
       <div class="pbtop">
         <a class="st" href="lista.html"><span class="ring"><svg class="ico" viewBox="0 0 24 24"><path d="M3.5 10.6 12 3.4l8.5 7.2"/><path d="M5.6 9.6V20.6h12.8V9.6"/></svg></span>
-          <div><div class="n">94</div><div class="l">casas classificadas</div></div></a>
+          <div><div class="n">112</div><div class="l">casas classificadas</div></div></a>
         <div class="pbdiv"></div>
         <a class="st" href="leiloes.html"><span class="ring"><svg class="ico" viewBox="0 0 24 24"><path d="M4 21h8"/><path d="M8 21v-6"/><path d="M5.2 9.8 10 5l5 5-4.8 4.8z"/><path d="M12.5 7.5 17 3"/><path d="M14.5 12.5 19 8"/></svg></span>
-          <div><div class="n">137</div><div class="l">leilões ao vivo</div></div></a>
+          <div><div class="n">250</div><div class="l">leilões · coletado em 17/11/2026</div></div></a>
       </div>
       <div class="pbsep"></div>
       <div class="sempills">
@@ -531,6 +369,7 @@ window.linkAnuncio=function(addr,url){
         <a class="sp y" href="lista.html"><i></i><b>12</b> Observar</a>
         <a class="sp r" href="lista.html"><i></i><b>88</b> Passar</a>
       </div>
+      <p class="precos">Preços das casas: jul/2026</p>
     </div>
   </section>
 
@@ -542,21 +381,26 @@ window.linkAnuncio=function(addr,url){
   <section class="sec">
     <div class="sh-row"><h2>Mapa das casas</h2><a class="more" href="mapa.html">abrir <svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></div>
     <a class="mapc" href="mapa.html"><div class="im"></div><div class="ov"></div>
-      <div class="tx"><b>112 pins pelo semáforo</b><p>18 cidades de NJ · crime · flood</p></div>
+      <div class="tx"><b>112 pins pelo semáforo</b><p>20 cidades · crime · flood</p></div>
       <span class="go"><svg class="ico" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></span></a>
   </section>
 
   <section class="sec">
-    <div class="sh-row"><h2>Próximos leilões</h2><a class="more" href="leiloes.html">ver 137 <svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></div>
-    <div class="auc"><a class="ar" href="leiloes.html"><div class="dt"><b>21</b><s>JUL</s></div><div class="mid"><b>166 North Ninth St</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Newark · Essex</p></div><span class="amt">US$ 408k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><a class="ar" href="leiloes.html"><div class="dt"><b>21</b><s>JUL</s></div><div class="mid"><b>144 Shepard Ave</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>East Orange · Essex</p></div><span class="amt">US$ 111k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><a class="ar" href="leiloes.html"><div class="dt"><b>24</b><s>JUL</s></div><div class="mid"><b>1512 Palisade Ave</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Fort Lee · Bergen</p></div><span class="amt">US$ 321k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a></div>
+    <div class="sh-row"><h2>Próximos leilões</h2><a class="more" href="leiloes.html">ver 250 <svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></div>
+    <div class="auc"><a class="ar" href="leiloes.html" data-d="2026-12-02"><div class="dt"><b>02</b><s>DEZ</s></div><div class="mid"><b>1106 East Henry Street</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Linden · Union</p></div><span class="amt">US$ 49k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><a class="ar" href="leiloes.html" data-d="2026-12-02"><div class="dt"><b>02</b><s>DEZ</s></div><div class="mid"><b>1220 East Henry Street</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Linden · Union</p></div><span class="amt">US$ 174k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><a class="ar" href="leiloes.html" data-d="2026-12-02"><div class="dt"><b>02</b><s>DEZ</s></div><div class="mid"><b>1312-16 Field Avenue</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Plainfield · Union</p></div><span class="amt">US$ 374k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><a class="ar" href="leiloes.html" data-d="2026-12-04" hidden><div class="dt"><b>04</b><s>DEZ</s></div><div class="mid"><b>123-125 Waldo Place</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Englewood · Bergen</p></div><span class="amt">US$ 583k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><a class="ar" href="leiloes.html" data-d="2026-12-04" hidden><div class="dt"><b>04</b><s>DEZ</s></div><div class="mid"><b>1512 Palisade Avenue Unit 14R</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Fort Lee · Bergen</p></div><span class="amt">US$ 379k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><a class="ar" href="leiloes.html" data-d="2026-12-04" hidden><div class="dt"><b>04</b><s>DEZ</s></div><div class="mid"><b>245 Anderson Street #2G</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Hackensack · Bergen</p></div><span class="amt">US$ 132k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><a class="ar" href="leiloes.html" data-d="2026-12-08" hidden><div class="dt"><b>08</b><s>DEZ</s></div><div class="mid"><b>50 Mapes Ave</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Newark · Essex</p></div><span class="amt">US$ 276k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><a class="ar" href="leiloes.html" data-d="2026-12-10" hidden><div class="dt"><b>10</b><s>DEZ</s></div><div class="mid"><b>134 Gates Avenue</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Jersey City · Hudson</p></div><span class="amt">US$ 181k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><a class="ar" href="leiloes.html" data-d="2026-12-10" hidden><div class="dt"><b>10</b><s>DEZ</s></div><div class="mid"><b>170 Neptune Avenue</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Jersey City · Hudson</p></div><span class="amt">US$ 577k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><a class="ar" href="leiloes.html" data-d="2026-12-10" hidden><div class="dt"><b>10</b><s>DEZ</s></div><div class="mid"><b>172 New York Avenue Apt. 1R</b><p><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Jersey City · Hudson</p></div><span class="amt">US$ 493k</span><span class="cv"><svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span></a><p class="aucvazio" id="semprox" hidden>Nenhum leilão futuro nesta coleta.</p></div>
+    <p class="aucnota">Coletado em 17/11/2026 · confirme data e adiamento no CivilView</p>
   </section>
 
   <section class="sec">
     <div class="sh-row"><h2>Deals em destaque</h2><a class="more" href="lista.html">lista <svg class="ico" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a></div>
-    <div class="grid2"><a class="pc" href="lista.html"><div class="ph"><img src="https://ssl.cdn-redfin.com/photo/120/mbpaddedwide/500/genMid.26021500_5.jpg" alt="" loading="lazy"><span class="pill dark"><i></i>Comprar</span></div><div class="pb"><div class="ad">126 Scofield St</div><div class="mt">3-family • Newark</div><div class="hr"></div><div class="pr">US$ 700k</div></div></a><a class="pc" href="lista.html"><div class="ph"><img src="https://ssl.cdn-redfin.com/photo/121/mbpaddedwide/544/genMid.4038544_1.jpg" alt="" loading="lazy"><span class="pill dark"><i></i>Comprar</span></div><div class="pb"><div class="ad">129 Stone St</div><div class="mt">multi • Newark</div><div class="hr"></div><div class="pr">US$ 380k</div></div></a></div>
+    <div class="grid2"><a class="pc" href="lista.html"><div class="ph gerada"><img src="img/mf2.webp" alt="Ilustração gerada (não é foto do imóvel): 126 Scofield St, Newark, NJ" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill dark"><i></i>Comprar</span></div><div class="pb"><div class="ad">126 Scofield St</div><div class="mt">3-family • Newark</div><div class="hr"></div><div class="pr">US$ 700k</div></div></a><a class="pc" href="lista.html"><div class="ph gerada"><img src="img/mf3.webp" alt="Ilustração gerada (não é foto do imóvel): 129 Stone St, Newark, NJ" width="720" height="538" decoding="async" loading="lazy"><span class="ilus" aria-hidden="true">ilustração</span><span class="pill dark"><i></i>Comprar</span></div><div class="pb"><div class="ad">129 Stone St</div><div class="mt">multi • Newark</div><div class="hr"></div><div class="pr">US$ 380k</div></div></a></div>
   </section>
 
 </div>
+<script>(function(){var h=new Date();h.setHours(0,0,0,0);var v=0;
+document.querySelectorAll('.mhome .ar[data-d]').forEach(function(a){var p=a.getAttribute('data-d').split('-');
+var ok=new Date(+p[0],p[1]-1,+p[2])>=h&&v<3;a.hidden=!ok;if(ok)v++;});
+var s=document.getElementById('semprox');if(s)s.hidden=v>0;})();</script>
 <script>var HG=[{"city": "West Orange", "address": "201-203 Watchung Ave, West Orange, NJ", "type": "4-family", "units": 4, "beds": "", "baths": "", "price": 699000, "rent": 10500, "conf": "baixa", "src": "https://www.homes.com/west-orange-nj/multi-family-homes-for-sale/", "note": "Candidato da busca; 4 unid (anunciado).", "v": "g", "cap": 10.9, "cfm": 2693, "cfu": 673, "dscr": 1.73, "trig": 936660, "taxr": 16394, "aval": 712500, "vend": 630000, "ano": 1925, "dwell": 4, "lote": "38X119", "pin": "0722_118_53", "vdata": "2023-07"}, {"city": "West Orange", "address": "9 Joyce St, West Orange, NJ", "type": "4-family", "units": 4, "beds": "7", "baths": "4", "price": 785000, "rent": 10500, "conf": "baixa", "src": "https://www.homes.com/west-orange-nj/multi-family-homes-for-sale/", "note": "Candidato da busca; 4 unid (anunciado, registro 6).", "v": "g", "cap": 10.0, "cfm": 2448, "cfu": 612, "dscr": 1.59, "trig": 994052, "taxr": 13926, "aval": 781300, "vend": 435000, "ano": 1900, "dwell": 6, "lote": "62X100", "pin": "0722_11_1", "vdata": "2018-12"}, {"city": "Jersey City", "address": "25 Greenville Ave, Jersey City, NJ 07305", "type": "4-family (quadplex)", "units": 4, "beds": "10", "baths": "5.5", "price": 850000, "rent": 10000, "conf": "media", "src": "https://www.redfin.com/NJ/Jersey-City/25-Greenville-Ave-07305/home/36534671", "note": "Descrito como 2-family + unidade bonus + porao habitavel = 4 unidades (MLS 24029369).", "v": "g", "cap": 9.2, "cfm": 2089, "cfu": 522, "dscr": 1.47, "trig": 1015502, "sqft": 2900, "ppsf": 293, "taxr": 9638, "aval": 431600, "vend": 1, "ano": 1928, "dwell": 4, "lote": "25X90.87", "pin": "0906_28603_27", "vdata": "2023-05"}, {"city": "Jersey City", "address": "13 Bayside Pl, Jersey City, NJ 07305", "type": "2-family", "units": 2, "beds": "7", "baths": "4", "price": 599000, "rent": 6400, "conf": "media", "src": "https://rocket.com/homes/listings/13-bayside-pl-jersey-city-nj-07305", "note": "2-family em rua sem saida (MLS 250004814): 1o andar 3BR/1BA + 2o andar 4BR/1BA.", "v": "g", "cap": 8.4, "cfm": 1031, "cfu": 516, "dscr": 1.33, "trig": 655875, "taxr": 5728, "aval": 256500, "vend": 1, "ano": 1911, "dwell": 2, "lote": "25X100", "pin": "0906_25202_51", "vdata": "2021-08"}, {"city": "Elizabeth", "address": "407 Jefferson Ave, Elizabeth, NJ 07201", "type": "4-family", "units": 4, "beds": "11", "baths": "4.5", "price": 690000, "rent": 8800, "conf": "media", "src": "https://www.movoto.com/elizabeth-nj/multi-family/", "note": "Preco $690k e 11BR/4.5BA CONFIRMADOS no Movoto.", "v": "g", "cap": 9.8, "cfm": 1990, "cfu": 497, "dscr": 1.55, "trig": 858502, "taxr": 10103, "aval": 525100, "vend": 176000, "ano": 1900, "dwell": 2, "lote": "40X140", "pin": "2004_271_2", "vdata": "2002-09", "cv": "r", "ccap": 4.0, "ccfm": -1310, "ccfu": -655, "cdscr": 0.64}, {"city": "Jersey City", "address": "166 Cator Ave, Jersey City, NJ 07305", "type": "2-family", "units": 2, "beds": "5", "baths": "2", "price": 530000, "rent": 5600, "conf": "alta", "src": "https://elevaterealtynj.com/property/166-cator-ave-jersey-city-250019534", "note": "2-family renovado (MLS 250019534): terreo 1BR/1BA + duplex superior 4BR/1BA.", "v": "g", "cap": 8.3, "cfm": 905, "cfu": 452, "dscr": 1.33, "trig": 579993, "taxr": 4388, "aval": 196500, "vend": 600000, "ano": 1910, "dwell": 2, "lote": "17.20X96X16X92", "pin": "0906_27103_41", "vdata": "2024-05"}, {"city": "West Orange", "address": "24 Dean St, West Orange, NJ", "type": "2-family", "units": 2, "beds": "3", "baths": "1", "price": 419000, "rent": 5250, "conf": "baixa", "src": "https://www.homes.com/west-orange-nj/multi-family-homes-for-sale/", "note": "Candidato da busca; 2 unid (anunciado).", "v": "g", "cap": 8.8, "cfm": 870, "cfu": 435, "dscr": 1.4, "trig": 472801, "taxr": 8637, "aval": 422900, "vend": 230000, "ano": 1892, "dwell": 2, "lote": "29.57X100 IRR", "pin": "0722_12_5", "vdata": "2024-03"}, {"city": "Englewood", "address": "136 Park Ave, Englewood, NJ 07631", "type": "3-family", "units": 3, "beds": "7", "baths": "3", "price": 645000, "rent": 7200, "conf": "media", "src": "https://www.homes.com/property/136-park-ave-englewood-nj/", "note": "Anunciado a US$645.000 (com corte de preco de US$25k), 7BR/3BA — configuracao provavel de 3-family (unidades por andar).", "v": "g", "cap": 8.2, "cfm": 1017, "cfu": 339, "dscr": 1.3, "trig": 689749, "sqft": 2355, "ppsf": 274, "taxr": 10205, "aval": 332100, "vend": 250000, "ano": 1906, "dwell": 2, "lote": "40X135", "pin": "0215_2104_30", "vdata": "2014-10", "cv": "r", "ccap": 4.8, "ccfm": -783, "ccfu": -391, "cdscr": 0.77}, {"city": "Newark", "address": "12 Rutgers Dr #12, Newark, NJ", "type": "condo/townhouse", "units": 1, "beds": "3", "baths": "2.5", "price": 209000, "rent": 2600, "conf": "", "src": "https://www.bhsusa.com/for-sale/new-jersey/essex-county/newark-city/society-hill/12-rutgers-dr-12-newark-city-nj-07103/4010259-4558409", "note": "MENOR ticket de entrada.", "v": "g", "cap": 8.2, "cfm": 329, "cfu": 329, "dscr": 1.3, "trig": 222574}, {"city": "Irvington", "address": "65 38th St, Irvington, NJ 07111", "type": "3-family", "units": 3, "beds": "9 (3 x 3BR)", "baths": "3", "price": 460000, "rent": 5700, "conf": "media", "src": "https://www.zillow.com/homedetails/65-38th-St-Irvington-NJ-07111/38663638_zpid/", "note": "3-family, cada unidade 3BR com cozinha, sala/jantar e varanda fechada; garagem + estacionamento p/ 6 carros.", "v": "g", "cap": 8.7, "cfm": 918, "cfu": 306, "dscr": 1.38, "trig": 514367, "taxr": 9531, "aval": 458400, "vend": 185000, "ano": 1925, "dwell": 2, "lote": "36.61 X 100", "pin": "0709_350_11", "vdata": "2018-05", "cv": "r", "ccap": 5.0, "ccfm": -507, "ccfu": -253, "cdscr": 0.79}, {"city": "Newark", "address": "126 Scofield St, Newark, NJ", "type": "3-family", "units": 3, "beds": "8", "baths": "4", "price": 700000, "rent": 7200, "conf": "", "src": "https://www.redfin.com/NJ/Newark/126-Schofield-St-07106/home/202192524", "note": "3-family CONFIRMADO (MLS 26021500, Keller Williams): 'three large apartments', ~4.322 sqft (unidades grandes).", "v": "g", "cap": 7.7, "cfm": 843, "cfu": 281, "dscr": 1.23, "trig": 714823}, {"city": "Newark", "address": "149 Pomona Ave, Newark, NJ", "type": "single-family", "units": 1, "beds": "3", "baths": "1.5", "price": 175000, "rent": 2600, "conf": "", "src": "https://www.houzeo.com/homes-for-sale/new-jersey/newark/single-family-homes-for-sale", "note": "MLS 4037555.", "v": "g", "cap": 7.8, "cfm": 215, "cfu": 215, "dscr": 1.23, "trig": 178162, "taxr": 8002, "aval": 210400, "vend": 272000, "ano": 1927, "dwell": 1, "lote": "30X100", "pin": "0714_3698_63", "vdata": "2021-03"}];</script>
 
 
@@ -567,6 +411,7 @@ window.linkAnuncio=function(addr,url){
   </nav>
   <a class="pill right" href="painel.html">Abrir o painel <span class="arw"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 </div></header>
+<main id="conteudo">
 
 <div class="wrap">
   <!-- HERO -->
@@ -574,19 +419,19 @@ window.linkAnuncio=function(addr,url){
     <div class="word">Projeto<br>Casas</div>
     <div class="hphoto ph hero"></div>
     <div class="hbelow">
-      <p class="sub">Oportunidades imobiliárias para investir com método em New Jersey.</p>
+      <p class="sub">Oportunidades imobiliárias para investir com método num raio de 30 milhas da ponte George Washington.</p>
       <a class="pill" href="painel.html">Ver o painel <span class="arw"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
     <div class="fpts">
       <div class="fpt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.6" fill="currentColor"/></svg></span><span class="tx"><b>Veredito objetivo</b>semáforo 🟢🟡🔴 pelos números</span></div>
-      <div class="fpt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="tx"><b>174 leilões ao vivo</b>4 counties · atualizados</span></div>
+      <div class="fpt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="tx"><b>250 leilões</b>4 counties · coletado em 17/11/2026</span></div>
       <div class="fpt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="tx"><b>Dados verificados</b>por workflows multi-agente</span></div>
     </div>
   </section>
 
   <!-- DUO -->
   <div class="duo">
-    <div class="fbox"><div class="t"><h3>Mapa das casas</h3><p>94 imóveis como pins coloridos pelo semáforo em 18 cidades.</p><a class="alink" href="mapa.html">Abrir o mapa <span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div><div class="im ph dmap"></div></div>
+    <div class="fbox"><div class="t"><h3>Mapa das casas</h3><p>112 imóveis como pins coloridos pelo semáforo; 20 cidades no mapa.</p><a class="alink" href="mapa.html">Abrir o mapa <span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div><div class="im ph dmap"></div></div>
     <div class="fbox"><div class="t"><h3>Análise sob medida</h3><p>Cole o histórico de preços e rode as 5 estratégias com preço-gatilho.</p><a class="alink" href="analisador.html">Abrir o analisador <span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div><div class="im ph dchart"></div></div>
   </div>
 
@@ -595,7 +440,7 @@ window.linkAnuncio=function(addr,url){
     <div>
       <p class="kicker">Sobre o método</p>
       <h2>Achamos casas que fecham a conta.</h2>
-      <p>Projeto Casas é um sistema pessoal de oportunidades imobiliárias em New Jersey. Une dados públicos, um motor de underwriting e workflows de verificação para transformar cada imóvel num veredito claro.</p>
+      <p>Projeto Casas é um sistema pessoal de oportunidades imobiliárias num raio de 30 milhas da ponte George Washington — New Jersey e New York. Une dados públicos, um motor de underwriting e workflows de verificação para transformar cada imóvel num veredito claro.</p>
       <p>Nada de planilha solta: cap rate, cash-flow, DSCR e preço-gatilho calculados com premissas padronizadas — o mesmo critério para toda casa, todo leilão, toda cidade.</p>
       <a class="pill lt" href="buy-hold.html#semaforo">Como funciona <span class="arw"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
@@ -613,10 +458,10 @@ window.linkAnuncio=function(addr,url){
       <a class="pill" href="lista.html">Ver as 112 casas <span class="arw"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
     <div class="cgrid">
-      <div class="dcard"><div class="im ph deal1"></div><div class="b"><h3><span class="dot g"></span>126 Scofield St</h3><div class="spec">2-family · Newark · cap 7,1%</div><div class="foot"><div class="price">US$ 410k<small>Comprar</small></div><span class="go"><span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></div></div></div>
-      <div class="dcard"><div class="im ph deal2"></div><div class="b"><h3><span class="dot g"></span>224 Chestnut St</h3><div class="spec">3-family · Newark · cap 6,8%</div><div class="foot"><div class="price">US$ 650k<small>Comprar</small></div><span class="go"><span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></div></div></div>
-      <div class="dcard"><div class="im ph deal3"></div><div class="b"><h3><span class="dot y"></span>84–86 Chambers St</h3><div class="spec">3-family · Ironbound · cap 6,6%</div><div class="foot"><div class="price">US$ 785k<small>Observar</small></div><span class="go"><span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></div></div></div>
-      <div class="dcard"><div class="im ph deal4"></div><div class="b"><h3><span class="dot r"></span>573 Sanford Ave</h3><div class="spec">2-family · Newark · cap 5,9%</div><div class="foot"><div class="price">US$ 520k<small>Passar</small></div><span class="go"><span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></div></div></div>
+      <div class="dcard"><div class="im ph deal1" role="img" aria-label="Ilustração, não é foto do imóvel: 126 Scofield St"><span class="ilus" aria-hidden="true">ilustração</span></div><div class="b"><h3><span class="dot g"></span>126 Scofield St</h3><div class="spec">2-family · Newark · cap 7,1%</div><div class="foot"><div class="price">US$ 410k<small>Comprar</small></div><span class="go"><span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></div></div></div>
+      <div class="dcard"><div class="im ph deal2" role="img" aria-label="Ilustração, não é foto do imóvel: 224 Chestnut St"><span class="ilus" aria-hidden="true">ilustração</span></div><div class="b"><h3><span class="dot g"></span>224 Chestnut St</h3><div class="spec">3-family · Newark · cap 6,8%</div><div class="foot"><div class="price">US$ 650k<small>Comprar</small></div><span class="go"><span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></div></div></div>
+      <div class="dcard"><div class="im ph deal3" role="img" aria-label="Ilustração, não é foto do imóvel: 84–86 Chambers St"><span class="ilus" aria-hidden="true">ilustração</span></div><div class="b"><h3><span class="dot y"></span>84–86 Chambers St</h3><div class="spec">3-family · Ironbound · cap 6,6%</div><div class="foot"><div class="price">US$ 785k<small>Observar</small></div><span class="go"><span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></div></div></div>
+      <div class="dcard"><div class="im ph deal4" role="img" aria-label="Ilustração, não é foto do imóvel: 573 Sanford Ave"><span class="ilus" aria-hidden="true">ilustração</span></div><div class="b"><h3><span class="dot r"></span>573 Sanford Ave</h3><div class="spec">2-family · Newark · cap 5,9%</div><div class="foot"><div class="price">US$ 520k<small>Passar</small></div><span class="go"><span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></div></div></div>
     </div>
   </section>
 
@@ -625,7 +470,7 @@ window.linkAnuncio=function(addr,url){
     <div class="advc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span><span class="tx">Veredito objetivo pelos números</span></div>
     <div class="advc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="tx">Dados verificados por workflows</span></div>
     <div class="advc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4 16l5-6 4 3 6-8"/><path d="M15 5h4v4"/></svg></span><span class="tx">Preço-gatilho automático</span></div>
-    <div class="advc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="tx">18 cidades de NJ cobertas</span></div>
+    <div class="advc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="tx">20 cidades a 30 mi da ponte GW</span></div>
     <div class="advc"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span class="tx">5 estratégias de investimento</span></div>
   </div>
 
@@ -638,10 +483,10 @@ window.linkAnuncio=function(addr,url){
       <a class="alink" href="painel.html">Ver todas as ferramentas <span class="c"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
     <div class="tgrid">
-      <div class="tg"><div class="im ph tmap"></div><div class="cap">Mapa interativo<small>94 pins · semáforo</small></div></div>
+      <div class="tg"><div class="im ph tmap"></div><div class="cap">Mapa interativo<small>112 pins · semáforo</small></div></div>
       <div class="tg"><div class="im ph tkeys"></div><div class="cap">Buy &amp; Hold<small>entrada × prestação</small></div></div>
       <div class="tg"><div class="im ph tchart"></div><div class="cap">Analisador<small>5 estratégias</small></div></div>
-      <div class="tg"><div class="im ph tauction"></div><div class="cap">Leilões ao vivo<small>4 counties</small></div></div>
+      <div class="tg"><div class="im ph tauction"></div><div class="cap">Leilões<small>coletado em 17/11/2026</small></div></div>
     </div>
   </section>
 
@@ -660,14 +505,15 @@ window.linkAnuncio=function(addr,url){
   </section>
 </div>
 
+</main>
 <footer><div class="wrap">
   <div><span class="flogo">IHOUSE</span></div>
   <div class="fcol"><div class="h">Encontrar</div><a href="mapa.html">Mapa</a><br><a href="lista.html">Lista</a><br><a href="leiloes.html">Leilões</a><br><a href="terrenos.html">Terrenos</a></div>
   <div class="fcol"><div class="h">Analisar</div><a href="buy-hold.html">Buy &amp; Hold</a><br><a href="estrategias.html">Estratégias</a><br><a href="analisador.html">Analisador</a><br><a href="painel.html">Painel</a></div>
   <div class="fcol"><div class="h">Entender</div><a href="cidades.html">Cidades</a><br><a href="glossario.html">Glossário</a><br><a href="buy-hold.html#semaforo">Semáforo</a></div>
-  <div class="fcol"><div class="h">Contato</div>New Jersey · US<br><a href="#">Telegram</a><br><a href="#">Instagram</a></div>
+  <div class="fcol"><div class="h">Contato</div>New Jersey &amp; New York · US<br><a href="#">Telegram</a><br><a href="#">Instagram</a></div>
 </div>
-<div class="wrap"><div class="fbot"><span>© 2026 IHouse · uso pessoal · dados verificados por workflows.</span><span>18 cidades · 112 casas · 174 leilões</span></div></div>
+<div class="wrap"><div class="fbot"><span>© 2026 IHouse · uso pessoal · dados verificados por workflows.</span><span>20 cidades · 112 casas · 250 leilões · casas: preços de jul/2026</span></div></div>
 </footer>
 
 <!--APPBAR-->
@@ -706,282 +552,12 @@ window.linkAnuncio=function(addr,url){
   if(sheet)sheet.addEventListener('click',function(e){if(e.target===sheet)close();});
 })();
 </script>
-<div class="hmodal" id="hmodal" onclick="if(event.target===this)closeHouse()"><div class="hcard">
+<div class="hmodal" id="hmodal" role="dialog" aria-modal="true" aria-label="Ficha do imóvel" onclick="if(event.target===this)closeHouse()"><div class="hcard">
   <div class="hhead" id="hhead"></div>
   <div class="hbody" id="hbody"></div>
 </div></div>
-<script>/*MERCADO*/
-// gerado por 07-automacao/inject_mercado.py — dado de mercado + financiamento
-// por imóvel. Fontes: Freddie Mac PMMS (juros) e Zillow Research (cidade).
-var MERCADO={"West Orange":{"zhvi":706661,"zori":2625,"v1":9.5,"v5":7.7,"v10":6.6,"dias":14,"corte":11.3},"Elizabeth":{"zhvi":547806,"zori":2255,"v1":1.2,"v5":7.6,"v10":9.8,"corte":11.6},"Plainfield":{"zhvi":526197,"zori":2174,"v1":0.1,"v5":7.4,"v10":10.8,"dias":30,"corte":16.1},"Linden":{"zhvi":560289,"zori":2343,"v1":1.3,"v5":7.2,"v10":8.6,"dias":25,"corte":19.3},"Roselle":{"zhvi":524921,"zori":2565,"v1":0.4,"v5":7.2,"v10":11.3,"corte":12.6},"Union City":{"zhvi":569523,"zori":2421,"v1":5.0,"v5":7.0,"v10":7.7,"corte":19.6},"Irvington":{"zhvi":426368,"zori":2038,"v1":5.2,"v5":6.9,"v10":11.8,"corte":15.4},"Rahway":{"zhvi":547382,"zori":2506,"v1":-0.5,"v5":6.1,"v10":8.5,"dias":28,"corte":14.9},"East Orange":{"zhvi":483575,"zori":2068,"v1":-1.0,"v5":6.0,"v10":10.9,"corte":13.6},"West New York":{"zhvi":469253,"zori":2635,"v1":5.0,"v5":5.6,"v10":6.5,"corte":13.8},"Bloomfield":{"zhvi":617320,"zori":2441,"v1":2.3,"v5":5.5,"v10":7.0,"dias":13,"corte":9.1},"Teaneck":{"zhvi":702474,"zori":2758,"v1":0.5,"v5":5.5,"v10":5.8,"dias":20,"corte":10.3},"Bayonne":{"zhvi":600724,"zori":2353,"v1":1.2,"v5":5.2,"v10":7.3,"corte":16.1},"Fort Lee":{"zhvi":599918,"zori":3565,"v1":6.5,"v5":5.0,"v10":4.2,"dias":33,"corte":16.5},"Englewood":{"zhvi":639932,"zori":2917,"v1":0.9,"v5":4.9,"v10":5.1,"dias":28,"corte":14.6},"Hackensack":{"zhvi":475259,"zori":2627,"v1":3.1,"v5":4.7,"v10":5.6,"dias":24,"corte":15.4},"Newark":{"zhvi":486845,"zori":2130,"v1":-1.8,"v5":4.2,"v10":7.1,"dias":38,"corte":15.1},"Jersey City":{"zhvi":665140,"zori":3182,"v1":-1.3,"v5":2.7,"v10":5.1,"dias":28,"corte":18.4}};
-var JUROS={"r30":6.55,"r15":5.93,"data":"16/07/2026","min12":5.98,"max12":6.75};
-var NOI={"93 Davenport Ave, Newark, NJ":57925,"419 Jelliff Ave, Newark, NJ":50800,"345 Summer Ave, Newark, NJ":43643,"626 S 20th St, Newark, NJ":40710,"126 Scofield St, Newark, NJ":54167,"51 Myrtle Ave, Newark, NJ":43262,"114 Peck Ave, Newark, NJ":40155,"48 Seymour Ave, Newark, NJ":40137,"254 Parker St, Newark, NJ":34287,"26 Clinton Pl, Newark, NJ":38288,"9 Emerson Pl, Newark, NJ":30900,"184 W Runyon St, Newark, NJ":31589,"268 Walnut St, Newark, NJ":27000,"23 Foundry St, Newark, NJ":27500,"28 Underwood St, Newark, NJ":32700,"235-237 Lehigh Ave, Newark, NJ":37100,"63 Chadwick Ave, Newark, NJ":38800,"595-597 N 5th St, Newark, NJ":37900,"637-639 Parker St, Newark, NJ":34800,"149 Pomona Ave, Newark, NJ":17300,"34 Holland St, Newark, NJ":15594,"204 Astor St, Newark, NJ":13100,"346 S 20th St, Newark, NJ":17100,"16 Crittenden St, Newark, NJ":17500,"129 Stone St, Newark, NJ":23700,"197 Fairmount Ave, Newark, NJ":19287,"36 Melrose Ave, Newark, NJ":20600,"135 Highland Ave, Newark, NJ":18200,"639 N 8th St, Newark, NJ":45400,"86 N 11th St, Newark, NJ":50674,"623-625 Sanford Ave, Newark, NJ":52000,"575-577 Sand Ford Ave (Sandford Ave), Newark, NJ":47600,"42-46 Mount Prospect Pl, Newark, NJ":34000,"12 Rutgers Dr #12, Newark, NJ":17100,"184 Sunset Ave, Newark, NJ":15900,"72-74 Willoughby St, Newark, NJ":31400,"67 Weequahic Ave, Newark, NJ":47300,"509-511 Ridge St, Newark, NJ":11500,"65 38th St, Irvington, NJ 07111":39104,"104 Grace St, Irvington, NJ 07111":17313,"135 21st St, Irvington, NJ 07111":33501,"332 21st St, Irvington, NJ 07111":33240,"27 Wolf Pl, Irvington, NJ 07111":32573,"613 S 20th St, Irvington, NJ 07111":19052,"858 Avenue C, Bayonne, NJ 07002":22059,"723 Kennedy Blvd, Bayonne, NJ 07002":26113,"82 E 26th St, Bayonne, NJ 07002":40061,"98 W 15th St, Bayonne, NJ 07002":24472,"37 E 31st St, Bayonne, NJ 07002":24492,"233 N 18th St, East Orange, NJ 07017":35290,"95 Crawford St, East Orange, NJ 07018":17257,"17 Cottage Place, East Orange, NJ 07017":17151,"76 Amherst St, East Orange, NJ 07018":17698,"495 S Clinton St, East Orange, NJ 07018":16140,"415 Central Blvd, Fort Lee, NJ 07024":28242,"424 Myrtle Ave, Fort Lee, NJ 07024":28200,"805 Fairview Ln, Fort Lee, NJ 07024":29304,"422 Myrtle Ave, Fort Lee, NJ 07024":21300,"1543 11th St, Fort Lee, NJ 07024":10992,"130 Park Ave, Englewood, NJ 07631":56079,"306 Grand Ave, Englewood, NJ 07631":32641,"136 Park Ave, Englewood, NJ 07631":48997,"182 W Palisade Ave, Englewood, NJ 07631":29264,"957-959 Olive St, Elizabeth, NJ 07201":28717,"415 Magie Ave, Elizabeth, NJ 07208":44138,"523 Richmond St, Elizabeth, NJ 07202":24850,"626 Fulton St, Elizabeth, NJ 07206":29261,"1124 Hampton Place, Elizabeth, NJ 07201":50789,"407 Jefferson Ave, Elizabeth, NJ 07201":63103,"1807 Manhattan Ave, Union City, NJ 07087":29720,"2107 Palisade Ave, Union City, NJ 07087":51197,"418 7th St, Union City, NJ 07087":45524,"609 38th St, Union City, NJ 07087":50897,"1709 Palisade Ave, Union City, NJ 07087":51895,"80 McAdoo Ave, Jersey City, NJ 07305":36867,"166 Cator Ave, Jersey City, NJ 07305":38429,"197 Garfield Ave, Jersey City, NJ 07305":36971,"25 Greenville Ave, Jersey City, NJ 07305":71888,"13 Bayside Pl, Jersey City, NJ 07305":44305,"80 Belleville Ave, Bloomfield, NJ 07003":17380,"10 Almira St, Bloomfield, NJ 07003":19903,"205 Broughton Ave, Bloomfield, NJ 07003":21877,"54 Broughton Ave, Bloomfield, NJ 07003":18017,"27 Almira St, Bloomfield, NJ 07003":20452,"31 Robinson St, Teaneck, NJ 07666":30262,"17 Westview Terrace, Teaneck, NJ 07666":28012,"47 W Englewood Ave, Teaneck, NJ 07666":29702,"1720 Teaneck Rd, Teaneck, NJ 07666":25222,"191 James St, Hackensack, NJ 07601":27159,"383 Haynes St, Hackensack, NJ 07601":24015,"314 Atlantic St, Hackensack, NJ 07601":29003,"90 Ackerson St, Hackensack, NJ 07601":37979,"99 Kansas St, Hackensack, NJ 07601":21298,"480 Washington Ave, Hackensack, NJ 07601":29088,"1129 Spruce St, Roselle, NJ":29632,"1112 Morris St, Roselle, NJ":30415,"221-223 E 2nd Ave, Roselle, NJ":19250,"818-820 2nd Pl, Plainfield, NJ":49196,"425 John St, Plainfield, NJ":32433,"1310 E Henry St, Linden, NJ":31907,"2408 E Edgar Rd, Linden, NJ":34010,"435 Miner Ter, Linden, NJ":28490,"1652-1654 Park St, Rahway, NJ":33889,"763 Audrey Dr, Rahway, NJ":36021,"1011 Bryant St, Rahway, NJ":25506,"912 Randolph Ave, Rahway, NJ":28750,"201-203 Watchung Ave, West Orange, NJ":76306,"24 Dean St, West Orange, NJ":36813,"9 Joyce St, West Orange, NJ":78774,"6011 Van Buren Pl, West New York, NJ":38551,"608 57th St, West New York, NJ":37784,"6203 Adams St, West New York, NJ":37410};          // NOI anual exato, do mesmo motor que fecha o veredito
-
-// Entrada mínima do financiamento convencional para imóvel de INVESTIMENTO.
-// Não é a entrada que a Zillow exibe (ela bloqueia leitura automática, 403):
-// é a regra que define o piso que um banco aceita.
-window.entradaMin=function(u){return (u||1)>=2?.25:.15;};
-
-// PMMS é de quem vai MORAR na casa. Investimento paga acima, e LTV acima de
-// 75% paga mais ainda. Prêmio é estimativa — está escrito na tela.
-window.taxaInvest=function(down){return JUROS.r30+(down<.25?1.6:0.95);};
-
-window.finan=function(price,units,down){
-  if(!price) return null;
-  if(down==null) down=window.entradaMin(units);
-  var taxa=window.taxaInvest(down), r=taxa/100/12, n=360, loan=price*(1-down);
-  var pmt=r>0? loan*r/(1-Math.pow(1+r,-n)) : loan/n;
-  return {down:down,entrada:price*down,loan:loan,taxa:taxa,pmt:pmt,ano:pmt*12};
-};
-
-// Retorno TOTAL projetado. O semáforo mede só cash flow, que nos verdes da
-// carteira é ~25% do retorno — os outros ~75% são amortização e valorização.
-// Aqui o retorno é a posição final (equity + cash flow acumulado) sobre a
-// entrada, anualizada. Dividir o GANHO pela entrada subestima: a entrada volta
-// junto com o ganho no fim.
-window.retorno=function(h,down,anos){
-  anos=anos||5;
-  var price=h.price, units=h.units||1, c=MERCADO[h.city];
-  if(!price||!c||c.v5==null) return null;
-  var noi=NOI[h.address||h.addr];
-  if(noi==null&&h.cap!=null) noi=h.cap/100*price;
-  if(noi==null) return null;
-  var f=window.finan(price,units,down);
-  if(!f||f.entrada<=0) return null;
-  var r=f.taxa/100/12, n=360, k=anos*12;
-  var saldo=f.loan*(Math.pow(1+r,n)-Math.pow(1+r,k))/(Math.pow(1+r,n)-1);
-  var valor=price*Math.pow(1+c.v5/100,anos);
-  var cf=(noi-f.ano)*anos;                 // pode ser negativo
-  var fim=(valor-saldo)+cf;                // equity + o que entrou no bolso
-  return {anos:anos,down:f.down,entrada:f.entrada,cf:cf,amort:f.loan-saldo,
-          val:valor-price,fim:fim,cresc:c.v5,
-          roi:fim>0?(Math.pow(fim/f.entrada,1/anos)-1)*100:null};
-};
-
-window.blocoMercado=function(h){
-  var price=h.price, units=h.units||1;
-  if(!price) return '';
-  var noi=NOI[h.address||h.addr];
-  // sem NOI exato, cai no cap rate já exibido no card (1 casa decimal)
-  if(noi==null && h.cap!=null) noi=h.cap/100*price;
-  var d=window.money0, m2=function(n){return 'US$ '+Math.round(n).toLocaleString('pt-BR');};
-  var pc=function(n,c){return (n==null?'—':(n<0?'−':'')+Math.abs(n).toFixed(c==null?1:c).replace('.',',')+'%');};
-  var sin=function(n){return n==null?'—':(n>0?'+':(n<0?'−':''))+Math.abs(n).toFixed(1).replace('.',',')+'%';};
-
-  // dentro da tabela o "US$ " repetido 9 vezes é o que estourava a largura no
-  // celular e cortava a coluna Sobra/mês. A moeda vai no título do bloco.
-  var m3=function(n){return Math.round(n).toLocaleString('pt-BR');};
-  function cenario(down,rot,destaque){
-    var f=window.finan(price,units,down); if(!f) return '';
-    var cf=noi!=null? (noi-f.ano)/12 : null;
-    var ds=(noi!=null&&f.ano>0)? noi/f.ano : null;
-    var cor=cf==null?'':(cf>=100?'g':(cf>=-50?'y':'r'));
-    return '<tr'+(destaque?' class="on"':'')+'>'
-      +'<th>'+rot+'<span>'+pc(f.down*100,0)+' · '+pc(f.taxa,2)+'</span></th>'
-      +'<td>'+m3(f.entrada)+'</td>'
-      +'<td>'+m3(f.pmt)+'</td>'
-      +'<td class="'+cor+'">'+(cf==null?'—':m3(cf))+'</td>'
-      +'<td class="dsc">'+(ds==null?'—':ds.toFixed(2).replace('.',','))+'</td></tr>';
-  }
-
-  var min=window.entradaMin(units);
-  var linhas=cenario(min,'Entrada mínima',true);
-  if(min<.25) linhas+=cenario(.25,'Padrão',false);
-  linhas+=cenario(.40,'Conservador',false);
-
-  var regra=units>=2
-    ? 'Mínimo de 25% porque tem '+units+' unidades — imóvel de investimento de 2 a 4 unidades não desce disso.'
-    : 'Mínimo de 15% por ser 1 unidade. Abaixo de 25% de entrada o banco cobra taxa maior, já refletido acima.';
-
-  var fin='<div class="mbloco"><div class="mh">Financiamento <span>estimativa</span>'
-    +'<span>US$</span></div>'
-    +'<div class="mrolo"><table class="mtab"><thead><tr><th>Cenário</th><th>Entrada</th>'
-    +'<th>Parcela/mês</th><th>Sobra/mês</th><th class="dsc">DSCR</th></tr></thead><tbody>'
-    +linhas+'</tbody></table></div>'
-    +'<div class="mnota">'+regra+' Taxa = '+pc(JUROS.r30,2)+' do Freddie Mac ('+JUROS.data+') '
-    +'mais prêmio de investidor. O prêmio é estimativa nossa, não cotação — a taxa real vem '
-    +'da sua carta de aprovação. "Sobra/mês" já desconta imposto, seguro, vacância, '
-    +'administração e manutenção.</div></div>';
-
-  // ---- retorno total projetado ----
-  var ret='', R=window.retorno(h,min);
-  if(R&&R.roi!=null){
-    var partes=[['Cash flow',R.cf,'#3FB56B'],['Amortização',R.amort,'#6E8FD6'],
-                ['Valorização',R.val,'#C9A227']];
-    var soma=partes.reduce(function(s,p){return s+Math.max(0,p[1]);},0);
-    var barra=soma>0? '<div class="mbar">'+partes.map(function(p){
-      return p[1]<=0?'':'<i style="width:'+(p[1]/soma*100).toFixed(1)+'%;background:'+p[2]+'"></i>';
-    }).join('')+'</div>' : '';
-    var det=partes.map(function(p){
-      var pc2=soma>0&&p[1]>0? Math.round(p[1]/soma*100)+'%' : '—';
-      return '<div class="mli"><span><em style="background:'+p[2]+'"></em>'+p[0]+'</span>'
-        +'<b class="'+(p[1]<0?'r':'')+'">'+m2(p[1])+' <i>'+pc2+'</i></b></div>';
-    }).join('');
-    // o mesmo imóvel com mais entrada rende menos ao ano: alavancagem é o que
-    // muda, não o imóvel. Mostrar lado a lado evita ler o número como "o" retorno.
-    var outros=[min,.25,.40].filter(function(v,i,a){return a.indexOf(v)===i;})
-      .map(function(dn){var x=window.retorno(h,dn);
-        return x&&x.roi!=null? pc(dn*100,0)+' → <b>'+pc(x.roi)+'/ano</b>' : '';})
-      .filter(Boolean).join(' · ');
-    ret='<div class="mbloco"><div class="mh">Retorno projetado · '+R.anos+' anos <span>projeção</span></div>'
-      +'<div class="mroi">'+pc(R.roi)+'<small>ao ano, com entrada de '+m2(R.entrada)+'</small></div>'
-      +barra+'<div class="mlist">'+det+'</div>'
-      +'<div class="mli tot"><span>Posição no fim</span><b>'+m2(R.fim)+'</b></div>'
-      +'<div class="mnota">Por entrada: '+outros+'.<br>'
-      +'Valorização projetada pela média de 5 anos de '+h.city+' ('+sin(R.cresc)+' ao ano) — '
-      +'é projeção, não promessa. Não desconta custo de compra e venda nem imposto sobre ganho. '
-      +'O semáforo continua medindo risco: valorização não paga parcela em mês vago.</div></div>';
-  }
-
-  // ---- registro oficial do municipio (MOD-IV / NJ OGIS) ----
-  var reg='';
-  var temReg=h.aval||h.vend||h.anoreg||h.dwell||h.ppsf;
-  if(temReg){
-    var ri=[];
-    if(h.ppsf)  ri.push(['Preço por pé²',m2(h.ppsf)]);
-    if(h.aval)  ri.push(['Avaliação do município',m2(h.aval)
-                  +(price?' <b class="'+(h.aval<price?'r':'g')+'">'+sin((h.aval/price-1)*100)+'</b>':'')]);
-    if(h.vend)  ri.push(['Última venda',m2(h.vend)+(h.vdata?' <i>'+h.vdata.replace('-','/')+'</i>':'')]);
-    if(h.anoreg)ri.push(['Ano de construção',h.anoreg]);
-    if(h.taxr||h.tax) ri.push(['Imposto do ano',m2(h.taxr||h.tax)]);
-    // conflito de unidades: o anuncio diz X, a prefeitura registra Y. Em NJ
-    // isso costuma ser unidade extra sem legalizar — nao da pra alugar nem
-    // segurar. E o nosso "por unidade" divide pelo numero do anuncio.
-    var alerta='';
-    if(h.dwell&&h.dwell!==units){
-      var VT={g:'Comprar',y:'Observar',r:'Passar'};
-      // não basta avisar: mostro a conta refeita pela contagem do município,
-      // porque em 3 dos 9 verdes ela vira vermelho
-      var conta = h.cv
-        ? '<div class="mcons"><div class="mch">Se valer o registro · '+h.dwell+' unidades</div>'
-          +'<div class="mcg">'
-          +'<div><span>Veredito</span><b class="'+h.cv+'">'+(VT[h.cv]||'—')+'</b></div>'
-          +'<div><span>Cash flow/mês</span><b class="'+(h.ccfm>=100?'g':(h.ccfm>=-50?'y':'r'))+'">'
-             +m2(h.ccfm)+'</b></div>'
-          +'<div><span>Cap rate</span><b>'+pc(h.ccap)+'</b></div>'
-          +'<div><span>DSCR</span><b>'+(h.cdscr!=null?String(h.cdscr).replace('.',','):'—')+'</b></div>'
-          +'</div></div>'
-        : '';
-      alerta='<div class="malerta">O anúncio diz <b>'+units+' unidade'+(units>1?'s':'')+'</b>, '
-        +'o registro do município diz <b>'+h.dwell+'</b>. Em NJ isso costuma ser unidade '
-        +'a mais sem legalizar — não se aluga legalmente nem entra no seguro.'
-        +conta
-        +'<div class="mcnota">O aluguel foi reduzido na proporção das portas: é premissa, '
-        +'não medição. Quem resolve é o certificado de ocupação da prefeitura — confirmar '
-        +'antes de ofertar.</div></div>';
-    }
-    reg='<div class="mbloco"><div class="mh">Registro do município <span>oficial</span></div>'
-      +'<div class="mlist">'+ri.map(function(x){
-          return '<div class="mli"><span>'+x[0]+'</span><b>'+x[1]+'</b></div>';}).join('')
-      +'</div>'+alerta+'</div>';
-  }
-
-  var c=MERCADO[h.city];
-  if(!c) return fin+ret+reg;
-  var pu=Math.round(price/units), dif=c.zhvi?Math.round((pu/c.zhvi-1)*100):null;
-  var itens=[];
-  if(c.v5!=null)  itens.push(['Valorização 5 anos',sin(c.v5)+' ao ano']);
-  if(c.v10!=null) itens.push(['Valorização 10 anos',sin(c.v10)+' ao ano']);
-  if(c.zhvi)      itens.push(['Valor típico na cidade',m2(c.zhvi)+' por moradia']);
-  itens.push(['Este imóvel',m2(pu)+' por unidade'+(dif==null?'':' <b class="'+(dif<0?'g':'r')+'">'+sin(dif)+'</b>')]);
-  if(c.zori)      itens.push(['Aluguel típico (Zillow)',m2(c.zori)+'/mês por unidade']);
-  if(c.dias!=null)  itens.push(['Tempo até fechar',c.dias+' dias']);
-  if(c.corte!=null) itens.push(['Anúncios que cortam preço',pc(c.corte)]);
-
-  var merc='<div class="mbloco"><div class="mh">'+h.city+' hoje <span>Zillow</span></div>'
-    +'<div class="mlist">'+itens.map(function(i){
-        return '<div class="mli"><span>'+i[0]+'</span><b>'+i[1]+'</b></div>';}).join('')
-    +'</div></div>';
-  return fin+ret+reg+merc;
-};
-
-// Informação da ÁREA — usada no painel de cidade do mapa. Uma linha por dado,
-// só o que muda decisão: quanto sobe, quanto custa a moradia típica, e quão
-// rápido fecha (que é o espaço de negociação).
-window.mercadoArea=function(cidade){
-  var c=MERCADO[cidade];
-  if(!cidade||cidade==='all'||!c) return '';
-  var m2=function(n){return 'US$ '+Math.round(n).toLocaleString('pt-BR');};
-  var sin=function(n){return (n>0?'+':(n<0?'−':''))+Math.abs(n).toFixed(1).replace('.',',')+'%';};
-  var it=[];
-  if(c.v5!=null)    it.push(['valoriza',sin(c.v5)+'/ano <i>5 anos</i>']);
-  if(c.zhvi)        it.push(['moradia típica',m2(c.zhvi)]);
-  if(c.zori)        it.push(['aluguel típico',m2(c.zori)+'/mês']);
-  if(c.dias!=null)  it.push(['fecha em',c.dias+' dias']);
-  if(c.corte!=null) it.push(['cortam preço',c.corte.toFixed(1).replace('.',',')+'%']);
-  if(!it.length) return '';
-  return '<div class="cmt">Mercado · Zillow</div>'+it.map(function(x){
-    return '<div class="cmi"><span>'+x[0]+'</span><b>'+x[1]+'</b></div>';}).join('');
-};
-/*/MERCADO*/</script>
-<script>
-window.closeHouse=function(){var m=document.getElementById('hmodal');if(m)m.classList.remove('open');};
-// ficha de due diligence (motor em dd.py; aqui só desenha o que ele calculou)
-window.montarDD=function(h){
-  var e=function(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');};
-  var d=h.dd; if(!d) return '';
-  var al=(d.alertas||[]).map(function(a){return '<div class="dda '+a.s+'">'+e(a.t)+'</div>';}).join('');
-  var ck=(d.checklist||[]).map(function(c){
-    return '<li><span class="bx'+(c.ok?'':' no')+'">'+(c.ok?'✓':'☐')+'</span>'
-      +'<span><span class="it">'+e(c.i)+'</span> — <span class="nt">'+e(c.n)+'</span></span></li>';}).join('');
-  return '<div class="dd">'
-    +(al?'<h4>⚠️ Antes de dar lance — riscos deste imóvel</h4>'+al:'')
-    +'<h4>Checklist de due diligence</h4><ul class="ddc">'+ck+'</ul>'
-    +(d.passo?'<div class="ddp"><b>Próximo passo:</b> '+e(d.passo)+'</div>':'')
-    +'</div>';
-};
-window.openHouse=function(h){
-  var VL={g:'Comprar',y:'Observar',r:'Passar'},VC={g:'#3FB56B',y:'#D3A53A',r:'#DB5B4E'};
-  var v=h.v||'g';
-  var money=function(n){return (n==null||n==='')?'—':'US$ '+Math.round(n).toLocaleString('pt-BR');};
-  var cls=function(x,g,y){return x==null?'':(x>=g?'g':(x>=y?'y':'r'));};
-  var esc=function(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');};
-  var dec=function(x){return x==null?'—':(''+x).replace('.',',');};
-  document.getElementById('hhead').innerHTML=
-    '<span class="hv" style="background:'+VC[v]+'22;color:'+VC[v]+'"><span class="d" style="background:'+VC[v]+'"></span>'+VL[v]+'</span>'
-    +'<button class="hx" onclick="closeHouse()">✕</button>';
-  var specs=[h.type,h.beds&&h.beds+' bd',h.baths&&h.baths+' ba',h.units&&h.units+' un'].filter(Boolean).map(esc).join(' · ');
-  var trig=(v!=='g'&&h.trig)?'<div class="htrig">🎯 Vira 🟢 verde se o preço ≤ '+money(h.trig)+'</div>':'';
-  // situação do anúncio (cruzamento com os portais) — no topo, antes de tudo,
-  // porque muda se vale a pena continuar lendo o resto
-  var sit=h.sit?('<div class="hsit '+h.sit.tipo+'">'
-    +(h.sit.tipo==='vendido'?'🔴 Já '+esc(h.sit.motivo):'🟠 Anúncio fora do ar — reconferir')
-    +'<span>portal '+esc(h.sit.portal||'')+(h.sit.quando?' · '+h.sit.quando.split('-').reverse().join('/'):'')+'</span></div>'):'';
-  document.getElementById('hbody').innerHTML=
-    sit
-    +'<div class="haddr">'+esc(h.address)+'</div>'
-    +'<div class="hsub">'+[esc(h.city),specs].filter(Boolean).join(' · ')+'</div>'
-    +'<div class="hprice">'+money(h.price)+'</div>'
-    +(h.rent?'<div class="hrent">aluguel estimado '+money(h.rent)+'/mês</div>':'')
-    +'<div class="hgrid">'
-    +'<div class="hstat"><div class="k">Cap rate</div><div class="v '+cls(h.cap,6,4)+'">'+(h.cap!=null?dec(h.cap)+'%':'—')+'</div></div>'
-    +'<div class="hstat"><div class="k">Cash flow/mês</div><div class="v '+(h.cfm>=100?'g':(h.cfm>=-50?'y':'r'))+'">'+money(h.cfm)+'</div></div>'
-    +'<div class="hstat"><div class="k">CF / unidade</div><div class="v">'+money(h.cfu)+'</div></div>'
-    +'<div class="hstat"><div class="k">DSCR</div><div class="v '+cls(h.dscr,1.2,1)+'">'+dec(h.dscr)+'</div></div>'
-    +'</div>'
-    +trig
-    +(h.note?'<div class="hnote">'+esc(h.note)+'</div>':'')
-    // financiamento pela entrada mínima + mercado da cidade (bloco /*MERCADO*/)
-    +(window.blocoMercado?window.blocoMercado(h):'')
-    // ficha de due diligence: alertas + checklist + próximo passo
-    +montarDD(h)
-    +(function(){
-       // resolvedor único (bloco /*LINKS*/, alimentado pelo teste real de cada link)
-       var l=(window.linkAnuncio||function(a,u){return {url:u,direto:!!u,verificado:false,zillow:u,zillowExato:false,portal:u,portalOk:false,busca:u};})
-             (h.address||h.addr, h.src||h.url);
-       return '<div class="hcta">'
-         +'<a class="primary" href="'+esc(l.url)+'" target="_blank" rel="noopener">'+(l.direto?'Ver anúncio':'Abrir no Zillow')+' ↗</a>'
-         +'<a class="ghost" href="analisador.html">Analisar deal</a></div>'
-         +'<div class="hlnota">'
-           +(l.zillowExato?'':'<a href="'+esc(l.zillow)+'" target="_blank" rel="noopener">Zillow ↗</a> · ')
-           +((l.portalOk&&l.zillowExato)?'<a href="'+esc(l.portal)+'" target="_blank" rel="noopener">portal original ↗</a> · ':'')
-           +'<a href="'+esc(l.busca)+'" target="_blank" rel="noopener">buscar endereço ↗</a>'
-           +(l.direto?'':'<br>sem ID do imóvel — o Zillow abre pela busca do endereço')
-         +'</div>';
-     })();
-  document.getElementById('hmodal').classList.add('open');
-};
-</script>
+<script id="mercadojs" src="assets/mercado.js?v=3529f400c4"></script>
+<script id="appjs" src="assets/app.js?v=d78bab47d1"></script>
 <!--/APPBAR-->
 </body>
 </html>

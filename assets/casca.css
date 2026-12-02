@@ -1,0 +1,45 @@
+
+/* ==== casca editorial: reescreve o tema dark antigo para o claro cinza ====
+   ATENCAO: toda variavel de cor que as paginas usam precisa ser redefinida
+   AQUI. --prose ficou de fora nesta migracao e as 12 paginas de cidade +
+   terrenos renderizaram o corpo do texto em #C6D2E2 (cor do tema escuro)
+   sobre fundo claro: 1,53:1 de contraste, ilegivel, e ninguem viu por semanas.
+   Escala: ink #1A1C21 > prose #3F444D > dim #5C616B > dimmer #6E727A.
+   --dimmer era #9297A0: ~2,8:1 sobre o painel claro, ilegivel nos micro-rotulos
+   (county, rent control, price-to-rent). Escurecido para #6E727A (~4,6:1),
+   ainda mais leve que --dim mas legivel — WCAG AA. */
+:root{
+  --bg:#E4E6E9; --panel:#F6F7F9; --p2:#EDEEF1; --panel2:#EDEEF1; --surface:#F6F7F9; --surface2:#EDEEF1;
+  --line:#D4D7DC; --ink:#1A1C21; --prose:#3F444D; --dim:#5C616B; --dimmer:#63676F; --faint:#63676F;
+  --accent:#1A1C21; --accent-ink:#F2F3F5;
+  --buy:#5F9366; --watch:#C2A24A; --pass:#C0655A;
+  --g:#5F9366; --y:#C2A24A; --r:#C0655A;
+  /* -ink: versoes ESCURAS do semaforo, so pra TEXTO sobre fundo claro/tinta.
+     O amarelo #C2A24A como texto sobre a tinta ambar dava 2,06:1 (chip
+     ilegivel). Chips usam var(--y-ink,var(--y)): claro pega o escuro, tema
+     escuro cai no brilhante (que ja funciona sobre fundo escuro). */
+  --g-ink:#3F6B46; --y-ink:#7A5E14; --r-ink:#93362B;
+  --buy-bg:rgba(95,147,102,.12); --watch-bg:rgba(194,162,74,.14); --pass-bg:rgba(192,101,90,.12);
+}
+html,body{background:#E4E6E9 !important;color:#1A1C21 !important;
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif !important;
+  background:radial-gradient(1100px 720px at 84% -8%,rgba(42,46,54,.16),transparent 55%) fixed,linear-gradient(163deg,#DBDDE1,#E9EAED 44%,#D4D6DB) fixed !important;}
+body::before,body::after{display:none !important;content:none !important}
+a{color:inherit}
+/* nav editorial */
+.enav{position:sticky;top:0;z-index:9000;background:rgba(239,237,230,.9);backdrop-filter:blur(12px);border-bottom:1px solid #D4D7DC}
+.enav .ewrap{max-width:1200px;margin:0 auto;padding:0 26px;display:flex;align-items:center;gap:14px;height:62px}
+.elogo{font-weight:900;letter-spacing:-.02em;line-height:.84;font-size:.86rem;color:#1A1C21;text-decoration:none;flex-shrink:0}
+.elinks{display:flex;gap:1px;margin-left:24px;flex-wrap:wrap}
+.elinks a{color:#3A3E45;font-weight:500;font-size:.85rem;padding:8px 11px;border-radius:8px;text-decoration:none;white-space:nowrap}
+.elinks a:hover{background:#E4E6E9;color:#1A1C21}
+.epill{margin-left:auto;display:inline-flex;align-items:center;gap:9px;background:#1A1C21;color:#F2F3F5;padding:8px 8px 8px 17px;border-radius:999px;font-weight:600;font-size:.85rem;text-decoration:none;white-space:nowrap}
+.epill .earw{width:29px;height:29px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center}
+/* footer editorial */
+.efoot{background:#191B20;color:#A1A5AD;margin-top:44px;padding:34px 0 34px}
+.efoot .ewrap{max-width:1200px;margin:0 auto;padding:0 26px;display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:flex-start;font-size:.84rem}
+.efoot a{color:#C4C8CE;text-decoration:none}.efoot a:hover{color:#fff}
+.efoot .eflogo{font-weight:900;line-height:.84;color:#EDEEF1;font-size:.95rem}
+.efoot .efcol .h{color:#85858D;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px;font-weight:700}
+.efoot .efbot{border-top:1px solid rgba(255,255,255,.1);margin-top:22px;padding-top:14px;font-size:.75rem;color:#85858D}
+@media(max-width:720px){.elinks{display:none}}

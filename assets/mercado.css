@@ -1,0 +1,76 @@
+
+:is(.hmodal,#pcontent) .mbloco{background:#17171E;border:1px solid rgba(255,255,255,.08);border-radius:14px;
+  padding:13px 14px;margin-bottom:12px}
+:is(.hmodal,#pcontent) .mh{font-size:.66rem;text-transform:uppercase;letter-spacing:.06em;color:#8B8B94;
+  font-weight:700;margin-bottom:10px}
+:is(.hmodal,#pcontent) .mh span{background:rgba(255,255,255,.07);color:#A9A9B2;border-radius:999px;
+  padding:2px 7px;margin-left:6px;letter-spacing:.02em;font-weight:600;text-transform:none}
+:is(.hmodal,#pcontent) .mrolo{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -2px}
+:is(.hmodal,#pcontent) .mtab{width:100%;border-collapse:collapse;font-size:.78rem;min-width:430px}
+:is(.hmodal,#pcontent) .mtab th,:is(.hmodal,#pcontent) .mtab td{padding:7px 8px;text-align:right;white-space:nowrap;
+  font-variant-numeric:tabular-nums}
+:is(.hmodal,#pcontent) .mtab thead th{font-size:.6rem;text-transform:uppercase;letter-spacing:.05em;
+  color:#75757E;font-weight:700;border-bottom:1px solid rgba(255,255,255,.09)}
+:is(.hmodal,#pcontent) .mtab tbody th{text-align:left;font-weight:600;color:#E4E4E8}
+:is(.hmodal,#pcontent) .mtab tbody th span{display:block;font-size:.66rem;color:#75757E;font-weight:500;
+  letter-spacing:.01em}
+:is(.hmodal,#pcontent) .mtab tbody tr{border-bottom:1px solid rgba(255,255,255,.05)}
+:is(.hmodal,#pcontent) .mtab tbody tr:last-child{border-bottom:0}
+:is(.hmodal,#pcontent) .mtab tr.on{background:rgba(255,255,255,.045)}
+:is(.hmodal,#pcontent) .mtab tr.on th{color:#fff}
+:is(.hmodal,#pcontent) .mtab .g{color:#3FB56B;font-weight:700}
+:is(.hmodal,#pcontent) .mtab .y{color:#D3A53A;font-weight:700}
+:is(.hmodal,#pcontent) .mtab .r{color:#DB5B4E;font-weight:700}
+:is(.hmodal,#pcontent) .mnota{font-size:.7rem;color:#83838C;line-height:1.55;margin-top:10px}
+/* No celular a tabela não cabe em 5 colunas e cortava justamente Sobra/mês.
+   O DSCR sai: ele já aparece no quadro de métricas logo acima do bloco. */
+@media(max-width:560px){
+  :is(.hmodal,#pcontent) .mtab{min-width:0;font-size:.74rem}
+  :is(.hmodal,#pcontent) .mtab th,:is(.hmodal,#pcontent) .mtab td{padding:7px 4px}
+  :is(.hmodal,#pcontent) .mtab .dsc{display:none}
+}
+:is(.hmodal,#pcontent) .mlist{display:grid;gap:7px}
+:is(.hmodal,#pcontent) .mli{display:flex;justify-content:space-between;gap:12px;align-items:baseline;
+  font-size:.79rem}
+:is(.hmodal,#pcontent) .mli span{color:#8B8B94}
+:is(.hmodal,#pcontent) .mli b{color:#EDEDF1;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+:is(.hmodal,#pcontent) .mli b.g{color:#3FB56B}:is(.hmodal,#pcontent) .mli b.r{color:#DB5B4E}
+:is(.hmodal,#pcontent) .mli b i{color:#75757E;font-style:normal;font-weight:600;font-size:.86em;margin-left:3px}
+:is(.hmodal,#pcontent) .mli span em{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:7px}
+:is(.hmodal,#pcontent) .mli.tot{border-top:1px solid rgba(255,255,255,.09);margin-top:8px;padding-top:8px}
+:is(.hmodal,#pcontent) .mroi{font-size:2rem;font-weight:800;letter-spacing:-.02em;line-height:1;color:#fff;
+  margin-bottom:12px;font-variant-numeric:tabular-nums}
+:is(.hmodal,#pcontent) .mroi small{display:block;font-size:.68rem;font-weight:500;color:#8B8B94;
+  letter-spacing:0;margin-top:5px}
+:is(.hmodal,#pcontent) .mbar{display:flex;height:9px;border-radius:5px;overflow:hidden;margin-bottom:11px;
+  background:rgba(255,255,255,.06)}
+:is(.hmodal,#pcontent) .mbar i{display:block}
+:is(.hmodal,#pcontent) .mli b i{font-style:normal;color:#75757E;font-weight:500;font-size:.86em}
+:is(.hmodal,#pcontent) .malerta{background:rgba(219,91,78,.1);border:1px solid rgba(219,91,78,.32);
+  border-radius:11px;padding:11px 13px;margin-top:11px;font-size:.75rem;line-height:1.6;
+  color:#E8A79F}
+:is(.hmodal,#pcontent) .malerta b{color:#FFC8C0}
+:is(.hmodal,#pcontent) .mcons{background:rgba(0,0,0,.28);border-radius:10px;padding:10px 11px;
+  margin-top:10px}
+:is(.hmodal,#pcontent) .mch{font-size:.62rem;text-transform:uppercase;letter-spacing:.06em;
+  color:#C99A93;font-weight:700;margin-bottom:8px}
+:is(.hmodal,#pcontent) .mcg{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+:is(.hmodal,#pcontent) .mcg>div{display:flex;flex-direction:column;gap:2px}
+:is(.hmodal,#pcontent) .mcg span{font-size:.62rem;text-transform:uppercase;letter-spacing:.04em;
+  color:#9A8580;font-weight:600}
+:is(.hmodal,#pcontent) .mcg b{font-size:.95rem;font-weight:800;color:#EDE0DE;
+  font-variant-numeric:tabular-nums}
+:is(.hmodal,#pcontent) .mcg b.g{color:#3FB56B}
+:is(.hmodal,#pcontent) .mcg b.y{color:#D3A53A}
+:is(.hmodal,#pcontent) .mcg b.r{color:#FF6E5E}
+:is(.hmodal,#pcontent) .mcnota{font-size:.68rem;color:#A98F8A;line-height:1.55;margin-top:9px}
+/* painel de cidade do mapa (só existe em mapa.html, tema escuro) */
+#cmerc{margin-top:9px;padding-top:9px;border-top:1px solid rgba(255,255,255,.09)}
+#cmerc:empty{display:none;margin:0;padding:0;border:0}
+#cmerc .cmt{font-size:.6rem;text-transform:uppercase;letter-spacing:.07em;color:#74747C;
+  font-weight:700;margin-bottom:6px}
+#cmerc .cmi{display:flex;justify-content:space-between;gap:10px;align-items:baseline;
+  font-size:.72rem;line-height:1.75}
+#cmerc .cmi span{color:#8B8B94}
+#cmerc .cmi b{color:#EDEDF1;font-weight:700;font-variant-numeric:tabular-nums}
+#cmerc .cmi i{color:#74747C;font-style:normal;font-weight:500;font-size:.92em}

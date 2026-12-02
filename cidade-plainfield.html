@@ -65,283 +65,33 @@
   footer{border-top:1px solid var(--line);margin-top:22px;padding:24px 0 50px;color:var(--dimmer);font-size:.8rem}
   @media(max-width:720px){.brand small{display:none} .tabs a{padding:8px 10px;font-size:.82rem}}
 </style>
-<style id="nav2">
-/* ==== nav2 · navegação agrupada (Encontrar / Analisar / Entender) ==== */
-.tabs{overflow:visible!important}
-.gnav .gt{overflow:visible!important}
-.tabs summary,.gnav .gt summary{white-space:nowrap;color:#8DA0B8;font-weight:600;border-radius:9px;cursor:pointer;list-style:none;transition:color .12s,background .12s}
-.tabs summary{font-size:.86rem;padding:8px 12px}
-.gnav .gt summary{font-size:.84rem;padding:7px 11px}
-.tabs summary:hover,.gnav .gt summary:hover{color:#33D3C2}
-.tabs summary.on,.gnav .gt summary.on{background:#1E2838;color:#EAF0F8;box-shadow:inset 0 0 0 1px #2A3648}
-.tabs summary::-webkit-details-marker,.gnav .gt summary::-webkit-details-marker{display:none}
-.tabs summary::after,.gnav .gt summary::after{content:"▾";margin-left:5px;color:#5E7089;font-size:.72rem}
-.grp{position:relative}
-.grp[open]>summary{color:#EAF0F8}
-.grp .menu{position:absolute;top:calc(100% + 7px);right:0;min-width:200px;background:#161E2C;border:1px solid #2A3648;border-radius:12px;padding:6px;box-shadow:0 16px 38px rgba(0,0,0,.55);display:flex;flex-direction:column;gap:2px;z-index:9000}
-.grp .menu a{color:#8DA0B8;font-size:.86rem;font-weight:600;padding:9px 11px;border-radius:8px;white-space:nowrap;display:flex;align-items:center;gap:9px;text-decoration:none}
-.grp .menu a:hover{background:#1E2838;color:#33D3C2}
-.grp .menu a.on{color:#EAF0F8;background:#1E2838;box-shadow:inset 0 0 0 1px #2A3648}
-@media(max-width:720px){.grp .menu{min-width:174px}}
-</style>
-<style id="shell2">
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
-/* ==== casca editorial: reescreve o tema dark antigo para o claro cinza ====
-   ATENCAO: toda variavel de cor que as paginas usam precisa ser redefinida
-   AQUI. --prose ficou de fora nesta migracao e as 12 paginas de cidade +
-   terrenos renderizaram o corpo do texto em #C6D2E2 (cor do tema escuro)
-   sobre fundo claro: 1,53:1 de contraste, ilegivel, e ninguem viu por semanas.
-   Escala: ink #1A1C21 > prose #3F444D > dim #5C616B > dimmer #6E727A.
-   --dimmer era #9297A0: ~2,8:1 sobre o painel claro, ilegivel nos micro-rotulos
-   (county, rent control, price-to-rent). Escurecido para #6E727A (~4,6:1),
-   ainda mais leve que --dim mas legivel — WCAG AA. */
-:root{
-  --bg:#E4E6E9; --panel:#F6F7F9; --p2:#EDEEF1; --panel2:#EDEEF1; --surface:#F6F7F9; --surface2:#EDEEF1;
-  --line:#D4D7DC; --ink:#1A1C21; --prose:#3F444D; --dim:#5C616B; --dimmer:#63676F; --faint:#63676F;
-  --accent:#1A1C21; --accent-ink:#F2F3F5;
-  --buy:#5F9366; --watch:#C2A24A; --pass:#C0655A;
-  --g:#5F9366; --y:#C2A24A; --r:#C0655A;
-  /* -ink: versoes ESCURAS do semaforo, so pra TEXTO sobre fundo claro/tinta.
-     O amarelo #C2A24A como texto sobre a tinta ambar dava 2,06:1 (chip
-     ilegivel). Chips usam var(--y-ink,var(--y)): claro pega o escuro, tema
-     escuro cai no brilhante (que ja funciona sobre fundo escuro). */
-  --g-ink:#3F6B46; --y-ink:#7A5E14; --r-ink:#93362B;
-  --buy-bg:rgba(95,147,102,.12); --watch-bg:rgba(194,162,74,.14); --pass-bg:rgba(192,101,90,.12);
-}
-html,body{background:#E4E6E9 !important;color:#1A1C21 !important;
-  font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif !important;
-  background:radial-gradient(1100px 720px at 84% -8%,rgba(42,46,54,.16),transparent 55%) fixed,linear-gradient(163deg,#DBDDE1,#E9EAED 44%,#D4D6DB) fixed !important;}
-body::before,body::after{display:none !important;content:none !important}
-a{color:inherit}
-/* nav editorial */
-.enav{position:sticky;top:0;z-index:9000;background:rgba(239,237,230,.9);backdrop-filter:blur(12px);border-bottom:1px solid #D4D7DC}
-.enav .ewrap{max-width:1200px;margin:0 auto;padding:0 26px;display:flex;align-items:center;gap:14px;height:62px}
-.elogo{font-weight:900;letter-spacing:-.02em;line-height:.84;font-size:.86rem;color:#1A1C21;text-decoration:none;flex-shrink:0}
-.elinks{display:flex;gap:1px;margin-left:24px;flex-wrap:wrap}
-.elinks a{color:#3A3E45;font-weight:500;font-size:.85rem;padding:8px 11px;border-radius:8px;text-decoration:none;white-space:nowrap}
-.elinks a:hover{background:#E4E6E9;color:#1A1C21}
-.epill{margin-left:auto;display:inline-flex;align-items:center;gap:9px;background:#1A1C21;color:#F2F3F5;padding:8px 8px 8px 17px;border-radius:999px;font-weight:600;font-size:.85rem;text-decoration:none;white-space:nowrap}
-.epill .earw{width:29px;height:29px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center}
-/* footer editorial */
-.efoot{background:#191B20;color:#A1A5AD;margin-top:44px;padding:34px 0 34px}
-.efoot .ewrap{max-width:1200px;margin:0 auto;padding:0 26px;display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:flex-start;font-size:.84rem}
-.efoot a{color:#C4C8CE;text-decoration:none}.efoot a:hover{color:#fff}
-.efoot .eflogo{font-weight:900;line-height:.84;color:#EDEEF1;font-size:.95rem}
-.efoot .efcol .h{color:#85858D;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px;font-weight:700}
-.efoot .efbot{border-top:1px solid rgba(255,255,255,.1);margin-top:22px;padding-top:14px;font-size:.75rem;color:#85858D}
-@media(max-width:720px){.elinks{display:none}}
-</style>
-<style id="appcss">
-.appbar,.appsheet{display:none}
-/* ===== modal de detalhe da casa (usado na home e na lista) ===== */
-.hmodal{display:none;position:fixed;inset:0;z-index:9700;background:rgba(6,8,14,.62);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
-.hmodal.open{display:block}
-@keyframes houseUp{from{transform:translateY(7%);opacity:.5}to{transform:translateY(0);opacity:1}}
-.hmodal .hcard{position:absolute;left:0;right:0;bottom:0;max-width:600px;margin:0 auto;max-height:92vh;overflow-y:auto;background:#15151B;color:#F1F1EE;border-radius:24px 24px 0 0;border-top:1px solid rgba(255,255,255,.1);font-family:"Inter",system-ui,sans-serif;box-shadow:0 -20px 60px -20px rgba(0,0,0,.7);animation:houseUp .24s ease}
-.hmodal .hhead{position:sticky;top:0;background:#15151B;display:flex;align-items:center;gap:10px;padding:15px 18px 12px;border-bottom:1px solid rgba(255,255,255,.07);z-index:2}
-.hmodal .hv{display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:.8rem;padding:6px 13px;border-radius:999px}
-.hmodal .hv .d{width:8px;height:8px;border-radius:50%}
-.hmodal .hx{margin-left:auto;width:34px;height:34px;border-radius:50%;background:#242430;border:0;color:#9A9AA2;font-size:.85rem;cursor:pointer}
-.hmodal .hbody{padding:16px 18px 26px}
-.hmodal .haddr{font-weight:800;font-size:1.25rem;letter-spacing:-.01em;line-height:1.2}
-.hmodal .hsub{color:#9A9AA2;font-size:.85rem;margin-top:4px}
-.hmodal .hprice{font-size:1.7rem;font-weight:800;margin:15px 0 1px}
-.hmodal .hrent{color:#9A9AA2;font-size:.83rem}
-.hmodal .hgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:16px 0}
-.hmodal .hstat{background:#1B1B22;border:1px solid rgba(255,255,255,.07);border-radius:13px;padding:11px 13px}
-.hmodal .hstat .k{font-size:.63rem;text-transform:uppercase;letter-spacing:.04em;color:#8B8B94;font-weight:600}
-.hmodal .hstat .v{font-size:1.1rem;font-weight:800;margin-top:3px}
-.hmodal .hstat .v.g{color:#3FB56B}.hmodal .hstat .v.y{color:#D3A53A}.hmodal .hstat .v.r{color:#DB5B4E}
-.hmodal .htrig{background:rgba(240,169,59,.1);border:1px solid rgba(240,169,59,.3);border-radius:12px;padding:11px 13px;font-size:.84rem;color:#F5C06B;margin-bottom:12px}
-.hmodal .hnote{font-size:.85rem;color:#C7C7CC;line-height:1.5;margin-bottom:12px}
-.hmodal .hsit{border-radius:12px;padding:11px 13px;margin-bottom:13px;font-weight:700;font-size:.9rem}
-.hmodal .hsit.vendido{background:#DB5B4E;color:#fff}
-.hmodal .hsit.removido{background:rgba(240,169,59,.14);border:1px solid rgba(240,169,59,.4);color:#F5C06B}
-.hmodal .hsit span{display:block;font-weight:400;font-size:.72rem;opacity:.85;margin-top:2px}
-.hmodal .hchart{background:#17171E;border:1px dashed rgba(255,255,255,.15);border-radius:13px;padding:15px;text-align:center;color:#8B8B94;font-size:.78rem;margin-bottom:14px}
-.hmodal .hlnota{font-size:.72rem;color:#8B8B94;margin-top:9px;line-height:1.4}
-.hmodal .hlnota a{color:#F0A93B;text-decoration:underline}
-.hmodal .dd{margin:16px 0 4px;border-top:1px solid rgba(255,255,255,.09);padding-top:16px}
-.hmodal .dd h4{font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;color:#9A9AA2;margin:0 0 10px;font-weight:700}
-.hmodal .dd h4+h4{margin-top:16px}
-.hmodal .dda{border-radius:11px;padding:10px 12px;margin-bottom:8px;font-size:.82rem;line-height:1.46}
-.hmodal .dda.alto{background:rgba(219,91,78,.14);border-left:3px solid #DB5B4E;color:#F1B6AF}
-.hmodal .dda.medio{background:rgba(233,165,66,.13);border-left:3px solid #E9A542;color:#F3CB83}
-.hmodal .dda.info{background:rgba(255,255,255,.05);border-left:3px solid #6C7076;color:#BBC0C7}
-.hmodal .ddc{list-style:none;padding:0;margin:0}
-.hmodal .ddc li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:.83rem;align-items:baseline}
-.hmodal .ddc li:last-child{border-bottom:0}
-.hmodal .ddc .bx{flex-shrink:0;width:15px;color:#3FB56B;font-weight:800}
-.hmodal .ddc .bx.no{color:#7E828A}
-.hmodal .ddc .it{color:#EAEAEE;font-weight:650}
-.hmodal .ddc .nt{color:#9A9AA2}
-.hmodal .ddp{margin-top:13px;background:rgba(240,169,59,.1);border:1px solid rgba(240,169,59,.26);border-radius:11px;padding:11px 13px;font-size:.85rem;color:#F0CE93;line-height:1.5}
-.hmodal .ddp b{color:#F5DFB0}
-.hmodal .hcta{display:flex;gap:10px}
-.hmodal .hcta a{flex:1;text-align:center;padding:13px;border-radius:12px;font-weight:700;font-size:.88rem;text-decoration:none}
-.hmodal .hcta .primary{background:#F0A93B;color:#141419}
-.hmodal .hcta .ghost{background:#1B1B22;border:1px solid rgba(255,255,255,.1);color:#E7E7EA}
-@media(max-width:640px){
-  /* ===== re-tema DARK app no mobile (reverte a casca clara do shell2) =====
-     O site tem DOIS temas: claro (build_shell.py, desktop) e este escuro
-     (mobile <=640px). Toda variavel de cor precisa existir nos DOIS — se uma
-     faltar aqui, ela vaza do tema claro e some no fundo escuro (e vice-versa).
-     Ja aconteceu com --prose duas vezes, em direcoes opostas.
-     testes.py trava isso: compara os dois :root e falha se divergirem. */
-  :root{
-    --bg:#0C0C10;--panel:#141419;--p2:#1B1B22;--panel2:#1B1B22;--surface:#141419;--surface2:#1B1B22;--s:#141419;
-    --line:rgba(255,255,255,.09);--ink:#F1F1EE;--prose:#D6D6DA;--dim:#9A9AA2;--dimmer:#8C8C94;--faint:#8C8C94;--mut:#9A9AA2;
-    /* -ink: no escuro, versoes CLARAS pra texto de chip sobre a tinta escura do
-       semaforo (bright #D3A53A sobre tinta ambar dava 2,28:1). Espelha o build_shell. */
-    --g-ink:#8FD69B;--y-ink:#EFCB7E;--r-ink:#F0A79C;
-    --accent:#F0A93B;--accent-ink:#141419;--acc:#F0A93B;--brand:#F0A93B;
-    --buy:#3FB56B;--watch:#D3A53A;--pass:#DB5B4E;--g:#3FB56B;--y:#D3A53A;--r:#DB5B4E;--green:#3FB56B;--amber:#D3A53A;--red:#DB5B4E;
-    --buy-bg:rgba(63,181,107,.14);--watch-bg:rgba(211,165,58,.16);--pass-bg:rgba(219,91,78,.14);
-  }
-  html{overflow-x:hidden}
-  html,body{background:#0C0C10 !important;color:#F1F1EE !important;overflow-x:hidden !important;
-    background-image:radial-gradient(680px 460px at 82% 0,rgba(240,169,59,.09),transparent 60%) !important}
-  img,table,pre,canvas,iframe{max-width:100%}
-  /* nav editorial vira barra de app escura e slim */
-  .enav{background:rgba(12,12,16,.82) !important;border-bottom:1px solid rgba(255,255,255,.08) !important}
-  .enav .ewrap{height:54px;padding:0 18px}
-  .elogo{color:#F1F1EE !important;font-size:.8rem}
-  /* footer editorial escuro combina; só reduz o respiro sobre a tab bar */
-  .efoot{margin-top:30px}
-  body{padding-bottom:78px}
-  .enav .epill{display:none}
-  /* ===== reflow do conteúdo editorial (evita corte horizontal no mobile) ===== */
-  .wrap,.ewrap{max-width:100% !important;padding-left:16px !important;padding-right:16px !important}
-  .hero{padding:20px 0 4px !important}
-  h1{font-size:1.5rem !important;line-height:1.16;letter-spacing:-.02em;overflow-wrap:anywhere}
-  .lead,.sub-lead,.intro{font-size:.92rem !important}
-  section,.readout,.warn,.srcnote,.cnt,.card,.panel,.block,.grid,.cols{max-width:100%}
-  /* linhas de filtro/controle empilham em coluna cheia */
-  .controls,.filters,.toolbar,.bar-row{flex-direction:column !important;align-items:stretch !important}
-  .controls>*,.filters>*{width:100% !important;min-width:0 !important}
-  .search,.csel,.sel,input,select{max-width:100% !important}
-  /* chips rolam na horizontal em vez de cortar */
-  .chips{flex-wrap:nowrap !important;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
-  .chips::-webkit-scrollbar{display:none}
-  /* tabelas largas rolam dentro do próprio contêiner */
-  .tablewrap,.table-wrap,.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
-  /* ===== tab bar ===== */
-  .appbar{display:flex;position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:640px;z-index:9500;
-    background:rgba(21,21,27,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-    border-top:1px solid rgba(255,255,255,.09);padding:9px 8px calc(9px + env(safe-area-inset-bottom))}
-  .appbar .atab{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;padding:5px 0;
-    color:#8B8B94;font-size:.64rem;font-weight:600;font-family:"Inter",system-ui,sans-serif;
-    background:none;border:0;cursor:pointer;text-decoration:none}
-  .appbar .atab .ai{display:block;line-height:0}
-  .appbar .atab .ai svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-  .appbar .atab.on{color:#F0A93B}
-  .appbar .atab.on .ai svg{stroke-width:1.95}
-  .appbar .atab.on::before{content:"";position:absolute;top:-9px;width:32px;height:3px;border-radius:0 0 3px 3px;background:#F0A93B}
-  /* ===== folha "Mais" ===== */
-  .appsheet{position:fixed;inset:0;z-index:9600;background:rgba(6,8,14,.55);backdrop-filter:blur(3px)}
-  .appsheet.open{display:block}
-  .appsheet .sheet-card{position:absolute;left:0;right:0;bottom:0;max-width:640px;margin:0 auto;background:#15151B;
-    border-radius:24px 24px 0 0;border-top:1px solid rgba(255,255,255,.09);
-    padding:16px 18px calc(20px + env(safe-area-inset-bottom));animation:sheetUp .22s ease}
-  @keyframes sheetUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
-  .appsheet .sheet-h{display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:1rem;color:#F2F2EF;
-    font-family:"Inter",system-ui,sans-serif;margin-bottom:14px}
-  .appsheet .sheet-h .x{width:32px;height:32px;border-radius:50%;background:#242430;display:grid;place-items:center;color:#8B8B94;cursor:pointer;font-size:.8rem}
-  .appsheet .sheet-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .appsheet .sheet-grid a{display:flex;align-items:center;gap:10px;background:#1B1B22;border:1px solid rgba(255,255,255,.07);
-    border-radius:14px;padding:13px 14px;color:#E7E7EA;font-size:.86rem;font-weight:600;
-    font-family:"Inter",system-ui,sans-serif;text-decoration:none}
-  .appsheet .sheet-grid a .e{display:grid;place-items:center;width:31px;height:31px;border-radius:9px;flex-shrink:0;
-    border:1px solid rgba(240,169,59,.42);color:#F0A93B;background:rgba(240,169,59,.12)}
-  .appsheet .sheet-grid a .e svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-}
-</style>
-<style id="mercadocss">
-:is(.hmodal,#pcontent) .mbloco{background:#17171E;border:1px solid rgba(255,255,255,.08);border-radius:14px;
-  padding:13px 14px;margin-bottom:12px}
-:is(.hmodal,#pcontent) .mh{font-size:.66rem;text-transform:uppercase;letter-spacing:.06em;color:#8B8B94;
-  font-weight:700;margin-bottom:10px}
-:is(.hmodal,#pcontent) .mh span{background:rgba(255,255,255,.07);color:#A9A9B2;border-radius:999px;
-  padding:2px 7px;margin-left:6px;letter-spacing:.02em;font-weight:600;text-transform:none}
-:is(.hmodal,#pcontent) .mrolo{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -2px}
-:is(.hmodal,#pcontent) .mtab{width:100%;border-collapse:collapse;font-size:.78rem;min-width:430px}
-:is(.hmodal,#pcontent) .mtab th,:is(.hmodal,#pcontent) .mtab td{padding:7px 8px;text-align:right;white-space:nowrap;
-  font-variant-numeric:tabular-nums}
-:is(.hmodal,#pcontent) .mtab thead th{font-size:.6rem;text-transform:uppercase;letter-spacing:.05em;
-  color:#75757E;font-weight:700;border-bottom:1px solid rgba(255,255,255,.09)}
-:is(.hmodal,#pcontent) .mtab tbody th{text-align:left;font-weight:600;color:#E4E4E8}
-:is(.hmodal,#pcontent) .mtab tbody th span{display:block;font-size:.66rem;color:#75757E;font-weight:500;
-  letter-spacing:.01em}
-:is(.hmodal,#pcontent) .mtab tbody tr{border-bottom:1px solid rgba(255,255,255,.05)}
-:is(.hmodal,#pcontent) .mtab tbody tr:last-child{border-bottom:0}
-:is(.hmodal,#pcontent) .mtab tr.on{background:rgba(255,255,255,.045)}
-:is(.hmodal,#pcontent) .mtab tr.on th{color:#fff}
-:is(.hmodal,#pcontent) .mtab .g{color:#3FB56B;font-weight:700}
-:is(.hmodal,#pcontent) .mtab .y{color:#D3A53A;font-weight:700}
-:is(.hmodal,#pcontent) .mtab .r{color:#DB5B4E;font-weight:700}
-:is(.hmodal,#pcontent) .mnota{font-size:.7rem;color:#83838C;line-height:1.55;margin-top:10px}
-/* No celular a tabela não cabe em 5 colunas e cortava justamente Sobra/mês.
-   O DSCR sai: ele já aparece no quadro de métricas logo acima do bloco. */
-@media(max-width:560px){
-  :is(.hmodal,#pcontent) .mtab{min-width:0;font-size:.74rem}
-  :is(.hmodal,#pcontent) .mtab th,:is(.hmodal,#pcontent) .mtab td{padding:7px 4px}
-  :is(.hmodal,#pcontent) .mtab .dsc{display:none}
-}
-:is(.hmodal,#pcontent) .mlist{display:grid;gap:7px}
-:is(.hmodal,#pcontent) .mli{display:flex;justify-content:space-between;gap:12px;align-items:baseline;
-  font-size:.79rem}
-:is(.hmodal,#pcontent) .mli span{color:#8B8B94}
-:is(.hmodal,#pcontent) .mli b{color:#EDEDF1;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
-:is(.hmodal,#pcontent) .mli b.g{color:#3FB56B}:is(.hmodal,#pcontent) .mli b.r{color:#DB5B4E}
-:is(.hmodal,#pcontent) .mli b i{color:#75757E;font-style:normal;font-weight:600;font-size:.86em;margin-left:3px}
-:is(.hmodal,#pcontent) .mli span em{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:7px}
-:is(.hmodal,#pcontent) .mli.tot{border-top:1px solid rgba(255,255,255,.09);margin-top:8px;padding-top:8px}
-:is(.hmodal,#pcontent) .mroi{font-size:2rem;font-weight:800;letter-spacing:-.02em;line-height:1;color:#fff;
-  margin-bottom:12px;font-variant-numeric:tabular-nums}
-:is(.hmodal,#pcontent) .mroi small{display:block;font-size:.68rem;font-weight:500;color:#8B8B94;
-  letter-spacing:0;margin-top:5px}
-:is(.hmodal,#pcontent) .mbar{display:flex;height:9px;border-radius:5px;overflow:hidden;margin-bottom:11px;
-  background:rgba(255,255,255,.06)}
-:is(.hmodal,#pcontent) .mbar i{display:block}
-:is(.hmodal,#pcontent) .mli b i{font-style:normal;color:#75757E;font-weight:500;font-size:.86em}
-:is(.hmodal,#pcontent) .malerta{background:rgba(219,91,78,.1);border:1px solid rgba(219,91,78,.32);
-  border-radius:11px;padding:11px 13px;margin-top:11px;font-size:.75rem;line-height:1.6;
-  color:#E8A79F}
-:is(.hmodal,#pcontent) .malerta b{color:#FFC8C0}
-:is(.hmodal,#pcontent) .mcons{background:rgba(0,0,0,.28);border-radius:10px;padding:10px 11px;
-  margin-top:10px}
-:is(.hmodal,#pcontent) .mch{font-size:.62rem;text-transform:uppercase;letter-spacing:.06em;
-  color:#C99A93;font-weight:700;margin-bottom:8px}
-:is(.hmodal,#pcontent) .mcg{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
-:is(.hmodal,#pcontent) .mcg>div{display:flex;flex-direction:column;gap:2px}
-:is(.hmodal,#pcontent) .mcg span{font-size:.62rem;text-transform:uppercase;letter-spacing:.04em;
-  color:#9A8580;font-weight:600}
-:is(.hmodal,#pcontent) .mcg b{font-size:.95rem;font-weight:800;color:#EDE0DE;
-  font-variant-numeric:tabular-nums}
-:is(.hmodal,#pcontent) .mcg b.g{color:#3FB56B}
-:is(.hmodal,#pcontent) .mcg b.y{color:#D3A53A}
-:is(.hmodal,#pcontent) .mcg b.r{color:#FF6E5E}
-:is(.hmodal,#pcontent) .mcnota{font-size:.68rem;color:#A98F8A;line-height:1.55;margin-top:9px}
-/* painel de cidade do mapa (só existe em mapa.html, tema escuro) */
-#cmerc{margin-top:9px;padding-top:9px;border-top:1px solid rgba(255,255,255,.09)}
-#cmerc:empty{display:none;margin:0;padding:0;border:0}
-#cmerc .cmt{font-size:.6rem;text-transform:uppercase;letter-spacing:.07em;color:#74747C;
-  font-weight:700;margin-bottom:6px}
-#cmerc .cmi{display:flex;justify-content:space-between;gap:10px;align-items:baseline;
-  font-size:.72rem;line-height:1.75}
-#cmerc .cmi span{color:#8B8B94}
-#cmerc .cmi b{color:#EDEDF1;font-weight:700;font-variant-numeric:tabular-nums}
-#cmerc .cmi i{color:#74747C;font-style:normal;font-weight:500;font-size:.92em}
-</style>
+<link id="shell2-pre" rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="shell2-fonte" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+<link id="shell2" rel="stylesheet" href="assets/casca.css?v=d0c4205789">
+<link id="appcss" rel="stylesheet" href="assets/app.css?v=2a64c35693">
+<!--META-->
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="assets/icone.svg?v=e367608b09" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="IHouse">
+<meta property="og:title" content="Plainfield — IHouse">
+<meta property="og:description" content="Hub de investidor de Plainfield, Union County (NJ): mercado e tese, bairros/segurança/flood e impostos/leilões — verificado por workflow.">
+<meta name="twitter:card" content="summary">
+<!--/META-->
+<link id="mercadocss" rel="stylesheet" href="assets/mercado.css?v=70845b1c3e">
 </head>
 <body>
+<a id="pular" class="pular" href="#conteudo">Pular para o conteúdo</a>
+<!--CONGELADO--><aside class="congelado" aria-label="Aviso do site"><p>Dados congelados — preços de jul/2026. Este site não é mais atualizado.</p></aside><!--/CONGELADO-->
 <header class="enav"><div class="ewrap">
   <a class="elogo" href="index.html">IHOUSE</a>
   <nav class="elinks">
-    <a href="mapa.html">Mapa</a><a href="lista.html">Lista</a><a href="leiloes.html">Leilões</a><a href="terrenos.html">Terrenos</a><a href="cidades.html">Cidades</a><a href="estrategias.html">Estratégias</a><a href="glossario.html">Glossário</a>
+    <a href="mapa.html">Mapa</a><a href="lista.html">Lista</a><a href="morar.html">🏠 Morar</a><a href="leiloes.html">Leilões</a><a href="terrenos.html">Terrenos</a><a href="cidades.html">Cidades</a><a href="estrategias.html">Estratégias</a><a href="glossario.html">Glossário</a>
   </nav>
   <a class="epill" href="painel.html">Abrir o painel <span class="earw">&#8594;</span></a>
 </div></header>
+<main id="conteudo">
 <div class="wrap">
   <a class="back" href="cidades.html">← Todas as cidades</a>
   <h1>Plainfield</h1>
@@ -356,29 +106,19 @@ a{color:inherit}
     <a href="#s1">Números</a>
     <a href="#s2">Rent control &amp; flood</a>
   </nav>
-  <section id="s0"><div class="sec-head"><span class="idx">01</span><h2>Por que esta cidade entrou</h2></div><div class="prose"><blockquote><p><b>Pesquisa de campo feita.</b> Rent control, flood e imposto abaixo vêm de fontes públicas (ordenança municipal, FEMA, NJ Treasury). Falta só o detalhe <b>bairro a bairro</b> que os 12 hubs completos têm. Confirme a lei vigente na fonte oficial antes de fechar.</p></blockquote><p>Mercado lento (30 dias, ~16% cortam preço) = espaço pra negociar. Risco: rent control pode passar.</p></div></section>
-<section id="s1"><div class="sec-head"><span class="idx">02</span><h2>Plainfield em números</h2></div><div class="prose"><div class="tblwrap"><div class="tblwrap"><table><thead><tr><th>Indicador</th><th>Valor</th><th>Base</th></tr></thead><tbody><tr><td>Valor mediano (Zillow ZHVI)</td><td><b>US$ 526.197</b></td><td>2026-06</td></tr><tr><td>Valorização 1 ano</td><td><b>+0,1%</b></td><td>ao ano</td></tr><tr><td>Valorização 3 anos</td><td><b>+5,7%</b></td><td>média a.a.</td></tr><tr><td>Valorização 5 anos</td><td><b>+7,4%</b></td><td>média a.a.</td></tr><tr><td>Valorização 10 anos</td><td><b>+10,8%</b></td><td>média a.a.</td></tr><tr><td>Aluguel mediano (ZORI)</td><td><b>US$ 2.174</b></td><td>2026-06</td></tr><tr><td>Yield bruto</td><td><b>5,0%</b></td><td>aluguel anual ÷ valor</td></tr><tr><td>Dias até fechar</td><td><b>30</b></td><td>mediana</td></tr><tr><td>Anúncios com corte de preço</td><td><b>16,1%</b></td><td>do estoque</td></tr></tbody></table></div></div><p>Imposto efetivo estimado: <b>2,48%</b> · tese: <b>Desconto</b>.</p></div></section>
+  <section id="s0"><div class="sec-head"><span class="idx">01</span><h2>Por que esta cidade entrou</h2></div><div class="prose"><blockquote><p><b>Pesquisa de campo feita.</b> Rent control, flood e imposto abaixo vêm de fontes públicas (ordenança municipal, FEMA, NJ Treasury / NYS ORPTS). Falta só o detalhe <b>bairro a bairro</b> que os 12 hubs completos têm. Confirme a lei vigente na fonte oficial antes de fechar.</p></blockquote><p>Mercado lento (30 dias, ~16% cortam preço) = espaço pra negociar. Risco: rent control pode passar.</p></div></section>
+<section id="s1"><div class="sec-head"><span class="idx">02</span><h2>Plainfield em números</h2></div><div class="prose"><div class="tblwrap"><div class="tblwrap"><table><thead><tr><th>Indicador</th><th>Valor</th><th>Base</th></tr></thead><tbody><tr><td>Valor mediano (Zillow ZHVI)</td><td><b>US$ 508.547</b></td><td>2026-10</td></tr><tr><td>Valorização 1 ano</td><td><b>+0,3%</b></td><td>ao ano</td></tr><tr><td>Valorização 3 anos</td><td><b>+4,7%</b></td><td>média a.a.</td></tr><tr><td>Valorização 5 anos</td><td><b>+6,7%</b></td><td>média a.a.</td></tr><tr><td>Valorização 10 anos</td><td><b>+10,7%</b></td><td>média a.a.</td></tr><tr><td>Aluguel mediano (ZORI)</td><td><b>US$ 2.260</b></td><td>2026-10</td></tr><tr><td>Yield bruto</td><td><b>5,3%</b></td><td>aluguel anual ÷ valor</td></tr><tr><td>Dias até fechar</td><td><b>—</b></td><td>mediana</td></tr><tr><td>Anúncios com corte de preço</td><td><b>19,3%</b></td><td>do estoque</td></tr></tbody></table></div></div><p>Imposto efetivo estimado: <b>2,48%</b> · tese: <b>Desconto</b>.</p></div></section>
 <section id="s2"><div class="sec-head"><span class="idx">03</span><h2>Rent control, flood &amp; impostos</h2></div><div class="prose"><div class="tblwrap"><div class="tblwrap"><table><thead><tr><th>Fator</th><th>O que achamos</th></tr></thead><tbody><tr><td><b>Rent control</b></td><td>Rent control PROPOSTO (teto 5%, 1ª leitura jan/2025) — INSTÁVEL; confirme se entrou em vigor antes de contar com aluguel livre</td></tr><tr><td><b>Flood / reavaliação</b></td><td>Avaliação a ~28%; Green Brook alaga em pontos — confirme FEMA por endereço</td></tr><tr><td><b>Imposto efetivo</b></td><td>2,48% (estimado do registro)</td></tr><tr><td><b>Tese</b></td><td>Desconto</td></tr></tbody></table></div></div><p><b>Ainda em aberto:</b> bairro a bairro (onde comprar, transporte, âncoras) e o calendário de tax sale/sheriff. <a href="leiloes.html">Ver leilões</a> · <a href="cidades.html">todas as cidades</a>.</p></div></section>
 </div>
+</main><!--/conteudo-->
 <footer class="efoot"><div class="ewrap">
   <div><span class="eflogo">IHOUSE</span></div>
-  <div class="efcol"><div class="h">Encontrar</div><a href="mapa.html">Mapa</a> · <a href="lista.html">Lista</a> · <a href="leiloes.html">Leilões</a> · <a href="terrenos.html">Terrenos</a></div>
+  <div class="efcol"><div class="h">Encontrar</div><a href="mapa.html">Mapa</a> · <a href="lista.html">Lista</a> · <a href="morar.html">Morar</a> · <a href="leiloes.html">Leilões</a> · <a href="terrenos.html">Terrenos</a></div>
   <div class="efcol"><div class="h">Analisar</div><a href="buy-hold.html">Buy &amp; Hold</a> · <a href="estrategias.html">Estratégias</a> · <a href="analisador.html">Analisador</a> · <a href="painel.html">Painel</a></div>
   <div class="efcol"><div class="h">Entender</div><a href="cidades.html">Cidades</a> · <a href="glossario.html">Glossário</a></div>
 </div>
-<div class="ewrap efbot">© 2026 IHouse · uso pessoal · 18 cidades · 112 casas · 174 leilões&nbsp;·&nbsp; dados: mercado 21/07 · leilões 27/07 · portais 21/07</div>
+<div class="ewrap efbot">© 2026 IHouse · uso pessoal · 20 cidades · 112 casas · 250 leilões&nbsp;·&nbsp; casas: preços de jul/2026&nbsp;·&nbsp; dados: mercado 17/11/2026 · leilões 17/11/2026 · portais 17/11/2026</div>
 </footer>
-<script id="nav2js">
-// fecha um dropdown quando outro abre + fecha ao clicar fora
-document.querySelectorAll('.grp').forEach(function(d){
-  d.addEventListener('toggle',function(){
-    if(d.open) document.querySelectorAll('.grp[open]').forEach(function(o){ if(o!==d) o.open=false; });
-  });
-});
-document.addEventListener('click',function(e){
-  if(!e.target.closest('.grp')) document.querySelectorAll('.grp[open]').forEach(function(o){ o.open=false; });
-});
-</script>
 <!--APPBAR-->
 <nav class="appbar">
   <a class="atab" data-p="index.html" href="index.html"><span class="ai"><svg viewBox="0 0 24 24"><path d="M3.5 10.6 12 3.4l8.5 7.2"/><path d="M5.6 9.6V20.6h12.8V9.6"/><path d="M10 20.6v-5.2h4v5.2"/></svg></span>Início</a>
@@ -415,282 +155,12 @@ document.addEventListener('click',function(e){
   if(sheet)sheet.addEventListener('click',function(e){if(e.target===sheet)close();});
 })();
 </script>
-<div class="hmodal" id="hmodal" onclick="if(event.target===this)closeHouse()"><div class="hcard">
+<div class="hmodal" id="hmodal" role="dialog" aria-modal="true" aria-label="Ficha do imóvel" onclick="if(event.target===this)closeHouse()"><div class="hcard">
   <div class="hhead" id="hhead"></div>
   <div class="hbody" id="hbody"></div>
 </div></div>
-<script>/*MERCADO*/
-// gerado por 07-automacao/inject_mercado.py — dado de mercado + financiamento
-// por imóvel. Fontes: Freddie Mac PMMS (juros) e Zillow Research (cidade).
-var MERCADO={"West Orange":{"zhvi":706661,"zori":2625,"v1":9.5,"v5":7.7,"v10":6.6,"dias":14,"corte":11.3},"Elizabeth":{"zhvi":547806,"zori":2255,"v1":1.2,"v5":7.6,"v10":9.8,"corte":11.6},"Plainfield":{"zhvi":526197,"zori":2174,"v1":0.1,"v5":7.4,"v10":10.8,"dias":30,"corte":16.1},"Linden":{"zhvi":560289,"zori":2343,"v1":1.3,"v5":7.2,"v10":8.6,"dias":25,"corte":19.3},"Roselle":{"zhvi":524921,"zori":2565,"v1":0.4,"v5":7.2,"v10":11.3,"corte":12.6},"Union City":{"zhvi":569523,"zori":2421,"v1":5.0,"v5":7.0,"v10":7.7,"corte":19.6},"Irvington":{"zhvi":426368,"zori":2038,"v1":5.2,"v5":6.9,"v10":11.8,"corte":15.4},"Rahway":{"zhvi":547382,"zori":2506,"v1":-0.5,"v5":6.1,"v10":8.5,"dias":28,"corte":14.9},"East Orange":{"zhvi":483575,"zori":2068,"v1":-1.0,"v5":6.0,"v10":10.9,"corte":13.6},"West New York":{"zhvi":469253,"zori":2635,"v1":5.0,"v5":5.6,"v10":6.5,"corte":13.8},"Bloomfield":{"zhvi":617320,"zori":2441,"v1":2.3,"v5":5.5,"v10":7.0,"dias":13,"corte":9.1},"Teaneck":{"zhvi":702474,"zori":2758,"v1":0.5,"v5":5.5,"v10":5.8,"dias":20,"corte":10.3},"Bayonne":{"zhvi":600724,"zori":2353,"v1":1.2,"v5":5.2,"v10":7.3,"corte":16.1},"Fort Lee":{"zhvi":599918,"zori":3565,"v1":6.5,"v5":5.0,"v10":4.2,"dias":33,"corte":16.5},"Englewood":{"zhvi":639932,"zori":2917,"v1":0.9,"v5":4.9,"v10":5.1,"dias":28,"corte":14.6},"Hackensack":{"zhvi":475259,"zori":2627,"v1":3.1,"v5":4.7,"v10":5.6,"dias":24,"corte":15.4},"Newark":{"zhvi":486845,"zori":2130,"v1":-1.8,"v5":4.2,"v10":7.1,"dias":38,"corte":15.1},"Jersey City":{"zhvi":665140,"zori":3182,"v1":-1.3,"v5":2.7,"v10":5.1,"dias":28,"corte":18.4}};
-var JUROS={"r30":6.55,"r15":5.93,"data":"16/07/2026","min12":5.98,"max12":6.75};
-var NOI={"93 Davenport Ave, Newark, NJ":57925,"419 Jelliff Ave, Newark, NJ":50800,"345 Summer Ave, Newark, NJ":43643,"626 S 20th St, Newark, NJ":40710,"126 Scofield St, Newark, NJ":54167,"51 Myrtle Ave, Newark, NJ":43262,"114 Peck Ave, Newark, NJ":40155,"48 Seymour Ave, Newark, NJ":40137,"254 Parker St, Newark, NJ":34287,"26 Clinton Pl, Newark, NJ":38288,"9 Emerson Pl, Newark, NJ":30900,"184 W Runyon St, Newark, NJ":31589,"268 Walnut St, Newark, NJ":27000,"23 Foundry St, Newark, NJ":27500,"28 Underwood St, Newark, NJ":32700,"235-237 Lehigh Ave, Newark, NJ":37100,"63 Chadwick Ave, Newark, NJ":38800,"595-597 N 5th St, Newark, NJ":37900,"637-639 Parker St, Newark, NJ":34800,"149 Pomona Ave, Newark, NJ":17300,"34 Holland St, Newark, NJ":15594,"204 Astor St, Newark, NJ":13100,"346 S 20th St, Newark, NJ":17100,"16 Crittenden St, Newark, NJ":17500,"129 Stone St, Newark, NJ":23700,"197 Fairmount Ave, Newark, NJ":19287,"36 Melrose Ave, Newark, NJ":20600,"135 Highland Ave, Newark, NJ":18200,"639 N 8th St, Newark, NJ":45400,"86 N 11th St, Newark, NJ":50674,"623-625 Sanford Ave, Newark, NJ":52000,"575-577 Sand Ford Ave (Sandford Ave), Newark, NJ":47600,"42-46 Mount Prospect Pl, Newark, NJ":34000,"12 Rutgers Dr #12, Newark, NJ":17100,"184 Sunset Ave, Newark, NJ":15900,"72-74 Willoughby St, Newark, NJ":31400,"67 Weequahic Ave, Newark, NJ":47300,"509-511 Ridge St, Newark, NJ":11500,"65 38th St, Irvington, NJ 07111":39104,"104 Grace St, Irvington, NJ 07111":17313,"135 21st St, Irvington, NJ 07111":33501,"332 21st St, Irvington, NJ 07111":33240,"27 Wolf Pl, Irvington, NJ 07111":32573,"613 S 20th St, Irvington, NJ 07111":19052,"858 Avenue C, Bayonne, NJ 07002":22059,"723 Kennedy Blvd, Bayonne, NJ 07002":26113,"82 E 26th St, Bayonne, NJ 07002":40061,"98 W 15th St, Bayonne, NJ 07002":24472,"37 E 31st St, Bayonne, NJ 07002":24492,"233 N 18th St, East Orange, NJ 07017":35290,"95 Crawford St, East Orange, NJ 07018":17257,"17 Cottage Place, East Orange, NJ 07017":17151,"76 Amherst St, East Orange, NJ 07018":17698,"495 S Clinton St, East Orange, NJ 07018":16140,"415 Central Blvd, Fort Lee, NJ 07024":28242,"424 Myrtle Ave, Fort Lee, NJ 07024":28200,"805 Fairview Ln, Fort Lee, NJ 07024":29304,"422 Myrtle Ave, Fort Lee, NJ 07024":21300,"1543 11th St, Fort Lee, NJ 07024":10992,"130 Park Ave, Englewood, NJ 07631":56079,"306 Grand Ave, Englewood, NJ 07631":32641,"136 Park Ave, Englewood, NJ 07631":48997,"182 W Palisade Ave, Englewood, NJ 07631":29264,"957-959 Olive St, Elizabeth, NJ 07201":28717,"415 Magie Ave, Elizabeth, NJ 07208":44138,"523 Richmond St, Elizabeth, NJ 07202":24850,"626 Fulton St, Elizabeth, NJ 07206":29261,"1124 Hampton Place, Elizabeth, NJ 07201":50789,"407 Jefferson Ave, Elizabeth, NJ 07201":63103,"1807 Manhattan Ave, Union City, NJ 07087":29720,"2107 Palisade Ave, Union City, NJ 07087":51197,"418 7th St, Union City, NJ 07087":45524,"609 38th St, Union City, NJ 07087":50897,"1709 Palisade Ave, Union City, NJ 07087":51895,"80 McAdoo Ave, Jersey City, NJ 07305":36867,"166 Cator Ave, Jersey City, NJ 07305":38429,"197 Garfield Ave, Jersey City, NJ 07305":36971,"25 Greenville Ave, Jersey City, NJ 07305":71888,"13 Bayside Pl, Jersey City, NJ 07305":44305,"80 Belleville Ave, Bloomfield, NJ 07003":17380,"10 Almira St, Bloomfield, NJ 07003":19903,"205 Broughton Ave, Bloomfield, NJ 07003":21877,"54 Broughton Ave, Bloomfield, NJ 07003":18017,"27 Almira St, Bloomfield, NJ 07003":20452,"31 Robinson St, Teaneck, NJ 07666":30262,"17 Westview Terrace, Teaneck, NJ 07666":28012,"47 W Englewood Ave, Teaneck, NJ 07666":29702,"1720 Teaneck Rd, Teaneck, NJ 07666":25222,"191 James St, Hackensack, NJ 07601":27159,"383 Haynes St, Hackensack, NJ 07601":24015,"314 Atlantic St, Hackensack, NJ 07601":29003,"90 Ackerson St, Hackensack, NJ 07601":37979,"99 Kansas St, Hackensack, NJ 07601":21298,"480 Washington Ave, Hackensack, NJ 07601":29088,"1129 Spruce St, Roselle, NJ":29632,"1112 Morris St, Roselle, NJ":30415,"221-223 E 2nd Ave, Roselle, NJ":19250,"818-820 2nd Pl, Plainfield, NJ":49196,"425 John St, Plainfield, NJ":32433,"1310 E Henry St, Linden, NJ":31907,"2408 E Edgar Rd, Linden, NJ":34010,"435 Miner Ter, Linden, NJ":28490,"1652-1654 Park St, Rahway, NJ":33889,"763 Audrey Dr, Rahway, NJ":36021,"1011 Bryant St, Rahway, NJ":25506,"912 Randolph Ave, Rahway, NJ":28750,"201-203 Watchung Ave, West Orange, NJ":76306,"24 Dean St, West Orange, NJ":36813,"9 Joyce St, West Orange, NJ":78774,"6011 Van Buren Pl, West New York, NJ":38551,"608 57th St, West New York, NJ":37784,"6203 Adams St, West New York, NJ":37410};          // NOI anual exato, do mesmo motor que fecha o veredito
-
-// Entrada mínima do financiamento convencional para imóvel de INVESTIMENTO.
-// Não é a entrada que a Zillow exibe (ela bloqueia leitura automática, 403):
-// é a regra que define o piso que um banco aceita.
-window.entradaMin=function(u){return (u||1)>=2?.25:.15;};
-
-// PMMS é de quem vai MORAR na casa. Investimento paga acima, e LTV acima de
-// 75% paga mais ainda. Prêmio é estimativa — está escrito na tela.
-window.taxaInvest=function(down){return JUROS.r30+(down<.25?1.6:0.95);};
-
-window.finan=function(price,units,down){
-  if(!price) return null;
-  if(down==null) down=window.entradaMin(units);
-  var taxa=window.taxaInvest(down), r=taxa/100/12, n=360, loan=price*(1-down);
-  var pmt=r>0? loan*r/(1-Math.pow(1+r,-n)) : loan/n;
-  return {down:down,entrada:price*down,loan:loan,taxa:taxa,pmt:pmt,ano:pmt*12};
-};
-
-// Retorno TOTAL projetado. O semáforo mede só cash flow, que nos verdes da
-// carteira é ~25% do retorno — os outros ~75% são amortização e valorização.
-// Aqui o retorno é a posição final (equity + cash flow acumulado) sobre a
-// entrada, anualizada. Dividir o GANHO pela entrada subestima: a entrada volta
-// junto com o ganho no fim.
-window.retorno=function(h,down,anos){
-  anos=anos||5;
-  var price=h.price, units=h.units||1, c=MERCADO[h.city];
-  if(!price||!c||c.v5==null) return null;
-  var noi=NOI[h.address||h.addr];
-  if(noi==null&&h.cap!=null) noi=h.cap/100*price;
-  if(noi==null) return null;
-  var f=window.finan(price,units,down);
-  if(!f||f.entrada<=0) return null;
-  var r=f.taxa/100/12, n=360, k=anos*12;
-  var saldo=f.loan*(Math.pow(1+r,n)-Math.pow(1+r,k))/(Math.pow(1+r,n)-1);
-  var valor=price*Math.pow(1+c.v5/100,anos);
-  var cf=(noi-f.ano)*anos;                 // pode ser negativo
-  var fim=(valor-saldo)+cf;                // equity + o que entrou no bolso
-  return {anos:anos,down:f.down,entrada:f.entrada,cf:cf,amort:f.loan-saldo,
-          val:valor-price,fim:fim,cresc:c.v5,
-          roi:fim>0?(Math.pow(fim/f.entrada,1/anos)-1)*100:null};
-};
-
-window.blocoMercado=function(h){
-  var price=h.price, units=h.units||1;
-  if(!price) return '';
-  var noi=NOI[h.address||h.addr];
-  // sem NOI exato, cai no cap rate já exibido no card (1 casa decimal)
-  if(noi==null && h.cap!=null) noi=h.cap/100*price;
-  var d=window.money0, m2=function(n){return 'US$ '+Math.round(n).toLocaleString('pt-BR');};
-  var pc=function(n,c){return (n==null?'—':(n<0?'−':'')+Math.abs(n).toFixed(c==null?1:c).replace('.',',')+'%');};
-  var sin=function(n){return n==null?'—':(n>0?'+':(n<0?'−':''))+Math.abs(n).toFixed(1).replace('.',',')+'%';};
-
-  // dentro da tabela o "US$ " repetido 9 vezes é o que estourava a largura no
-  // celular e cortava a coluna Sobra/mês. A moeda vai no título do bloco.
-  var m3=function(n){return Math.round(n).toLocaleString('pt-BR');};
-  function cenario(down,rot,destaque){
-    var f=window.finan(price,units,down); if(!f) return '';
-    var cf=noi!=null? (noi-f.ano)/12 : null;
-    var ds=(noi!=null&&f.ano>0)? noi/f.ano : null;
-    var cor=cf==null?'':(cf>=100?'g':(cf>=-50?'y':'r'));
-    return '<tr'+(destaque?' class="on"':'')+'>'
-      +'<th>'+rot+'<span>'+pc(f.down*100,0)+' · '+pc(f.taxa,2)+'</span></th>'
-      +'<td>'+m3(f.entrada)+'</td>'
-      +'<td>'+m3(f.pmt)+'</td>'
-      +'<td class="'+cor+'">'+(cf==null?'—':m3(cf))+'</td>'
-      +'<td class="dsc">'+(ds==null?'—':ds.toFixed(2).replace('.',','))+'</td></tr>';
-  }
-
-  var min=window.entradaMin(units);
-  var linhas=cenario(min,'Entrada mínima',true);
-  if(min<.25) linhas+=cenario(.25,'Padrão',false);
-  linhas+=cenario(.40,'Conservador',false);
-
-  var regra=units>=2
-    ? 'Mínimo de 25% porque tem '+units+' unidades — imóvel de investimento de 2 a 4 unidades não desce disso.'
-    : 'Mínimo de 15% por ser 1 unidade. Abaixo de 25% de entrada o banco cobra taxa maior, já refletido acima.';
-
-  var fin='<div class="mbloco"><div class="mh">Financiamento <span>estimativa</span>'
-    +'<span>US$</span></div>'
-    +'<div class="mrolo"><table class="mtab"><thead><tr><th>Cenário</th><th>Entrada</th>'
-    +'<th>Parcela/mês</th><th>Sobra/mês</th><th class="dsc">DSCR</th></tr></thead><tbody>'
-    +linhas+'</tbody></table></div>'
-    +'<div class="mnota">'+regra+' Taxa = '+pc(JUROS.r30,2)+' do Freddie Mac ('+JUROS.data+') '
-    +'mais prêmio de investidor. O prêmio é estimativa nossa, não cotação — a taxa real vem '
-    +'da sua carta de aprovação. "Sobra/mês" já desconta imposto, seguro, vacância, '
-    +'administração e manutenção.</div></div>';
-
-  // ---- retorno total projetado ----
-  var ret='', R=window.retorno(h,min);
-  if(R&&R.roi!=null){
-    var partes=[['Cash flow',R.cf,'#3FB56B'],['Amortização',R.amort,'#6E8FD6'],
-                ['Valorização',R.val,'#C9A227']];
-    var soma=partes.reduce(function(s,p){return s+Math.max(0,p[1]);},0);
-    var barra=soma>0? '<div class="mbar">'+partes.map(function(p){
-      return p[1]<=0?'':'<i style="width:'+(p[1]/soma*100).toFixed(1)+'%;background:'+p[2]+'"></i>';
-    }).join('')+'</div>' : '';
-    var det=partes.map(function(p){
-      var pc2=soma>0&&p[1]>0? Math.round(p[1]/soma*100)+'%' : '—';
-      return '<div class="mli"><span><em style="background:'+p[2]+'"></em>'+p[0]+'</span>'
-        +'<b class="'+(p[1]<0?'r':'')+'">'+m2(p[1])+' <i>'+pc2+'</i></b></div>';
-    }).join('');
-    // o mesmo imóvel com mais entrada rende menos ao ano: alavancagem é o que
-    // muda, não o imóvel. Mostrar lado a lado evita ler o número como "o" retorno.
-    var outros=[min,.25,.40].filter(function(v,i,a){return a.indexOf(v)===i;})
-      .map(function(dn){var x=window.retorno(h,dn);
-        return x&&x.roi!=null? pc(dn*100,0)+' → <b>'+pc(x.roi)+'/ano</b>' : '';})
-      .filter(Boolean).join(' · ');
-    ret='<div class="mbloco"><div class="mh">Retorno projetado · '+R.anos+' anos <span>projeção</span></div>'
-      +'<div class="mroi">'+pc(R.roi)+'<small>ao ano, com entrada de '+m2(R.entrada)+'</small></div>'
-      +barra+'<div class="mlist">'+det+'</div>'
-      +'<div class="mli tot"><span>Posição no fim</span><b>'+m2(R.fim)+'</b></div>'
-      +'<div class="mnota">Por entrada: '+outros+'.<br>'
-      +'Valorização projetada pela média de 5 anos de '+h.city+' ('+sin(R.cresc)+' ao ano) — '
-      +'é projeção, não promessa. Não desconta custo de compra e venda nem imposto sobre ganho. '
-      +'O semáforo continua medindo risco: valorização não paga parcela em mês vago.</div></div>';
-  }
-
-  // ---- registro oficial do municipio (MOD-IV / NJ OGIS) ----
-  var reg='';
-  var temReg=h.aval||h.vend||h.anoreg||h.dwell||h.ppsf;
-  if(temReg){
-    var ri=[];
-    if(h.ppsf)  ri.push(['Preço por pé²',m2(h.ppsf)]);
-    if(h.aval)  ri.push(['Avaliação do município',m2(h.aval)
-                  +(price?' <b class="'+(h.aval<price?'r':'g')+'">'+sin((h.aval/price-1)*100)+'</b>':'')]);
-    if(h.vend)  ri.push(['Última venda',m2(h.vend)+(h.vdata?' <i>'+h.vdata.replace('-','/')+'</i>':'')]);
-    if(h.anoreg)ri.push(['Ano de construção',h.anoreg]);
-    if(h.taxr||h.tax) ri.push(['Imposto do ano',m2(h.taxr||h.tax)]);
-    // conflito de unidades: o anuncio diz X, a prefeitura registra Y. Em NJ
-    // isso costuma ser unidade extra sem legalizar — nao da pra alugar nem
-    // segurar. E o nosso "por unidade" divide pelo numero do anuncio.
-    var alerta='';
-    if(h.dwell&&h.dwell!==units){
-      var VT={g:'Comprar',y:'Observar',r:'Passar'};
-      // não basta avisar: mostro a conta refeita pela contagem do município,
-      // porque em 3 dos 9 verdes ela vira vermelho
-      var conta = h.cv
-        ? '<div class="mcons"><div class="mch">Se valer o registro · '+h.dwell+' unidades</div>'
-          +'<div class="mcg">'
-          +'<div><span>Veredito</span><b class="'+h.cv+'">'+(VT[h.cv]||'—')+'</b></div>'
-          +'<div><span>Cash flow/mês</span><b class="'+(h.ccfm>=100?'g':(h.ccfm>=-50?'y':'r'))+'">'
-             +m2(h.ccfm)+'</b></div>'
-          +'<div><span>Cap rate</span><b>'+pc(h.ccap)+'</b></div>'
-          +'<div><span>DSCR</span><b>'+(h.cdscr!=null?String(h.cdscr).replace('.',','):'—')+'</b></div>'
-          +'</div></div>'
-        : '';
-      alerta='<div class="malerta">O anúncio diz <b>'+units+' unidade'+(units>1?'s':'')+'</b>, '
-        +'o registro do município diz <b>'+h.dwell+'</b>. Em NJ isso costuma ser unidade '
-        +'a mais sem legalizar — não se aluga legalmente nem entra no seguro.'
-        +conta
-        +'<div class="mcnota">O aluguel foi reduzido na proporção das portas: é premissa, '
-        +'não medição. Quem resolve é o certificado de ocupação da prefeitura — confirmar '
-        +'antes de ofertar.</div></div>';
-    }
-    reg='<div class="mbloco"><div class="mh">Registro do município <span>oficial</span></div>'
-      +'<div class="mlist">'+ri.map(function(x){
-          return '<div class="mli"><span>'+x[0]+'</span><b>'+x[1]+'</b></div>';}).join('')
-      +'</div>'+alerta+'</div>';
-  }
-
-  var c=MERCADO[h.city];
-  if(!c) return fin+ret+reg;
-  var pu=Math.round(price/units), dif=c.zhvi?Math.round((pu/c.zhvi-1)*100):null;
-  var itens=[];
-  if(c.v5!=null)  itens.push(['Valorização 5 anos',sin(c.v5)+' ao ano']);
-  if(c.v10!=null) itens.push(['Valorização 10 anos',sin(c.v10)+' ao ano']);
-  if(c.zhvi)      itens.push(['Valor típico na cidade',m2(c.zhvi)+' por moradia']);
-  itens.push(['Este imóvel',m2(pu)+' por unidade'+(dif==null?'':' <b class="'+(dif<0?'g':'r')+'">'+sin(dif)+'</b>')]);
-  if(c.zori)      itens.push(['Aluguel típico (Zillow)',m2(c.zori)+'/mês por unidade']);
-  if(c.dias!=null)  itens.push(['Tempo até fechar',c.dias+' dias']);
-  if(c.corte!=null) itens.push(['Anúncios que cortam preço',pc(c.corte)]);
-
-  var merc='<div class="mbloco"><div class="mh">'+h.city+' hoje <span>Zillow</span></div>'
-    +'<div class="mlist">'+itens.map(function(i){
-        return '<div class="mli"><span>'+i[0]+'</span><b>'+i[1]+'</b></div>';}).join('')
-    +'</div></div>';
-  return fin+ret+reg+merc;
-};
-
-// Informação da ÁREA — usada no painel de cidade do mapa. Uma linha por dado,
-// só o que muda decisão: quanto sobe, quanto custa a moradia típica, e quão
-// rápido fecha (que é o espaço de negociação).
-window.mercadoArea=function(cidade){
-  var c=MERCADO[cidade];
-  if(!cidade||cidade==='all'||!c) return '';
-  var m2=function(n){return 'US$ '+Math.round(n).toLocaleString('pt-BR');};
-  var sin=function(n){return (n>0?'+':(n<0?'−':''))+Math.abs(n).toFixed(1).replace('.',',')+'%';};
-  var it=[];
-  if(c.v5!=null)    it.push(['valoriza',sin(c.v5)+'/ano <i>5 anos</i>']);
-  if(c.zhvi)        it.push(['moradia típica',m2(c.zhvi)]);
-  if(c.zori)        it.push(['aluguel típico',m2(c.zori)+'/mês']);
-  if(c.dias!=null)  it.push(['fecha em',c.dias+' dias']);
-  if(c.corte!=null) it.push(['cortam preço',c.corte.toFixed(1).replace('.',',')+'%']);
-  if(!it.length) return '';
-  return '<div class="cmt">Mercado · Zillow</div>'+it.map(function(x){
-    return '<div class="cmi"><span>'+x[0]+'</span><b>'+x[1]+'</b></div>';}).join('');
-};
-/*/MERCADO*/</script>
-<script>
-window.closeHouse=function(){var m=document.getElementById('hmodal');if(m)m.classList.remove('open');};
-// ficha de due diligence (motor em dd.py; aqui só desenha o que ele calculou)
-window.montarDD=function(h){
-  var e=function(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');};
-  var d=h.dd; if(!d) return '';
-  var al=(d.alertas||[]).map(function(a){return '<div class="dda '+a.s+'">'+e(a.t)+'</div>';}).join('');
-  var ck=(d.checklist||[]).map(function(c){
-    return '<li><span class="bx'+(c.ok?'':' no')+'">'+(c.ok?'✓':'☐')+'</span>'
-      +'<span><span class="it">'+e(c.i)+'</span> — <span class="nt">'+e(c.n)+'</span></span></li>';}).join('');
-  return '<div class="dd">'
-    +(al?'<h4>⚠️ Antes de dar lance — riscos deste imóvel</h4>'+al:'')
-    +'<h4>Checklist de due diligence</h4><ul class="ddc">'+ck+'</ul>'
-    +(d.passo?'<div class="ddp"><b>Próximo passo:</b> '+e(d.passo)+'</div>':'')
-    +'</div>';
-};
-window.openHouse=function(h){
-  var VL={g:'Comprar',y:'Observar',r:'Passar'},VC={g:'#3FB56B',y:'#D3A53A',r:'#DB5B4E'};
-  var v=h.v||'g';
-  var money=function(n){return (n==null||n==='')?'—':'US$ '+Math.round(n).toLocaleString('pt-BR');};
-  var cls=function(x,g,y){return x==null?'':(x>=g?'g':(x>=y?'y':'r'));};
-  var esc=function(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');};
-  var dec=function(x){return x==null?'—':(''+x).replace('.',',');};
-  document.getElementById('hhead').innerHTML=
-    '<span class="hv" style="background:'+VC[v]+'22;color:'+VC[v]+'"><span class="d" style="background:'+VC[v]+'"></span>'+VL[v]+'</span>'
-    +'<button class="hx" onclick="closeHouse()">✕</button>';
-  var specs=[h.type,h.beds&&h.beds+' bd',h.baths&&h.baths+' ba',h.units&&h.units+' un'].filter(Boolean).map(esc).join(' · ');
-  var trig=(v!=='g'&&h.trig)?'<div class="htrig">🎯 Vira 🟢 verde se o preço ≤ '+money(h.trig)+'</div>':'';
-  // situação do anúncio (cruzamento com os portais) — no topo, antes de tudo,
-  // porque muda se vale a pena continuar lendo o resto
-  var sit=h.sit?('<div class="hsit '+h.sit.tipo+'">'
-    +(h.sit.tipo==='vendido'?'🔴 Já '+esc(h.sit.motivo):'🟠 Anúncio fora do ar — reconferir')
-    +'<span>portal '+esc(h.sit.portal||'')+(h.sit.quando?' · '+h.sit.quando.split('-').reverse().join('/'):'')+'</span></div>'):'';
-  document.getElementById('hbody').innerHTML=
-    sit
-    +'<div class="haddr">'+esc(h.address)+'</div>'
-    +'<div class="hsub">'+[esc(h.city),specs].filter(Boolean).join(' · ')+'</div>'
-    +'<div class="hprice">'+money(h.price)+'</div>'
-    +(h.rent?'<div class="hrent">aluguel estimado '+money(h.rent)+'/mês</div>':'')
-    +'<div class="hgrid">'
-    +'<div class="hstat"><div class="k">Cap rate</div><div class="v '+cls(h.cap,6,4)+'">'+(h.cap!=null?dec(h.cap)+'%':'—')+'</div></div>'
-    +'<div class="hstat"><div class="k">Cash flow/mês</div><div class="v '+(h.cfm>=100?'g':(h.cfm>=-50?'y':'r'))+'">'+money(h.cfm)+'</div></div>'
-    +'<div class="hstat"><div class="k">CF / unidade</div><div class="v">'+money(h.cfu)+'</div></div>'
-    +'<div class="hstat"><div class="k">DSCR</div><div class="v '+cls(h.dscr,1.2,1)+'">'+dec(h.dscr)+'</div></div>'
-    +'</div>'
-    +trig
-    +(h.note?'<div class="hnote">'+esc(h.note)+'</div>':'')
-    // financiamento pela entrada mínima + mercado da cidade (bloco /*MERCADO*/)
-    +(window.blocoMercado?window.blocoMercado(h):'')
-    // ficha de due diligence: alertas + checklist + próximo passo
-    +montarDD(h)
-    +(function(){
-       // resolvedor único (bloco /*LINKS*/, alimentado pelo teste real de cada link)
-       var l=(window.linkAnuncio||function(a,u){return {url:u,direto:!!u,verificado:false,zillow:u,zillowExato:false,portal:u,portalOk:false,busca:u};})
-             (h.address||h.addr, h.src||h.url);
-       return '<div class="hcta">'
-         +'<a class="primary" href="'+esc(l.url)+'" target="_blank" rel="noopener">'+(l.direto?'Ver anúncio':'Abrir no Zillow')+' ↗</a>'
-         +'<a class="ghost" href="analisador.html">Analisar deal</a></div>'
-         +'<div class="hlnota">'
-           +(l.zillowExato?'':'<a href="'+esc(l.zillow)+'" target="_blank" rel="noopener">Zillow ↗</a> · ')
-           +((l.portalOk&&l.zillowExato)?'<a href="'+esc(l.portal)+'" target="_blank" rel="noopener">portal original ↗</a> · ':'')
-           +'<a href="'+esc(l.busca)+'" target="_blank" rel="noopener">buscar endereço ↗</a>'
-           +(l.direto?'':'<br>sem ID do imóvel — o Zillow abre pela busca do endereço')
-         +'</div>';
-     })();
-  document.getElementById('hmodal').classList.add('open');
-};
-</script>
+<script id="mercadojs" src="assets/mercado.js?v=3529f400c4"></script>
+<script id="appjs" src="assets/app.js?v=d78bab47d1"></script>
 <!--/APPBAR-->
 </body>
 </html>
